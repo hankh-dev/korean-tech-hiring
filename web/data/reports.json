@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:53:19+00:00",
+  "generatedAt": "2026-11-30T02:28:15+00:00",
   "reports": [
     {
       "slug": "2026-w48",
@@ -113,23 +113,23 @@
       "end": "2026-11-22",
       "partial": false,
       "title": "2026년 11월 3주차 테크 채용 리포트",
-      "summary": "2026년 11월 3주차(11/16~11/22) 국내 테크 기업의 신규 개발 공고는 15건이었습니다. 가장 많이 언급된 스택은 Kotlin(6건), 가장 많은 직군은 백엔드(7건)입니다.",
+      "summary": "2026년 11월 3주차(11/16~11/22) 국내 테크 기업의 신규 개발 공고는 13건이었습니다. 가장 많이 언급된 스택은 Kotlin(6건), 가장 많은 직군은 백엔드(5건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 15건, AI 관련 1건(7%), 원격·하이브리드 3건(20%)입니다."
+          "body": "신규 개발 공고 13건, AI 관련 1건(8%), 원격·하이브리드 3건(23%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Kotlin 6건, Kafka 6건, LLM 5건, Redis 5건, AWS 4건"
+          "body": "Kotlin 6건, Kafka 5건, LLM 4건, AWS 4건, Redis 4건"
         },
         {
           "heading": "직군 분포",
-          "body": "백엔드 7건, 모바일 3건, 솔루션 엔지니어링 2건"
+          "body": "백엔드 5건, 모바일 3건, 솔루션 엔지니어링 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 6건, 당근 5건, Anthropic 1건, Elastic 1건, 무신사 1건"
+          "body": "쿠팡 6건, 당근 3건, Anthropic 1건, Elastic 1건, 무신사 1건"
         },
         {
           "heading": "관찰",
@@ -137,10 +137,10 @@
         }
       ],
       "stats": {
-        "jobs": 15,
+        "jobs": 13,
         "aiJobs": 1,
-        "aiShare": 7,
-        "remoteShare": 20,
+        "aiShare": 8,
+        "remoteShare": 23,
         "topStacks": [
           {
             "slug": "kotlin",
@@ -150,21 +150,21 @@
           {
             "slug": "kafka",
             "name": "Kafka",
-            "count": 6
+            "count": 5
           },
           {
             "slug": "llm",
             "name": "LLM",
-            "count": 5
-          },
-          {
-            "slug": "redis",
-            "name": "Redis",
-            "count": 5
+            "count": 4
           },
           {
             "slug": "aws",
             "name": "AWS",
+            "count": 4
+          },
+          {
+            "slug": "redis",
+            "name": "Redis",
             "count": 4
           }
         ],
@@ -172,7 +172,7 @@
           {
             "slug": "backend",
             "name": "백엔드",
-            "count": 7
+            "count": 5
           },
           {
             "slug": "mobile",
@@ -194,7 +194,7 @@
           {
             "slug": "daangn",
             "name": "당근",
-            "count": 5
+            "count": 3
           },
           {
             "slug": "anthropic",
@@ -724,105 +724,6 @@
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "slug": "2026-w41",
-      "week": "2026-W41",
-      "label": "2026년 10월 1주차",
-      "start": "2026-10-05",
-      "end": "2026-10-11",
-      "partial": false,
-      "title": "2026년 10월 1주차 테크 채용 리포트",
-      "summary": "2026년 10월 1주차(10/5~10/11) 국내 테크 기업의 신규 개발 공고는 4건이었습니다. 가장 많이 언급된 스택은 LLM(2건), 가장 많은 직군은 데이터(2건)입니다.",
-      "sections": [
-        {
-          "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 4건, AI 관련 1건(25%), 원격·하이브리드 1건(25%)입니다."
-        },
-        {
-          "heading": "스택 Top 5",
-          "body": "LLM 2건, RAG 1건, AI 에이전트 1건, Python 1건, Apache Spark 1건"
-        },
-        {
-          "heading": "직군 분포",
-          "body": "데이터 2건, 솔루션 엔지니어링 1건, 보안 1건"
-        },
-        {
-          "heading": "기업별 신규 공고",
-          "body": "쿠팡 2건, 크래프톤 1건, Veeva 1건"
-        },
-        {
-          "heading": "관찰",
-          "body": "이번 주 표본이 적어 추세로 해석하기는 이릅니다. 다음 주 데이터와 함께 보는 것이 좋습니다. 대부분 현장 근무 공고였습니다."
-        }
-      ],
-      "stats": {
-        "jobs": 4,
-        "aiJobs": 1,
-        "aiShare": 25,
-        "remoteShare": 25,
-        "topStacks": [
-          {
-            "slug": "llm",
-            "name": "LLM",
-            "count": 2
-          },
-          {
-            "slug": "rag",
-            "name": "RAG",
-            "count": 1
-          },
-          {
-            "slug": "agent",
-            "name": "AI 에이전트",
-            "count": 1
-          },
-          {
-            "slug": "python",
-            "name": "Python",
-            "count": 1
-          },
-          {
-            "slug": "spark",
-            "name": "Apache Spark",
-            "count": 1
-          }
-        ],
-        "topRoles": [
-          {
-            "slug": "data",
-            "name": "데이터",
-            "count": 2
-          },
-          {
-            "slug": "solutions",
-            "name": "솔루션 엔지니어링",
-            "count": 1
-          },
-          {
-            "slug": "security",
-            "name": "보안",
-            "count": 1
-          }
-        ],
-        "topCompanies": [
-          {
-            "slug": "coupang",
-            "name": "쿠팡",
-            "count": 2
-          },
-          {
-            "slug": "krafton",
-            "name": "크래프톤",
-            "count": 1
-          },
-          {
-            "slug": "veeva",
-            "name": "Veeva",
             "count": 1
           }
         ]
