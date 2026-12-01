@@ -1,8 +1,298 @@
 {
-  "generatedAt": "2026-11-30T02:28:15+00:00",
-  "allKoreaJobs": 737,
-  "techJobs": 251,
+  "generatedAt": "2026-12-01T09:45:00+00:00",
+  "allKoreaJobs": 740,
+  "techJobs": 248,
   "jobs": [
+    {
+      "id": "ashby:snowflake:351a3f36-1d15-415d-8ccf-b006ed99f223",
+      "company": "Snowflake",
+      "companySlug": "snowflake",
+      "companyType": "global",
+      "title": "Senior Manager, Solution Engineering,  Korea",
+      "location": "KR-Seoul, South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/snowflake/351a3f36-1d15-415d-8ccf-b006ed99f223",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "solutions",
+      "roleName": "솔루션 엔지니어링",
+      "seniority": "lead",
+      "remote": "onsite",
+      "stacks": [
+        "llm",
+        "agent",
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "ashby:bjak:b09bcff8-83aa-431f-b432-1ac9b0459ff5",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Backend Developer",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/b09bcff8-83aa-431f-b432-1ac9b0459ff5",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [],
+      "isAi": false
+    },
+    {
+      "id": "ashby:bjak:1ea2287b-da2f-43d4-a77a-57a06b80f04e",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Full Stack Software Engineer - AI Finance Agent",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/1ea2287b-da2f-43d4-a77a-57a06b80f04e",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "fullstack",
+      "roleName": "풀스택",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:0870af41-60eb-45b0-a0f6-a994c72583a8",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Mobile Application Developer - AI Finance Agent",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/0870af41-60eb-45b0-a0f6-a994c72583a8",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "mobile",
+      "roleName": "모바일",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "kotlin",
+        "tensorflow"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:714f7499-fece-423c-b513-21029f3b9a59",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/714f7499-fece-423c-b513-21029f3b9a59",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:04129559-7c61-48dd-8811-db77ea8ae004",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Mobile Application Developer",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/04129559-7c61-48dd-8811-db77ea8ae004",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "mobile",
+      "roleName": "모바일",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [],
+      "isAi": false
+    },
+    {
+      "id": "ashby:bjak:39f248be-0d6e-49ea-9aa7-d9d6c291e360",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Mobile Developer - AI Finance Agent",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/39f248be-0d6e-49ea-9aa7-d9d6c291e360",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "mobile",
+      "roleName": "모바일",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "kotlin",
+        "tensorflow"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:0e752dfa-6396-4e27-856b-fbaca8a10f06",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Full Stack Engineer",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/0e752dfa-6396-4e27-856b-fbaca8a10f06",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "fullstack",
+      "roleName": "풀스택",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "nextjs",
+        "vue"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "ashby:bjak:d1c3451d-e129-4901-a80a-8ae87e86b2f1",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Mobile Engineer",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/d1c3451d-e129-4901-a80a-8ae87e86b2f1",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "mobile",
+      "roleName": "모바일",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "kotlin",
+        "swift"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "ashby:bjak:f8282daf-52d5-4ea9-8b2f-6c0f559e9c1c",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Mobile Engineer - AI Finance Agent",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/f8282daf-52d5-4ea9-8b2f-6c0f559e9c1c",
+      "postedAt": "2026-12-01",
+      "employmentType": "FullTime",
+      "role": "mobile",
+      "roleName": "모바일",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "kotlin",
+        "swift"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "lever:gauss-labs:6f6280a6-99b9-461b-9eec-85866d3a40f6",
+      "company": "Gauss Labs",
+      "companySlug": "gauss-labs",
+      "companyType": "korean",
+      "title": "Senior QA Engineer (KR)",
+      "location": "Yeoksam, Seoul, KR",
+      "url": "https://jobs.lever.co/gausslabs/6f6280a6-99b9-461b-9eec-85866d3a40f6",
+      "postedAt": "2026-11-30",
+      "employmentType": "Full-time",
+      "role": "qa",
+      "roleName": "QA",
+      "seniority": "senior",
+      "remote": "hybrid",
+      "stacks": [
+        "python",
+        "typescript",
+        "go",
+        "graphql"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "ashby:bjak:1ac3b80d-893c-402a-8fc9-5d8660602d5b",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Applied AI Engineer - AI Finance Agent",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/1ac3b80d-893c-402a-8fc9-5d8660602d5b",
+      "postedAt": "2026-11-30",
+      "employmentType": "FullTime",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "python",
+        "llm",
+        "rag"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:d3f3a6b6-8ffc-4d5c-a4e2-a80d785931de",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Applied AI Engineer",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/d3f3a6b6-8ffc-4d5c-a4e2-a80d785931de",
+      "postedAt": "2026-11-30",
+      "employmentType": "FullTime",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "python",
+        "typescript",
+        "javascript",
+        "llm",
+        "rag"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "greenhouse:coupang:8428304",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Front-End Engineer (Experimentation Platform team)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428304",
+      "postedAt": "2026-11-29",
+      "employmentType": "",
+      "role": "frontend",
+      "roleName": "프론트엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "typescript",
+        "kotlin",
+        "csharp",
+        "vue",
+        "angular",
+        "spark",
+        "llm",
+        "rag",
+        "aws",
+        "gcp",
+        "azure",
+        "kafka",
+        "bigquery"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:coupang:8420251",
       "company": "쿠팡",
@@ -585,61 +875,6 @@
       "isAi": false
     },
     {
-      "id": "ashby:bjak:1ac3b80d-893c-402a-8fc9-5d8660602d5b",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Applied AI Engineer - AI Finance Agent",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/1ac3b80d-893c-402a-8fc9-5d8660602d5b",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "python",
-        "llm",
-        "rag"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "ashby:bjak:b09bcff8-83aa-431f-b432-1ac9b0459ff5",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Backend Developer",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/b09bcff8-83aa-431f-b432-1ac9b0459ff5",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": false
-    },
-    {
-      "id": "ashby:bjak:1ea2287b-da2f-43d4-a77a-57a06b80f04e",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Full Stack Software Engineer - AI Finance Agent",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/1ea2287b-da2f-43d4-a77a-57a06b80f04e",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "fullstack",
-      "roleName": "풀스택",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": true
-    },
-    {
       "id": "ashby:bjak:3b529240-2452-4d59-acb9-2c8579e3a2e6",
       "company": "BJAK",
       "companySlug": "bjak",
@@ -679,43 +914,6 @@
       "isAi": true
     },
     {
-      "id": "ashby:bjak:0870af41-60eb-45b0-a0f6-a994c72583a8",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Mobile Application Developer - AI Finance Agent",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/0870af41-60eb-45b0-a0f6-a994c72583a8",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "kotlin",
-        "tensorflow"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "ashby:bjak:714f7499-fece-423c-b513-21029f3b9a59",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Backend Software Engineer - AI Finance Agent",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/714f7499-fece-423c-b513-21029f3b9a59",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": true
-    },
-    {
       "id": "ashby:bjak:117be488-47c2-4899-9186-6866d3a81dba",
       "company": "BJAK",
       "companySlug": "bjak",
@@ -731,29 +929,6 @@
       "remote": "remote",
       "stacks": [
         "swift"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "ashby:bjak:d3f3a6b6-8ffc-4d5c-a4e2-a80d785931de",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Applied AI Engineer",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/d3f3a6b6-8ffc-4d5c-a4e2-a80d785931de",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "python",
-        "typescript",
-        "javascript",
-        "llm",
-        "rag"
       ],
       "isAi": true
     },
@@ -814,103 +989,6 @@
         "kotlin"
       ],
       "isAi": false
-    },
-    {
-      "id": "ashby:bjak:04129559-7c61-48dd-8811-db77ea8ae004",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Mobile Application Developer",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/04129559-7c61-48dd-8811-db77ea8ae004",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": false
-    },
-    {
-      "id": "ashby:bjak:39f248be-0d6e-49ea-9aa7-d9d6c291e360",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Mobile Developer - AI Finance Agent",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/39f248be-0d6e-49ea-9aa7-d9d6c291e360",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "kotlin",
-        "tensorflow"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "ashby:bjak:0e752dfa-6396-4e27-856b-fbaca8a10f06",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Full Stack Engineer",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/0e752dfa-6396-4e27-856b-fbaca8a10f06",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "fullstack",
-      "roleName": "풀스택",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "nextjs",
-        "vue"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "ashby:bjak:d1c3451d-e129-4901-a80a-8ae87e86b2f1",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Mobile Engineer",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/d1c3451d-e129-4901-a80a-8ae87e86b2f1",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "kotlin",
-        "swift"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "ashby:bjak:f8282daf-52d5-4ea9-8b2f-6c0f559e9c1c",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Mobile Engineer - AI Finance Agent",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/f8282daf-52d5-4ea9-8b2f-6c0f559e9c1c",
-      "postedAt": "2026-11-23",
-      "employmentType": "FullTime",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "kotlin",
-        "swift"
-      ],
-      "isAi": true
     },
     {
       "id": "greenhouse:anthropic:5480986008",
@@ -1529,26 +1607,6 @@
       "remote": "onsite",
       "stacks": [
         "aws"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8345259",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
-      "postedAt": "2026-11-09",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "kotlin"
       ],
       "isAi": false
     },
@@ -2192,25 +2250,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8287908",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "[Coupang Pay] Staff Back-end Engineer (Global Payments)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8287908",
-      "postedAt": "2026-10-19",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:figma:6225172004",
       "company": "Figma",
       "companySlug": "figma",
@@ -2270,26 +2309,6 @@
         "anthropic",
         "prompt",
         "agent"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "greenhouse:coupang:8239021",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior Staff Data Scientist",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
-      "postedAt": "2026-10-12",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "llm"
       ],
       "isAi": true
     },
@@ -2536,6 +2555,26 @@
       "isAi": false
     },
     {
+      "id": "greenhouse:coupang:8236155",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
+      "postedAt": "2026-09-28",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin"
+      ],
+      "isAi": false
+    },
+    {
       "id": "greenhouse:moloco:8007407003",
       "company": "몰로코",
       "companySlug": "moloco",
@@ -2655,33 +2694,6 @@
       "remote": "onsite",
       "stacks": [
         "gcp"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8222501",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "[Coupang Pay] Senior Platform Engineer (Fintech Developer Platform)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8222501",
-      "postedAt": "2026-09-22",
-      "employmentType": "",
-      "role": "devops",
-      "roleName": "DevOps / 인프라",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "java",
-        "kotlin",
-        "aws",
-        "kubernetes",
-        "docker",
-        "linux",
-        "prometheus",
-        "grafana"
       ],
       "isAi": false
     },
@@ -3241,28 +3253,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:daangn:7980543003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Android (인턴)",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=7980543003",
-      "postedAt": "2026-08-28",
-      "employmentType": "인턴",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "kotlin",
-        "llm",
-        "anthropic",
-        "github-actions"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:krafton:8754084002",
       "company": "크래프톤",
       "companySlug": "krafton",
@@ -3279,28 +3269,6 @@
       "stacks": [
         "unity",
         "unreal"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8160905",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior ~ Staff Security Engineer (Attack Surface Identification)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8160905",
-      "postedAt": "2026-08-27",
-      "employmentType": "",
-      "role": "security",
-      "roleName": "보안",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "aws",
-        "gcp",
-        "azure"
       ],
       "isAi": false
     },
@@ -3544,6 +3512,26 @@
         "cassandra"
       ],
       "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8048155",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff Data Scientist",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+      "postedAt": "2026-08-11",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "computer-vision"
+      ],
+      "isAi": true
     },
     {
       "id": "lever:palantir:d5f11334-3a73-4094-b7e0-d05b54e475b8",
@@ -5142,7 +5130,7 @@
       "company": "당근",
       "companySlug": "daangn",
       "companyType": "korean",
-      "title": "Software Engineer, Backend - Vertical Marketplace (부동산)",
+      "title": "Software Engineer, Backend - 부동산",
       "location": "SEOUL",
       "url": "https://about.daangn.com?gh_jid=5296522003",
       "postedAt": "2022-09-05",
@@ -5159,25 +5147,6 @@
         "ruby",
         "graphql",
         "nodejs"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:daangn:5282170003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, iOS",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=5282170003",
-      "postedAt": "2022-08-24",
-      "employmentType": "정규직",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "github-actions"
       ],
       "isAi": false
     },
@@ -5333,27 +5302,6 @@
         "terraform",
         "github-actions",
         "argocd"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:daangn:4496730003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Android",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=4496730003",
-      "postedAt": "2021-04-29",
-      "employmentType": "정규직",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "unknown",
-      "remote": "hybrid",
-      "stacks": [
-        "kotlin",
-        "llm",
-        "github-actions"
       ],
       "isAi": false
     },
