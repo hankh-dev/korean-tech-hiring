@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-03T20:53:21+00:00",
-  "allKoreaJobs": 735,
+  "generatedAt": "2026-12-04T10:31:49+00:00",
+  "allKoreaJobs": 737,
   "techJobs": 247,
   "jobs": [
+    {
+      "id": "greenhouse:coupang:8445107",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Backend Engineer (GST Product Engineering)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8445107",
+      "postedAt": "2026-12-04",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8428590",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "[쿠팡로지스틱스서비스] 밀크런 운송 관리 및 데이터 분석 담당자 모집",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428590",
+      "postedAt": "2026-12-03",
+      "employmentType": "",
+      "role": "data",
+      "roleName": "데이터",
+      "seniority": "unknown",
+      "remote": "onsite",
+      "stacks": [
+        "python"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:coupang:8441015",
       "company": "쿠팡",
@@ -20,6 +56,28 @@
       "stacks": [
         "python",
         "llm"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "greenhouse:sendbird:8949518002",
+      "company": "센드버드",
+      "companySlug": "sendbird",
+      "companyType": "korean",
+      "title": "Senior Machine Learning Engineer",
+      "location": "Seoul, South Korea",
+      "url": "https://sendbird.com/careers?gh_jid=8949518002",
+      "postedAt": "2026-12-03",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "hybrid",
+      "stacks": [
+        "python",
+        "pytorch",
+        "llm",
+        "agent"
       ],
       "isAi": true
     },
@@ -1204,23 +1262,6 @@
       "isAi": false
     },
     {
-      "id": "ashby:musinsa:6558ad11-1c4a-456a-8761-ab9a4f0e90f2",
-      "company": "무신사",
-      "companySlug": "musinsa",
-      "companyType": "korean",
-      "title": "Product Engineer",
-      "location": "무신사 성수 오피스, South Korea",
-      "url": "https://jobs.ashbyhq.com/musinsa/6558ad11-1c4a-456a-8761-ab9a4f0e90f2",
-      "postedAt": "2026-11-19",
-      "employmentType": "FullTime",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:coupang:8394940",
       "company": "쿠팡",
       "companySlug": "coupang",
@@ -1691,26 +1732,6 @@
       "remote": "onsite",
       "stacks": [
         "aws"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8345259",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
-      "postedAt": "2026-11-09",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "kotlin"
       ],
       "isAi": false
     },
@@ -2658,6 +2679,26 @@
       "isAi": false
     },
     {
+      "id": "greenhouse:coupang:8236155",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
+      "postedAt": "2026-09-28",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin"
+      ],
+      "isAi": false
+    },
+    {
       "id": "greenhouse:moloco:8007407003",
       "company": "몰로코",
       "companySlug": "moloco",
@@ -3123,34 +3164,6 @@
         "clickhouse"
       ],
       "isAi": false
-    },
-    {
-      "id": "greenhouse:databricks:8785057002",
-      "company": "Databricks",
-      "companySlug": "databricks",
-      "companyType": "global",
-      "title": "Specialist Solutions Architect - AI/ML",
-      "location": "Seoul, South Korea",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785057002",
-      "postedAt": "2026-09-10",
-      "employmentType": "",
-      "role": "solutions",
-      "roleName": "솔루션 엔지니어링",
-      "seniority": "unknown",
-      "remote": "hybrid",
-      "stacks": [
-        "llm",
-        "rag",
-        "langchain",
-        "openai",
-        "huggingface",
-        "mlops",
-        "agent",
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "isAi": true
     },
     {
       "id": "greenhouse:coupang:8188040",
@@ -4428,33 +4441,6 @@
       "remote": "onsite",
       "stacks": [
         "llm"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "greenhouse:sendbird:8395379002",
-      "company": "센드버드",
-      "companySlug": "sendbird",
-      "companyType": "korean",
-      "title": "Software Engineer, AI Agent",
-      "location": "Seoul, South Korea",
-      "url": "https://sendbird.com/careers?gh_jid=8395379002",
-      "postedAt": "2026-02-02",
-      "employmentType": "",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "seniority": "unknown",
-      "remote": "hybrid",
-      "stacks": [
-        "python",
-        "llm",
-        "rag",
-        "langchain",
-        "anthropic",
-        "prompt",
-        "agent",
-        "aws",
-        "gcp"
       ],
       "isAi": true
     },
