@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:31:49+00:00",
+  "generatedAt": "2026-12-05T02:46:25+00:00",
   "totals": {
     "allKoreaJobs": 737,
     "techJobs": 247,
@@ -8,8 +8,8 @@
     "remoteJobs": 53,
     "hybridJobs": 46,
     "new7d": 50,
-    "new30d": 93,
-    "stacks": 73
+    "new30d": 91,
+    "stacks": 74
   },
   "stacks": [
     {
@@ -50,11 +50,11 @@
       "name": "LLM",
       "category": "데이터/AI",
       "blurb": "생성형 AI 제품 개발 수요와 함께 언급이 빠르게 늘고 있습니다.",
-      "count": 68,
-      "share": 28,
+      "count": 67,
+      "share": 27,
       "new7d": 8,
-      "delta7d": 4,
-      "deltaPct": 100,
+      "delta7d": 5,
+      "deltaPct": 167,
       "companies": [
         {
           "name": "크래프톤",
@@ -62,7 +62,7 @@
         },
         {
           "name": "쿠팡",
-          "count": 16
+          "count": 15
         },
         {
           "name": "채널톡",
@@ -1892,6 +1892,23 @@
       ]
     },
     {
+      "slug": "computer-vision",
+      "name": "컴퓨터 비전",
+      "category": "데이터/AI",
+      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
+      "count": 1,
+      "share": 0,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 1
+        }
+      ]
+    },
+    {
       "slug": "elasticsearch",
       "name": "Elasticsearch",
       "category": "인프라",
@@ -3161,11 +3178,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-05",
-      "jobs": 2,
-      "ai": 0
-    },
-    {
       "date": "2026-11-06",
       "jobs": 0,
       "ai": 0
@@ -3309,6 +3321,11 @@
       "date": "2026-12-04",
       "jobs": 1,
       "ai": 0
+    },
+    {
+      "date": "2026-12-05",
+      "jobs": 0,
+      "ai": 0
     }
   ],
   "weekly": [
@@ -3318,23 +3335,23 @@
       "start": "2026-10-12",
       "end": "2026-10-18",
       "partial": false,
-      "jobs": 3,
+      "jobs": 2,
       "aiShare": 100,
-      "remoteShare": 67,
+      "remoteShare": 100,
       "topStacks": [
         {
           "slug": "python",
           "name": "Python",
-          "count": 3
-        },
-        {
-          "slug": "llm",
-          "name": "LLM",
           "count": 2
         },
         {
           "slug": "mlops",
           "name": "MLOps",
+          "count": 1
+        },
+        {
+          "slug": "typescript",
+          "name": "TypeScript",
           "count": 1
         }
       ],
@@ -3342,7 +3359,7 @@
         {
           "slug": "ml",
           "name": "ML / AI",
-          "count": 2
+          "count": 1
         },
         {
           "slug": "solutions",
