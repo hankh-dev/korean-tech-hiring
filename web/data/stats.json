@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:46:25+00:00",
+  "generatedAt": "2026-12-06T02:05:43+00:00",
   "totals": {
     "allKoreaJobs": 737,
     "techJobs": 247,
@@ -7,8 +7,8 @@
     "aiJobs": 64,
     "remoteJobs": 53,
     "hybridJobs": 46,
-    "new7d": 50,
-    "new30d": 91,
+    "new7d": 49,
+    "new30d": 92,
     "stacks": 74
   },
   "stacks": [
@@ -19,9 +19,9 @@
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
       "count": 98,
       "share": 40,
-      "new7d": 9,
-      "delta7d": 4,
-      "deltaPct": 80,
+      "new7d": 8,
+      "delta7d": 2,
+      "deltaPct": 33,
       "companies": [
         {
           "name": "쿠팡",
@@ -52,9 +52,9 @@
       "blurb": "생성형 AI 제품 개발 수요와 함께 언급이 빠르게 늘고 있습니다.",
       "count": 67,
       "share": 27,
-      "new7d": 8,
-      "delta7d": 5,
-      "deltaPct": 167,
+      "new7d": 7,
+      "delta7d": 3,
+      "deltaPct": 75,
       "companies": [
         {
           "name": "크래프톤",
@@ -85,9 +85,9 @@
       "blurb": "국내 채용 공고에서 가장 많이 언급되는 클라우드 플랫폼입니다.",
       "count": 60,
       "share": 24,
-      "new7d": 2,
-      "delta7d": -3,
-      "deltaPct": -60,
+      "new7d": 1,
+      "delta7d": -5,
+      "deltaPct": -83,
       "companies": [
         {
           "name": "쿠팡",
@@ -151,9 +151,9 @@
       "blurb": "데이터·ML 워크로드에서 자주 선택되는 클라우드입니다.",
       "count": 43,
       "share": 17,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "쿠팡",
@@ -184,9 +184,9 @@
       "blurb": "대규모 백엔드와 금융·커머스 시스템에서 꾸준히 수요가 큰 언어입니다.",
       "count": 43,
       "share": 17,
-      "new7d": 1,
-      "delta7d": -2,
-      "deltaPct": -67,
+      "new7d": 0,
+      "delta7d": -4,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "쿠팡",
@@ -217,9 +217,9 @@
       "blurb": "안드로이드 네이티브와 서버 개발에서 함께 쓰입니다.",
       "count": 39,
       "share": 16,
-      "new7d": 9,
-      "delta7d": 7,
-      "deltaPct": 350,
+      "new7d": 8,
+      "delta7d": 5,
+      "deltaPct": 167,
       "companies": [
         {
           "name": "쿠팡",
@@ -283,9 +283,9 @@
       "blurb": "대용량 이벤트 스트리밍과 데이터 파이프라인의 핵심입니다.",
       "count": 27,
       "share": 11,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "쿠팡",
@@ -316,9 +316,9 @@
       "blurb": "엔터프라이즈 환경에서 널리 쓰이는 클라우드 플랫폼입니다.",
       "count": 25,
       "share": 10,
-      "new7d": 2,
-      "delta7d": 2,
-      "deltaPct": null,
+      "new7d": 1,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -349,9 +349,9 @@
       "blurb": "대규모 분산 데이터 처리에 사용됩니다.",
       "count": 24,
       "share": 10,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "new7d": 0,
+      "delta7d": -2,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "쿠팡",
@@ -382,9 +382,9 @@
       "blurb": "프론트엔드와 Node.js 백엔드에서 타입 안정성을 위해 널리 사용됩니다.",
       "count": 22,
       "share": 9,
-      "new7d": 3,
-      "delta7d": 2,
-      "deltaPct": 200,
+      "new7d": 2,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -580,9 +580,9 @@
       "blurb": "검색과 생성형 AI를 결합한 사내 지식 서비스에서 주목받습니다.",
       "count": 14,
       "share": 6,
-      "new7d": 4,
-      "delta7d": 3,
-      "deltaPct": 300,
+      "new7d": 3,
+      "delta7d": 1,
+      "deltaPct": 50,
       "companies": [
         {
           "name": "크래프톤",
@@ -613,9 +613,9 @@
       "blurb": "GCP의 서버리스 데이터 웨어하우스입니다.",
       "count": 14,
       "share": 6,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "몰로코",
@@ -1326,9 +1326,9 @@
       "blurb": "국내 SI·커머스 프론트엔드에서 꾸준히 사용되는 프레임워크입니다.",
       "count": 4,
       "share": 2,
-      "new7d": 2,
-      "delta7d": 2,
-      "deltaPct": null,
+      "new7d": 1,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -1472,9 +1472,9 @@
       "blurb": "게임(Unity)과 엔터프라이즈 백엔드에서 널리 쓰입니다.",
       "count": 3,
       "share": 1,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "쿠팡",
@@ -1497,9 +1497,9 @@
       "blurb": "대규모 엔터프라이즈 웹 애플리케이션에서 사용됩니다.",
       "count": 3,
       "share": 1,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "쿠팡",
@@ -2098,7 +2098,7 @@
       "jobCount": 76,
       "aiCount": 10,
       "remoteCount": 8,
-      "posted7d": 6,
+      "posted7d": 5,
       "latestPostedAt": "2026-12-04",
       "topStacks": [
         {
@@ -3178,11 +3178,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-06",
-      "jobs": 0,
-      "ai": 0
-    },
-    {
       "date": "2026-11-07",
       "jobs": 1,
       "ai": 0
@@ -3194,7 +3189,7 @@
     },
     {
       "date": "2026-11-09",
-      "jobs": 2,
+      "jobs": 3,
       "ai": 1
     },
     {
@@ -3324,6 +3319,11 @@
     },
     {
       "date": "2026-12-05",
+      "jobs": 0,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-06",
       "jobs": 0,
       "ai": 0
     }
@@ -3491,9 +3491,9 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "partial": false,
-      "jobs": 14,
-      "aiShare": 21,
-      "remoteShare": 21,
+      "jobs": 15,
+      "aiShare": 20,
+      "remoteShare": 20,
       "topStacks": [
         {
           "slug": "python",
@@ -3513,13 +3513,13 @@
       ],
       "topRoles": [
         {
-          "slug": "ml",
-          "name": "ML / AI",
+          "slug": "backend",
+          "name": "백엔드",
           "count": 3
         },
         {
-          "slug": "security",
-          "name": "보안",
+          "slug": "ml",
+          "name": "ML / AI",
           "count": 3
         }
       ]

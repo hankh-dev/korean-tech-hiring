@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:46:25+00:00",
+  "generatedAt": "2026-12-06T02:05:43+00:00",
   "reports": [
     {
       "slug": "2026-w49",
@@ -7,7 +7,7 @@
       "label": "2026년 11월 5주차",
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "partial": true,
+      "partial": false,
       "title": "2026년 11월 5주차 테크 채용 리포트",
       "summary": "2026년 11월 5주차(11/30~12/6) 국내 테크 기업의 신규 개발 공고는 49건이었습니다. 가장 많이 언급된 스택은 Python(8건), 가장 많은 직군은 소프트웨어 엔지니어링(21건)입니다.",
       "sections": [
@@ -326,23 +326,23 @@
       "end": "2026-11-15",
       "partial": false,
       "title": "2026년 11월 2주차 테크 채용 리포트",
-      "summary": "2026년 11월 2주차(11/9~11/15) 국내 테크 기업의 신규 개발 공고는 14건이었습니다. 가장 많이 언급된 스택은 Python(7건), 가장 많은 직군은 ML / AI(3건)입니다.",
+      "summary": "2026년 11월 2주차(11/9~11/15) 국내 테크 기업의 신규 개발 공고는 15건이었습니다. 가장 많이 언급된 스택은 Python(7건), 가장 많은 직군은 백엔드(3건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 14건, AI 관련 3건(21%), 원격·하이브리드 3건(21%)입니다."
+          "body": "신규 개발 공고 15건, AI 관련 3건(20%), 원격·하이브리드 3건(20%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 7건, AI 에이전트 5건, Kubernetes 5건, AWS 5건, LLM 4건"
+          "body": "Python 7건, AI 에이전트 5건, Kubernetes 5건, Java 5건, AWS 5건"
         },
         {
           "heading": "직군 분포",
-          "body": "ML / AI 3건, 보안 3건, DevOps / 인프라 2건"
+          "body": "백엔드 3건, ML / AI 3건, 보안 3건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 10건, 채널톡 2건, 크래프톤 1건, Anthropic 1건"
+          "body": "쿠팡 11건, 채널톡 2건, 크래프톤 1건, Anthropic 1건"
         },
         {
           "heading": "관찰",
@@ -350,10 +350,10 @@
         }
       ],
       "stats": {
-        "jobs": 14,
+        "jobs": 15,
         "aiJobs": 3,
-        "aiShare": 21,
-        "remoteShare": 21,
+        "aiShare": 20,
+        "remoteShare": 20,
         "topStacks": [
           {
             "slug": "python",
@@ -371,17 +371,22 @@
             "count": 5
           },
           {
-            "slug": "aws",
-            "name": "AWS",
+            "slug": "java",
+            "name": "Java",
             "count": 5
           },
           {
-            "slug": "llm",
-            "name": "LLM",
-            "count": 4
+            "slug": "aws",
+            "name": "AWS",
+            "count": 5
           }
         ],
         "topRoles": [
+          {
+            "slug": "backend",
+            "name": "백엔드",
+            "count": 3
+          },
           {
             "slug": "ml",
             "name": "ML / AI",
@@ -391,18 +396,13 @@
             "slug": "security",
             "name": "보안",
             "count": 3
-          },
-          {
-            "slug": "devops",
-            "name": "DevOps / 인프라",
-            "count": 2
           }
         ],
         "topCompanies": [
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 10
+            "count": 11
           },
           {
             "slug": "channel-corp",
