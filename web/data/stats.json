@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T02:05:43+00:00",
+  "generatedAt": "2026-12-07T02:17:28+00:00",
   "totals": {
-    "allKoreaJobs": 737,
-    "techJobs": 247,
+    "allKoreaJobs": 728,
+    "techJobs": 240,
     "companies": 22,
     "aiJobs": 64,
     "remoteJobs": 53,
     "hybridJobs": 46,
-    "new7d": 49,
-    "new30d": 92,
+    "new7d": 46,
+    "new30d": 84,
     "stacks": 74
   },
   "stacks": [
@@ -17,11 +17,11 @@
       "name": "Python",
       "category": "언어",
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
-      "count": 98,
+      "count": 97,
       "share": 40,
-      "new7d": 8,
-      "delta7d": 2,
-      "deltaPct": 33,
+      "new7d": 5,
+      "delta7d": -4,
+      "deltaPct": -44,
       "companies": [
         {
           "name": "쿠팡",
@@ -29,7 +29,7 @@
         },
         {
           "name": "당근",
-          "count": 9
+          "count": 8
         },
         {
           "name": "몰로코",
@@ -50,11 +50,11 @@
       "name": "LLM",
       "category": "데이터/AI",
       "blurb": "생성형 AI 제품 개발 수요와 함께 언급이 빠르게 늘고 있습니다.",
-      "count": 67,
+      "count": 65,
       "share": 27,
-      "new7d": 7,
-      "delta7d": 3,
-      "deltaPct": 75,
+      "new7d": 5,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "크래프톤",
@@ -70,7 +70,7 @@
         },
         {
           "name": "당근",
-          "count": 8
+          "count": 6
         },
         {
           "name": "OpenAI",
@@ -83,22 +83,22 @@
       "name": "AWS",
       "category": "인프라",
       "blurb": "국내 채용 공고에서 가장 많이 언급되는 클라우드 플랫폼입니다.",
-      "count": 60,
-      "share": 24,
+      "count": 59,
+      "share": 25,
       "new7d": 1,
-      "delta7d": -5,
-      "deltaPct": -83,
+      "delta7d": -4,
+      "deltaPct": -80,
       "companies": [
         {
           "name": "쿠팡",
           "count": 27
         },
         {
-          "name": "당근",
-          "count": 7
+          "name": "크래프톤",
+          "count": 6
         },
         {
-          "name": "크래프톤",
+          "name": "당근",
           "count": 6
         },
         {
@@ -116,19 +116,15 @@
       "name": "Kubernetes",
       "category": "인프라",
       "blurb": "컨테이너 오케스트레이션 표준으로, DevOps·플랫폼 직군의 필수 역량입니다.",
-      "count": 52,
+      "count": 50,
       "share": 21,
       "new7d": 1,
-      "delta7d": -4,
-      "deltaPct": -80,
+      "delta7d": -3,
+      "deltaPct": -75,
       "companies": [
         {
           "name": "쿠팡",
           "count": 17
-        },
-        {
-          "name": "당근",
-          "count": 9
         },
         {
           "name": "크래프톤",
@@ -136,6 +132,10 @@
         },
         {
           "name": "채널톡",
+          "count": 7
+        },
+        {
+          "name": "당근",
           "count": 7
         },
         {
@@ -150,7 +150,7 @@
       "category": "인프라",
       "blurb": "데이터·ML 워크로드에서 자주 선택되는 클라우드입니다.",
       "count": 43,
-      "share": 17,
+      "share": 18,
       "new7d": 1,
       "delta7d": -1,
       "deltaPct": -50,
@@ -183,7 +183,7 @@
       "category": "언어",
       "blurb": "대규모 백엔드와 금융·커머스 시스템에서 꾸준히 수요가 큰 언어입니다.",
       "count": 43,
-      "share": 17,
+      "share": 18,
       "new7d": 0,
       "delta7d": -4,
       "deltaPct": -100,
@@ -211,45 +211,12 @@
       ]
     },
     {
-      "slug": "kotlin",
-      "name": "Kotlin",
-      "category": "언어",
-      "blurb": "안드로이드 네이티브와 서버 개발에서 함께 쓰입니다.",
-      "count": 39,
-      "share": 16,
-      "new7d": 8,
-      "delta7d": 5,
-      "deltaPct": 167,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 17
-        },
-        {
-          "name": "BJAK",
-          "count": 8
-        },
-        {
-          "name": "당근",
-          "count": 7
-        },
-        {
-          "name": "채널톡",
-          "count": 2
-        },
-        {
-          "name": "몰로코",
-          "count": 2
-        }
-      ]
-    },
-    {
       "slug": "agent",
       "name": "AI 에이전트",
       "category": "데이터/AI",
       "blurb": "AI 에이전트 구축 경험이 채용 요건으로 등장하고 있습니다.",
-      "count": 36,
-      "share": 15,
+      "count": 33,
+      "share": 14,
       "new7d": 4,
       "delta7d": 1,
       "deltaPct": 33,
@@ -260,11 +227,11 @@
         },
         {
           "name": "쿠팡",
-          "count": 7
+          "count": 5
         },
         {
           "name": "당근",
-          "count": 5
+          "count": 4
         },
         {
           "name": "채널톡",
@@ -277,34 +244,34 @@
       ]
     },
     {
-      "slug": "kafka",
-      "name": "Kafka",
-      "category": "데이터베이스",
-      "blurb": "대용량 이벤트 스트리밍과 데이터 파이프라인의 핵심입니다.",
-      "count": 27,
-      "share": 11,
-      "new7d": 1,
-      "delta7d": -1,
-      "deltaPct": -50,
+      "slug": "kotlin",
+      "name": "Kotlin",
+      "category": "언어",
+      "blurb": "안드로이드 네이티브와 서버 개발에서 함께 쓰입니다.",
+      "count": 33,
+      "share": 14,
+      "new7d": 8,
+      "delta7d": 5,
+      "deltaPct": 167,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 10
+          "count": 13
+        },
+        {
+          "name": "BJAK",
+          "count": 8
         },
         {
           "name": "당근",
-          "count": 7
-        },
-        {
-          "name": "몰로코",
-          "count": 3
+          "count": 5
         },
         {
           "name": "채널톡",
           "count": 2
         },
         {
-          "name": "Gauss Labs",
+          "name": "몰로코",
           "count": 2
         }
       ]
@@ -343,6 +310,39 @@
       ]
     },
     {
+      "slug": "kafka",
+      "name": "Kafka",
+      "category": "데이터베이스",
+      "blurb": "대용량 이벤트 스트리밍과 데이터 파이프라인의 핵심입니다.",
+      "count": 24,
+      "share": 10,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 10
+        },
+        {
+          "name": "당근",
+          "count": 4
+        },
+        {
+          "name": "몰로코",
+          "count": 3
+        },
+        {
+          "name": "채널톡",
+          "count": 2
+        },
+        {
+          "name": "Gauss Labs",
+          "count": 2
+        }
+      ]
+    },
+    {
       "slug": "spark",
       "name": "Apache Spark",
       "category": "데이터/AI",
@@ -376,48 +376,15 @@
       ]
     },
     {
-      "slug": "typescript",
-      "name": "TypeScript",
-      "category": "언어",
-      "blurb": "프론트엔드와 Node.js 백엔드에서 타입 안정성을 위해 널리 사용됩니다.",
-      "count": 22,
-      "share": 9,
-      "new7d": 2,
-      "delta7d": 0,
-      "deltaPct": 0,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 5
-        },
-        {
-          "name": "당근",
-          "count": 3
-        },
-        {
-          "name": "크래프톤",
-          "count": 3
-        },
-        {
-          "name": "몰로코",
-          "count": 2
-        },
-        {
-          "name": "채널톡",
-          "count": 2
-        }
-      ]
-    },
-    {
       "slug": "javascript",
       "name": "JavaScript",
       "category": "언어",
       "blurb": "웹 프론트엔드의 기본 언어로, React·Vue 생태계의 기반입니다.",
       "count": 21,
       "share": 9,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "쿠팡",
@@ -442,12 +409,45 @@
       ]
     },
     {
+      "slug": "typescript",
+      "name": "TypeScript",
+      "category": "언어",
+      "blurb": "프론트엔드와 Node.js 백엔드에서 타입 안정성을 위해 널리 사용됩니다.",
+      "count": 21,
+      "share": 9,
+      "new7d": 0,
+      "delta7d": -4,
+      "deltaPct": -100,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 5
+        },
+        {
+          "name": "크래프톤",
+          "count": 3
+        },
+        {
+          "name": "몰로코",
+          "count": 2
+        },
+        {
+          "name": "채널톡",
+          "count": 2
+        },
+        {
+          "name": "당근",
+          "count": 2
+        }
+      ]
+    },
+    {
       "slug": "docker",
       "name": "Docker",
       "category": "인프라",
       "blurb": "개발·배포 환경을 통일하는 기본 도구입니다.",
       "count": 16,
-      "share": 6,
+      "share": 7,
       "new7d": 0,
       "delta7d": -1,
       "deltaPct": -100,
@@ -475,39 +475,6 @@
       ]
     },
     {
-      "slug": "anthropic",
-      "name": "Anthropic / Claude",
-      "category": "데이터/AI",
-      "blurb": "Claude API 기반 서비스와 AI 에이전트 개발에서 언급됩니다.",
-      "count": 15,
-      "share": 6,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
-      "companies": [
-        {
-          "name": "크래프톤",
-          "count": 4
-        },
-        {
-          "name": "쿠팡",
-          "count": 4
-        },
-        {
-          "name": "채널톡",
-          "count": 3
-        },
-        {
-          "name": "몰로코",
-          "count": 1
-        },
-        {
-          "name": "당근",
-          "count": 1
-        }
-      ]
-    },
-    {
       "slug": "terraform",
       "name": "Terraform",
       "category": "인프라",
@@ -515,7 +482,7 @@
       "count": 15,
       "share": 6,
       "new7d": 0,
-      "delta7d": -3,
+      "delta7d": -2,
       "deltaPct": -100,
       "companies": [
         {
@@ -541,48 +508,15 @@
       ]
     },
     {
-      "slug": "redis",
-      "name": "Redis",
-      "category": "데이터베이스",
-      "blurb": "캐시·세션·큐 용도로 폭넓게 사용됩니다.",
-      "count": 14,
-      "share": 6,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "당근",
-          "count": 7
-        },
-        {
-          "name": "쿠팡",
-          "count": 3
-        },
-        {
-          "name": "Xsolla",
-          "count": 2
-        },
-        {
-          "name": "채널톡",
-          "count": 1
-        },
-        {
-          "name": "루닛",
-          "count": 1
-        }
-      ]
-    },
-    {
       "slug": "rag",
       "name": "RAG",
       "category": "데이터/AI",
       "blurb": "검색과 생성형 AI를 결합한 사내 지식 서비스에서 주목받습니다.",
       "count": 14,
       "share": 6,
-      "new7d": 3,
-      "delta7d": 1,
-      "deltaPct": 50,
+      "new7d": 1,
+      "delta7d": -3,
+      "deltaPct": -75,
       "companies": [
         {
           "name": "크래프톤",
@@ -607,30 +541,34 @@
       ]
     },
     {
-      "slug": "bigquery",
-      "name": "BigQuery",
-      "category": "데이터베이스",
-      "blurb": "GCP의 서버리스 데이터 웨어하우스입니다.",
+      "slug": "anthropic",
+      "name": "Anthropic / Claude",
+      "category": "데이터/AI",
+      "blurb": "Claude API 기반 서비스와 AI 에이전트 개발에서 언급됩니다.",
       "count": 14,
       "share": 6,
-      "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "new7d": 1,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
-          "name": "몰로코",
-          "count": 6
-        },
-        {
-          "name": "당근",
-          "count": 5
-        },
-        {
-          "name": "채널톡",
-          "count": 2
+          "name": "크래프톤",
+          "count": 4
         },
         {
           "name": "쿠팡",
+          "count": 4
+        },
+        {
+          "name": "채널톡",
+          "count": 3
+        },
+        {
+          "name": "몰로코",
+          "count": 1
+        },
+        {
+          "name": "Cohere",
           "count": 1
         }
       ]
@@ -669,6 +607,35 @@
       ]
     },
     {
+      "slug": "bigquery",
+      "name": "BigQuery",
+      "category": "데이터베이스",
+      "blurb": "GCP의 서버리스 데이터 웨어하우스입니다.",
+      "count": 12,
+      "share": 5,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
+      "companies": [
+        {
+          "name": "몰로코",
+          "count": 6
+        },
+        {
+          "name": "당근",
+          "count": 3
+        },
+        {
+          "name": "채널톡",
+          "count": 2
+        },
+        {
+          "name": "쿠팡",
+          "count": 1
+        }
+      ]
+    },
+    {
       "slug": "airflow",
       "name": "Airflow",
       "category": "데이터/AI",
@@ -698,11 +665,44 @@
       ]
     },
     {
+      "slug": "redis",
+      "name": "Redis",
+      "category": "데이터베이스",
+      "blurb": "캐시·세션·큐 용도로 폭넓게 사용됩니다.",
+      "count": 11,
+      "share": 5,
+      "new7d": 1,
+      "delta7d": 1,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "당근",
+          "count": 4
+        },
+        {
+          "name": "쿠팡",
+          "count": 3
+        },
+        {
+          "name": "Xsolla",
+          "count": 2
+        },
+        {
+          "name": "채널톡",
+          "count": 1
+        },
+        {
+          "name": "루닛",
+          "count": 1
+        }
+      ]
+    },
+    {
       "slug": "nodejs",
       "name": "Node.js",
       "category": "백엔드",
       "blurb": "API 서버와 풀스택 개발에서 빠르게 도입되는 런타임입니다.",
-      "count": 12,
+      "count": 11,
       "share": 5,
       "new7d": 0,
       "delta7d": 0,
@@ -714,7 +714,7 @@
         },
         {
           "name": "당근",
-          "count": 4
+          "count": 3
         },
         {
           "name": "크래프톤",
@@ -726,31 +726,6 @@
         },
         {
           "name": "채널톡",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "grpc",
-      "name": "gRPC",
-      "category": "백엔드",
-      "blurb": "마이크로서비스 간 고성능 RPC 통신에 사용됩니다.",
-      "count": 10,
-      "share": 4,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
-      "companies": [
-        {
-          "name": "당근",
-          "count": 8
-        },
-        {
-          "name": "쿠팡",
-          "count": 1
-        },
-        {
-          "name": "몰로코",
           "count": 1
         }
       ]
@@ -822,89 +797,6 @@
       ]
     },
     {
-      "slug": "mysql",
-      "name": "MySQL",
-      "category": "데이터베이스",
-      "blurb": "국내 웹 서비스에서 여전히 널리 쓰이는 관계형 DB입니다.",
-      "count": 9,
-      "share": 4,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "당근",
-          "count": 6
-        },
-        {
-          "name": "몰로코",
-          "count": 2
-        },
-        {
-          "name": "쿠팡",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "swift",
-      "name": "Swift",
-      "category": "언어",
-      "blurb": "iOS·macOS 앱 개발의 표준 언어입니다.",
-      "count": 9,
-      "share": 4,
-      "new7d": 4,
-      "delta7d": 4,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "BJAK",
-          "count": 4
-        },
-        {
-          "name": "쿠팡",
-          "count": 4
-        },
-        {
-          "name": "채널톡",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "grafana",
-      "name": "Grafana",
-      "category": "인프라",
-      "blurb": "메트릭·로그 시각화 대시보드 도구입니다.",
-      "count": 9,
-      "share": 4,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "크래프톤",
-          "count": 3
-        },
-        {
-          "name": "당근",
-          "count": 2
-        },
-        {
-          "name": "쿠팡",
-          "count": 2
-        },
-        {
-          "name": "Gauss Labs",
-          "count": 1
-        },
-        {
-          "name": "루닛",
-          "count": 1
-        }
-      ]
-    },
-    {
       "slug": "pytorch",
       "name": "PyTorch",
       "category": "데이터/AI",
@@ -971,15 +863,65 @@
       ]
     },
     {
+      "slug": "grpc",
+      "name": "gRPC",
+      "category": "백엔드",
+      "blurb": "마이크로서비스 간 고성능 RPC 통신에 사용됩니다.",
+      "count": 7,
+      "share": 3,
+      "new7d": 1,
+      "delta7d": 0,
+      "deltaPct": 0,
+      "companies": [
+        {
+          "name": "당근",
+          "count": 5
+        },
+        {
+          "name": "쿠팡",
+          "count": 1
+        },
+        {
+          "name": "몰로코",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "swift",
+      "name": "Swift",
+      "category": "언어",
+      "blurb": "iOS·macOS 앱 개발의 표준 언어입니다.",
+      "count": 7,
+      "share": 3,
+      "new7d": 4,
+      "delta7d": 4,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "BJAK",
+          "count": 4
+        },
+        {
+          "name": "쿠팡",
+          "count": 2
+        },
+        {
+          "name": "채널톡",
+          "count": 1
+        }
+      ]
+    },
+    {
       "slug": "graphql",
       "name": "GraphQL",
       "category": "백엔드",
       "blurb": "클라이언트가 필요한 데이터를 직접 요청하는 API 쿼리 언어입니다.",
       "count": 7,
       "share": 3,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "당근",
@@ -1042,10 +984,10 @@
       ]
     },
     {
-      "slug": "github-actions",
-      "name": "GitHub Actions",
+      "slug": "grafana",
+      "name": "Grafana",
       "category": "인프라",
-      "blurb": "GitHub 기반 CI/CD 자동화의 기본 도구로 자리 잡았습니다.",
+      "blurb": "메트릭·로그 시각화 대시보드 도구입니다.",
       "count": 7,
       "share": 3,
       "new7d": 0,
@@ -1054,22 +996,43 @@
       "companies": [
         {
           "name": "크래프톤",
-          "count": 2
+          "count": 3
         },
         {
-          "name": "루닛",
+          "name": "쿠팡",
           "count": 2
-        },
-        {
-          "name": "당근",
-          "count": 1
         },
         {
           "name": "Gauss Labs",
           "count": 1
         },
         {
-          "name": "채널톡",
+          "name": "루닛",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "mysql",
+      "name": "MySQL",
+      "category": "데이터베이스",
+      "blurb": "국내 웹 서비스에서 여전히 널리 쓰이는 관계형 DB입니다.",
+      "count": 6,
+      "share": 2,
+      "new7d": 1,
+      "delta7d": 1,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "당근",
+          "count": 3
+        },
+        {
+          "name": "몰로코",
+          "count": 2
+        },
+        {
+          "name": "쿠팡",
           "count": 1
         }
       ]
@@ -1158,31 +1121,10 @@
       ]
     },
     {
-      "slug": "mongodb",
-      "name": "MongoDB",
-      "category": "데이터베이스",
-      "blurb": "유연한 스키마의 문서형 데이터베이스입니다.",
-      "count": 6,
-      "share": 2,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "당근",
-          "count": 3
-        },
-        {
-          "name": "Gauss Labs",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "slug": "openai",
-      "name": "OpenAI API",
-      "category": "데이터/AI",
-      "blurb": "GPT API를 활용한 제품 개발 공고에서 자주 등장합니다.",
+      "slug": "github-actions",
+      "name": "GitHub Actions",
+      "category": "인프라",
+      "blurb": "GitHub 기반 CI/CD 자동화의 기본 도구로 자리 잡았습니다.",
       "count": 6,
       "share": 2,
       "new7d": 0,
@@ -1194,15 +1136,11 @@
           "count": 2
         },
         {
-          "name": "당근",
-          "count": 1
+          "name": "루닛",
+          "count": 2
         },
         {
-          "name": "쿠팡",
-          "count": 1
-        },
-        {
-          "name": "센드버드",
+          "name": "Gauss Labs",
           "count": 1
         },
         {
@@ -1295,6 +1233,56 @@
       ]
     },
     {
+      "slug": "openai",
+      "name": "OpenAI API",
+      "category": "데이터/AI",
+      "blurb": "GPT API를 활용한 제품 개발 공고에서 자주 등장합니다.",
+      "count": 5,
+      "share": 2,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "크래프톤",
+          "count": 2
+        },
+        {
+          "name": "쿠팡",
+          "count": 1
+        },
+        {
+          "name": "센드버드",
+          "count": 1
+        },
+        {
+          "name": "채널톡",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "mongodb",
+      "name": "MongoDB",
+      "category": "데이터베이스",
+      "blurb": "유연한 스키마의 문서형 데이터베이스입니다.",
+      "count": 5,
+      "share": 2,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "Gauss Labs",
+          "count": 3
+        },
+        {
+          "name": "당근",
+          "count": 2
+        }
+      ]
+    },
+    {
       "slug": "scala",
       "name": "Scala",
       "category": "언어",
@@ -1347,9 +1335,9 @@
       "blurb": "클라우드·인프라·대규모 트래픽 서비스에서 선호되는 언어입니다.",
       "count": 4,
       "share": 2,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "Gauss Labs",
@@ -1391,52 +1379,6 @@
         {
           "name": "센드버드",
           "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "spring",
-      "name": "Spring",
-      "category": "백엔드",
-      "blurb": "국내 대기업·금융권 백엔드의 사실상 표준 프레임워크입니다.",
-      "count": 4,
-      "share": 2,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "당근",
-          "count": 1
-        },
-        {
-          "name": "쿠팡",
-          "count": 1
-        },
-        {
-          "name": "루닛",
-          "count": 1
-        },
-        {
-          "name": "채널톡",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "flutter",
-      "name": "Flutter",
-      "category": "모바일",
-      "blurb": "Dart 기반 크로스플랫폼 앱 프레임워크입니다.",
-      "count": 4,
-      "share": 2,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 4
         }
       ]
     },
@@ -1508,10 +1450,10 @@
       ]
     },
     {
-      "slug": "dynamodb",
-      "name": "DynamoDB",
-      "category": "데이터베이스",
-      "blurb": "AWS의 완전관리형 NoSQL 데이터베이스입니다.",
+      "slug": "spring",
+      "name": "Spring",
+      "category": "백엔드",
+      "blurb": "국내 대기업·금융권 백엔드의 사실상 표준 프레임워크입니다.",
       "count": 3,
       "share": 1,
       "new7d": 0,
@@ -1519,11 +1461,15 @@
       "deltaPct": null,
       "companies": [
         {
-          "name": "당근",
-          "count": 2
+          "name": "쿠팡",
+          "count": 1
         },
         {
-          "name": "쿠팡",
+          "name": "루닛",
+          "count": 1
+        },
+        {
+          "name": "채널톡",
           "count": 1
         }
       ]
@@ -1579,43 +1525,22 @@
       ]
     },
     {
-      "slug": "opensearch",
-      "name": "OpenSearch",
-      "category": "인프라",
-      "blurb": "오픈소스 분산 검색·분석 엔진입니다.",
+      "slug": "dynamodb",
+      "name": "DynamoDB",
+      "category": "데이터베이스",
+      "blurb": "AWS의 완전관리형 NoSQL 데이터베이스입니다.",
       "count": 2,
       "share": 1,
       "new7d": 0,
       "delta7d": 0,
       "deltaPct": null,
       "companies": [
-        {
-          "name": "당근",
-          "count": 1
-        },
         {
           "name": "쿠팡",
           "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "rabbitmq",
-      "name": "RabbitMQ",
-      "category": "데이터베이스",
-      "blurb": "서비스 간 메시지 큐로 사용됩니다.",
-      "count": 2,
-      "share": 1,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "당근",
-          "count": 1
         },
         {
-          "name": "루닛",
+          "name": "당근",
           "count": 1
         }
       ]
@@ -1680,6 +1605,23 @@
       "name": "NestJS",
       "category": "백엔드",
       "blurb": "TypeScript 기반의 구조화된 Node.js 프레임워크입니다.",
+      "count": 2,
+      "share": 1,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "slug": "flutter",
+      "name": "Flutter",
+      "category": "모바일",
+      "blurb": "Dart 기반 크로스플랫폼 앱 프레임워크입니다.",
       "count": 2,
       "share": 1,
       "new7d": 0,
@@ -1807,6 +1749,23 @@
       ]
     },
     {
+      "slug": "opensearch",
+      "name": "OpenSearch",
+      "category": "인프라",
+      "blurb": "오픈소스 분산 검색·분석 엔진입니다.",
+      "count": 1,
+      "share": 0,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 1
+        }
+      ]
+    },
+    {
       "slug": "jenkins",
       "name": "Jenkins",
       "category": "인프라",
@@ -1819,6 +1778,23 @@
       "companies": [
         {
           "name": "크래프톤",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "rabbitmq",
+      "name": "RabbitMQ",
+      "category": "데이터베이스",
+      "blurb": "서비스 간 메시지 큐로 사용됩니다.",
+      "count": 1,
+      "share": 0,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "루닛",
           "count": 1
         }
       ]
@@ -1949,21 +1925,14 @@
       "name": "소프트웨어 엔지니어링",
       "blurb": "직무가 세분화되지 않은 소프트웨어 개발 직군입니다.",
       "count": 47,
-      "share": 19
+      "share": 20
     },
     {
       "slug": "ml",
       "name": "ML / AI",
       "blurb": "모델 연구·학습·평가와 AI 제품화를 담당합니다.",
       "count": 38,
-      "share": 15
-    },
-    {
-      "slug": "backend",
-      "name": "백엔드",
-      "blurb": "서버·API·데이터베이스를 설계하고 운영하는 직군입니다.",
-      "count": 33,
-      "share": 13
+      "share": 16
     },
     {
       "slug": "solutions",
@@ -1971,6 +1940,13 @@
       "blurb": "고객 환경에 기술을 적용하고 문제를 해결하는 엔지니어링 직군입니다.",
       "count": 31,
       "share": 13
+    },
+    {
+      "slug": "backend",
+      "name": "백엔드",
+      "blurb": "서버·API·데이터베이스를 설계하고 운영하는 직군입니다.",
+      "count": 30,
+      "share": 12
     },
     {
       "slug": "security",
@@ -1983,8 +1959,8 @@
       "slug": "mobile",
       "name": "모바일",
       "blurb": "iOS·Android 앱을 개발하는 직군입니다.",
-      "count": 20,
-      "share": 8
+      "count": 16,
+      "share": 7
     },
     {
       "slug": "devops",
@@ -2033,14 +2009,14 @@
     {
       "key": "unknown",
       "name": "직함 미표기",
-      "count": 106,
-      "share": 43
+      "count": 107,
+      "share": 45
     },
     {
       "key": "senior",
       "name": "시니어",
-      "count": 93,
-      "share": 38
+      "count": 88,
+      "share": 37
     },
     {
       "key": "lead",
@@ -2051,8 +2027,8 @@
     {
       "key": "intern",
       "name": "인턴",
-      "count": 13,
-      "share": 5
+      "count": 10,
+      "share": 4
     },
     {
       "key": "mid",
@@ -2071,14 +2047,14 @@
     {
       "key": "onsite",
       "name": "현장",
-      "count": 148,
-      "share": 60
+      "count": 141,
+      "share": 59
     },
     {
       "key": "remote",
       "name": "원격",
       "count": 53,
-      "share": 21
+      "share": 22
     },
     {
       "key": "hybrid",
@@ -2095,7 +2071,7 @@
       "homepage": "https://www.coupang.com",
       "careers": "https://www.coupang.jobs",
       "description": "이커머스와 물류를 아우르는 국내 대표 플랫폼",
-      "jobCount": 76,
+      "jobCount": 72,
       "aiCount": 10,
       "remoteCount": 8,
       "posted7d": 5,
@@ -2117,14 +2093,14 @@
           "count": 22
         },
         {
-          "slug": "kotlin",
-          "name": "Kotlin",
-          "count": 17
-        },
-        {
           "slug": "kubernetes",
           "name": "Kubernetes",
           "count": 17
+        },
+        {
+          "slug": "llm",
+          "name": "LLM",
+          "count": 15
         }
       ],
       "roles": [
@@ -2155,7 +2131,7 @@
       "jobCount": 38,
       "aiCount": 18,
       "remoteCount": 38,
-      "posted7d": 38,
+      "posted7d": 36,
       "latestPostedAt": "2026-12-03",
       "topStacks": [
         {
@@ -2199,63 +2175,6 @@
           "slug": "backend",
           "name": "백엔드",
           "count": 2
-        }
-      ]
-    },
-    {
-      "slug": "daangn",
-      "name": "당근",
-      "type": "korean",
-      "homepage": "https://www.daangn.com",
-      "careers": "https://careers.daangn.com",
-      "description": "동네 기반 중고거래·커뮤니티 서비스",
-      "jobCount": 25,
-      "aiCount": 3,
-      "remoteCount": 0,
-      "posted7d": 1,
-      "latestPostedAt": "2026-12-02",
-      "topStacks": [
-        {
-          "slug": "python",
-          "name": "Python",
-          "count": 9
-        },
-        {
-          "slug": "kubernetes",
-          "name": "Kubernetes",
-          "count": 9
-        },
-        {
-          "slug": "grpc",
-          "name": "gRPC",
-          "count": 8
-        },
-        {
-          "slug": "llm",
-          "name": "LLM",
-          "count": 8
-        },
-        {
-          "slug": "kafka",
-          "name": "Kafka",
-          "count": 7
-        }
-      ],
-      "roles": [
-        {
-          "slug": "backend",
-          "name": "백엔드",
-          "count": 13
-        },
-        {
-          "slug": "frontend",
-          "name": "프론트엔드",
-          "count": 3
-        },
-        {
-          "slug": "ml",
-          "name": "ML / AI",
-          "count": 3
         }
       ]
     },
@@ -2313,6 +2232,63 @@
           "slug": "devops",
           "name": "DevOps / 인프라",
           "count": 4
+        }
+      ]
+    },
+    {
+      "slug": "daangn",
+      "name": "당근",
+      "type": "korean",
+      "homepage": "https://www.daangn.com",
+      "careers": "https://careers.daangn.com",
+      "description": "동네 기반 중고거래·커뮤니티 서비스",
+      "jobCount": 22,
+      "aiCount": 3,
+      "remoteCount": 0,
+      "posted7d": 1,
+      "latestPostedAt": "2026-12-02",
+      "topStacks": [
+        {
+          "slug": "python",
+          "name": "Python",
+          "count": 8
+        },
+        {
+          "slug": "kubernetes",
+          "name": "Kubernetes",
+          "count": 7
+        },
+        {
+          "slug": "llm",
+          "name": "LLM",
+          "count": 6
+        },
+        {
+          "slug": "aws",
+          "name": "AWS",
+          "count": 6
+        },
+        {
+          "slug": "gcp",
+          "name": "GCP",
+          "count": 6
+        }
+      ],
+      "roles": [
+        {
+          "slug": "backend",
+          "name": "백엔드",
+          "count": 10
+        },
+        {
+          "slug": "frontend",
+          "name": "프론트엔드",
+          "count": 3
+        },
+        {
+          "slug": "ml",
+          "name": "ML / AI",
+          "count": 3
         }
       ]
     },
@@ -2440,7 +2416,7 @@
       "jobCount": 7,
       "aiCount": 3,
       "remoteCount": 7,
-      "posted7d": 1,
+      "posted7d": 0,
       "latestPostedAt": "2026-11-30",
       "topStacks": [
         {
@@ -3178,11 +3154,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-07",
-      "jobs": 1,
-      "ai": 0
-    },
-    {
       "date": "2026-11-08",
       "jobs": 5,
       "ai": 0
@@ -3204,7 +3175,7 @@
     },
     {
       "date": "2026-11-12",
-      "jobs": 5,
+      "jobs": 3,
       "ai": 1
     },
     {
@@ -3224,12 +3195,12 @@
     },
     {
       "date": "2026-11-16",
-      "jobs": 4,
+      "jobs": 0,
       "ai": 0
     },
     {
       "date": "2026-11-17",
-      "jobs": 2,
+      "jobs": 1,
       "ai": 0
     },
     {
@@ -3326,48 +3297,14 @@
       "date": "2026-12-06",
       "jobs": 0,
       "ai": 0
+    },
+    {
+      "date": "2026-12-07",
+      "jobs": 0,
+      "ai": 0
     }
   ],
   "weekly": [
-    {
-      "week": "2026-W42",
-      "label": "2026년 10월 2주차",
-      "start": "2026-10-12",
-      "end": "2026-10-18",
-      "partial": false,
-      "jobs": 2,
-      "aiShare": 100,
-      "remoteShare": 100,
-      "topStacks": [
-        {
-          "slug": "python",
-          "name": "Python",
-          "count": 2
-        },
-        {
-          "slug": "mlops",
-          "name": "MLOps",
-          "count": 1
-        },
-        {
-          "slug": "typescript",
-          "name": "TypeScript",
-          "count": 1
-        }
-      ],
-      "topRoles": [
-        {
-          "slug": "ml",
-          "name": "ML / AI",
-          "count": 1
-        },
-        {
-          "slug": "solutions",
-          "name": "솔루션 엔지니어링",
-          "count": 1
-        }
-      ]
-    },
     {
       "week": "2026-W43",
       "label": "2026년 10월 3주차",
@@ -3491,9 +3428,9 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "partial": false,
-      "jobs": 15,
-      "aiShare": 20,
-      "remoteShare": 20,
+      "jobs": 13,
+      "aiShare": 23,
+      "remoteShare": 23,
       "topStacks": [
         {
           "slug": "python",
@@ -3501,13 +3438,13 @@
           "count": 7
         },
         {
-          "slug": "agent",
-          "name": "AI 에이전트",
+          "slug": "kubernetes",
+          "name": "Kubernetes",
           "count": 5
         },
         {
-          "slug": "kubernetes",
-          "name": "Kubernetes",
+          "slug": "java",
+          "name": "Java",
           "count": 5
         }
       ],
@@ -3530,35 +3467,35 @@
       "start": "2026-11-16",
       "end": "2026-11-22",
       "partial": false,
-      "jobs": 11,
-      "aiShare": 9,
-      "remoteShare": 18,
+      "jobs": 6,
+      "aiShare": 17,
+      "remoteShare": 33,
       "topStacks": [
         {
-          "slug": "kotlin",
-          "name": "Kotlin",
-          "count": 5
-        },
-        {
-          "slug": "kafka",
-          "name": "Kafka",
-          "count": 5
+          "slug": "aws",
+          "name": "AWS",
+          "count": 3
         },
         {
           "slug": "llm",
           "name": "LLM",
-          "count": 4
+          "count": 2
+        },
+        {
+          "slug": "gcp",
+          "name": "GCP",
+          "count": 2
         }
       ],
       "topRoles": [
         {
-          "slug": "backend",
-          "name": "백엔드",
-          "count": 5
-        },
-        {
           "slug": "solutions",
           "name": "솔루션 엔지니어링",
+          "count": 2
+        },
+        {
+          "slug": "backend",
+          "name": "백엔드",
           "count": 2
         }
       ]
@@ -3607,7 +3544,7 @@
       "label": "2026년 11월 5주차",
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "partial": true,
+      "partial": false,
       "jobs": 49,
       "aiShare": 45,
       "remoteShare": 84,
@@ -3640,6 +3577,18 @@
           "count": 11
         }
       ]
+    },
+    {
+      "week": "2026-W50",
+      "label": "2026년 12월 1주차",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "partial": true,
+      "jobs": 0,
+      "aiShare": 0,
+      "remoteShare": 0,
+      "topStacks": [],
+      "topRoles": []
     }
   ],
   "recentJobs": [

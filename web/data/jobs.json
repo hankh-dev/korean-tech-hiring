@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T02:05:43+00:00",
-  "allKoreaJobs": 737,
-  "techJobs": 247,
+  "generatedAt": "2026-12-07T02:17:28+00:00",
+  "allKoreaJobs": 728,
+  "techJobs": 240,
   "jobs": [
     {
       "id": "greenhouse:coupang:8445107",
@@ -375,14 +375,14 @@
       "company": "쿠팡",
       "companySlug": "coupang",
       "companyType": "korean",
-      "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
+      "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
       "location": "Seoul, South Korea",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
       "postedAt": "2026-12-02",
       "employmentType": "",
       "role": "qa",
       "roleName": "QA",
-      "seniority": "senior",
+      "seniority": "unknown",
       "remote": "onsite",
       "stacks": [],
       "isAi": false
@@ -1287,25 +1287,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8395151",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior, Android Engineer (Coupang Eats)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8395151",
-      "postedAt": "2026-11-17",
-      "employmentType": "",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "kotlin"
-      ],
-      "isAi": false
-    },
-    {
       "id": "ashby:openai:e47f0627-6aef-49b0-beea-f46cb6cc07ad",
       "company": "OpenAI",
       "companySlug": "openai",
@@ -1321,114 +1302,6 @@
       "remote": "remote",
       "stacks": [
         "llm"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8392212",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "[쿠팡이츠] Senior, Android Engineer (Customer Android)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8392212",
-      "postedAt": "2026-11-16",
-      "employmentType": "",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "kotlin"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:daangn:8201153003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Backend (채용전환형 인턴) - 피드 인프라",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=8201153003",
-      "postedAt": "2026-11-16",
-      "employmentType": "인턴",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "grpc",
-        "kubernetes",
-        "kafka",
-        "redis",
-        "mysql",
-        "mongodb"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:daangn:8201152003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Backend (채용전환형 인턴) - 나의당근",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=8201152003",
-      "postedAt": "2026-11-16",
-      "employmentType": "인턴",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "kotlin",
-        "grpc",
-        "spring",
-        "llm",
-        "aws",
-        "kubernetes",
-        "grafana",
-        "kafka",
-        "redis",
-        "mysql",
-        "dynamodb",
-        "bigquery"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:daangn:8201151003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Backend (채용전환형 인턴) - 커뮤니티",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=8201151003",
-      "postedAt": "2026-11-16",
-      "employmentType": "인턴",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "typescript",
-        "kotlin",
-        "grpc",
-        "nodejs",
-        "llm",
-        "openai",
-        "anthropic",
-        "agent",
-        "github-actions",
-        "grafana",
-        "opensearch",
-        "kafka",
-        "rabbitmq",
-        "redis",
-        "mysql",
-        "bigquery"
       ],
       "isAi": false
     },
@@ -1507,50 +1380,6 @@
         "redis",
         "dynamodb",
         "cassandra"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8384903",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff, Mobile Engineer (CoupangEats)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8384903",
-      "postedAt": "2026-11-12",
-      "employmentType": "",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "kotlin",
-        "swift",
-        "flutter",
-        "agent"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8384906",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "[쿠팡이츠] Staff, Mobile Engineer (Mobile Delivery and Merchant)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8384906",
-      "postedAt": "2026-11-12",
-      "employmentType": "",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "kotlin",
-        "swift",
-        "flutter",
-        "agent"
       ],
       "isAi": false
     },
@@ -3341,13 +3170,13 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8118859",
+      "id": "greenhouse:coupang:8118861",
       "company": "쿠팡",
       "companySlug": "coupang",
       "companyType": "korean",
       "title": "Sr. Director, Back-End Engineering",
       "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118859",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118861",
       "postedAt": "2026-08-23",
       "employmentType": "",
       "role": "backend",
