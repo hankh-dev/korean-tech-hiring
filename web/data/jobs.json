@@ -1,8 +1,79 @@
 {
-  "generatedAt": "2026-12-08T06:59:37+00:00",
-  "allKoreaJobs": 724,
-  "techJobs": 242,
+  "generatedAt": "2026-12-09T05:20:10+00:00",
+  "allKoreaJobs": 741,
+  "techJobs": 246,
   "jobs": [
+    {
+      "id": "ashby:snowflake:c82c0fbd-8d59-4a07-8023-3f559acf9c19",
+      "company": "Snowflake",
+      "companySlug": "snowflake",
+      "companyType": "global",
+      "title": "Senior Solutions Engineer",
+      "location": "KR-Seoul, South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/snowflake/c82c0fbd-8d59-4a07-8023-3f559acf9c19",
+      "postedAt": "2026-12-09",
+      "employmentType": "FullTime",
+      "role": "solutions",
+      "roleName": "솔루션 엔지니어링",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "spark",
+        "agent",
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8466057",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "[Coupang Eats] Sr~Staff Data & Analytics (DAE / DA / DS)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8466057",
+      "postedAt": "2026-12-08",
+      "employmentType": "",
+      "role": "data",
+      "roleName": "데이터",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "agent",
+        "computer-vision"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8461884",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Backend Engineer, Security",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461884",
+      "postedAt": "2026-12-08",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "cpp",
+        "grpc",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:coupang:8418381",
       "company": "쿠팡",
@@ -42,6 +113,54 @@
       "isAi": false
     },
     {
+      "id": "greenhouse:daangn:8228207003",
+      "company": "당근",
+      "companySlug": "daangn",
+      "companyType": "korean",
+      "title": "Software Engineer, Machine Learning (인턴) - ML 인프라",
+      "location": "SEOUL",
+      "url": "https://about.daangn.com?gh_jid=8228207003",
+      "postedAt": "2026-12-08",
+      "employmentType": "인턴",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "intern",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "llm",
+        "agent"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "ashby:snowflake:0be92cda-a07a-4df5-a8a3-5ca11c3f791d",
+      "company": "Snowflake",
+      "companySlug": "snowflake",
+      "companyType": "global",
+      "title": "Solution Engineer, DNB and Commercial",
+      "location": "KR-Seoul, South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/snowflake/0be92cda-a07a-4df5-a8a3-5ca11c3f791d",
+      "postedAt": "2026-12-08",
+      "employmentType": "FullTime",
+      "role": "solutions",
+      "roleName": "솔루션 엔지니어링",
+      "seniority": "unknown",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "scala",
+        "hadoop",
+        "llm",
+        "agent",
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "isAi": false
+    },
+    {
       "id": "ashby:bjak:4e507525-49fc-47b6-bd1f-2701104c9844",
       "company": "BJAK",
       "companySlug": "bjak",
@@ -66,6 +185,40 @@
       "title": "Product Engineer - AI Investing",
       "location": "Seoul, Korea, Seoul South Korea Seoul",
       "url": "https://jobs.ashbyhq.com/bjakcareer/c71335ab-7811-4d16-85db-087b87301fc1",
+      "postedAt": "2026-12-08",
+      "employmentType": "FullTime",
+      "role": "engineering",
+      "roleName": "소프트웨어 엔지니어링",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:a3d65199-8c59-4577-b28d-4fad95cfeefa",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Product Engineer - AI Neobank",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/a3d65199-8c59-4577-b28d-4fad95cfeefa",
+      "postedAt": "2026-12-08",
+      "employmentType": "FullTime",
+      "role": "engineering",
+      "roleName": "소프트웨어 엔지니어링",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [],
+      "isAi": true
+    },
+    {
+      "id": "ashby:bjak:cf5189b0-9a76-4610-bb39-63932af79415",
+      "company": "BJAK",
+      "companySlug": "bjak",
+      "companyType": "global",
+      "title": "Product Engineer - AI Stockbroking",
+      "location": "Seoul, Korea, Seoul South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/cf5189b0-9a76-4610-bb39-63932af79415",
       "postedAt": "2026-12-08",
       "employmentType": "FullTime",
       "role": "engineering",
@@ -1581,26 +1734,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8345259",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
-      "postedAt": "2026-11-09",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "kotlin"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:anthropic:5476577008",
       "company": "Anthropic",
       "companySlug": "anthropic",
@@ -2129,23 +2262,6 @@
       "isAi": true
     },
     {
-      "id": "greenhouse:coupang:8318669",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Manager iOS Engineer (CoupangEats)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8318669",
-      "postedAt": "2026-10-23",
-      "employmentType": "",
-      "role": "mobile",
-      "roleName": "모바일",
-      "seniority": "lead",
-      "remote": "onsite",
-      "stacks": [],
-      "isAi": false
-    },
-    {
       "id": "lever:gauss-labs:9449d999-7a9e-484b-af4b-132f91ddde81",
       "company": "Gauss Labs",
       "companySlug": "gauss-labs",
@@ -2511,6 +2627,26 @@
       "title": "Senior Staff Back-end Engineer (Rocket Pay)",
       "location": "Seoul, South Korea",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8155846",
+      "postedAt": "2026-09-28",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8236155",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
       "postedAt": "2026-09-28",
       "employmentType": "",
       "role": "backend",
@@ -3186,13 +3322,13 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8118861",
+      "id": "greenhouse:coupang:8118859",
       "company": "쿠팡",
       "companySlug": "coupang",
       "companyType": "korean",
       "title": "Sr. Director, Back-End Engineering",
       "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118861",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118859",
       "postedAt": "2026-08-23",
       "employmentType": "",
       "role": "backend",
@@ -3252,30 +3388,6 @@
         "nlp"
       ],
       "isAi": true
-    },
-    {
-      "id": "greenhouse:datadog:8130580",
-      "company": "Datadog",
-      "companySlug": "datadog",
-      "companyType": "global",
-      "title": "Commercial & Mid-Market Sales Engineer",
-      "location": "Seoul, South Korea",
-      "url": "https://careers.datadoghq.com/detail/8130580/?gh_jid=8130580",
-      "postedAt": "2026-08-20",
-      "employmentType": "",
-      "role": "solutions",
-      "roleName": "솔루션 엔지니어링",
-      "seniority": "mid",
-      "remote": "hybrid",
-      "stacks": [
-        "python",
-        "java",
-        "csharp",
-        "php",
-        "ruby",
-        "nodejs"
-      ],
-      "isAi": false
     },
     {
       "id": "greenhouse:gitlab:8692880002",
@@ -3742,31 +3854,6 @@
         "nlp"
       ],
       "isAi": true
-    },
-    {
-      "id": "ashby:snowflake:7f732265-8e66-4e31-8034-7aa62d60efa8",
-      "company": "Snowflake",
-      "companySlug": "snowflake",
-      "companyType": "global",
-      "title": "Senior Solution Engineer",
-      "location": "KR-Seoul, South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/snowflake/7f732265-8e66-4e31-8034-7aa62d60efa8",
-      "postedAt": "2026-07-13",
-      "employmentType": "FullTime",
-      "role": "solutions",
-      "roleName": "솔루션 엔지니어링",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "java",
-        "spark",
-        "agent",
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "isAi": false
     },
     {
       "id": "greenhouse:coupang:8054705",
