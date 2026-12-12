@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:47:47+00:00",
+  "generatedAt": "2026-12-12T10:54:05+00:00",
   "reports": [
     {
       "slug": "2026-w50",
@@ -9,15 +9,15 @@
       "end": "2026-12-13",
       "partial": true,
       "title": "2026년 12월 1주차 테크 채용 리포트",
-      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 53건이었습니다. 가장 많이 언급된 스택은 Python(11건), 가장 많은 직군은 소프트웨어 엔지니어링(22건)입니다.",
+      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 55건이었습니다. 가장 많이 언급된 스택은 Python(13건), 가장 많은 직군은 소프트웨어 엔지니어링(22건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 53건, AI 관련 22건(42%), 원격·하이브리드 41건(77%)입니다."
+          "body": "신규 개발 공고 55건, AI 관련 22건(40%), 원격·하이브리드 42건(76%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 11건, Kotlin 10건, LLM 7건, Java 6건, AI 에이전트 6건"
+          "body": "Python 13건, Kotlin 10건, AWS 8건, Java 7건, AI 에이전트 7건"
         },
         {
           "heading": "직군 분포",
@@ -25,7 +25,7 @@
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "BJAK 38건, 쿠팡 8건, Snowflake 2건, Anthropic 1건, 루닛 1건"
+          "body": "BJAK 38건, 쿠팡 9건, Snowflake 3건, Anthropic 1건, 루닛 1건"
         },
         {
           "heading": "관찰",
@@ -33,15 +33,15 @@
         }
       ],
       "stats": {
-        "jobs": 53,
+        "jobs": 55,
         "aiJobs": 22,
-        "aiShare": 42,
-        "remoteShare": 77,
+        "aiShare": 40,
+        "remoteShare": 76,
         "topStacks": [
           {
             "slug": "python",
             "name": "Python",
-            "count": 11
+            "count": 13
           },
           {
             "slug": "kotlin",
@@ -49,19 +49,19 @@
             "count": 10
           },
           {
-            "slug": "llm",
-            "name": "LLM",
-            "count": 7
+            "slug": "aws",
+            "name": "AWS",
+            "count": 8
           },
           {
             "slug": "java",
             "name": "Java",
-            "count": 6
+            "count": 7
           },
           {
             "slug": "agent",
             "name": "AI 에이전트",
-            "count": 6
+            "count": 7
           }
         ],
         "topRoles": [
@@ -90,12 +90,12 @@
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 8
+            "count": 9
           },
           {
             "slug": "snowflake",
             "name": "Snowflake",
-            "count": 2
+            "count": 3
           },
           {
             "slug": "anthropic",

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T10:47:47+00:00",
+  "generatedAt": "2026-12-12T10:54:05+00:00",
   "totals": {
-    "allKoreaJobs": 743,
-    "techJobs": 250,
+    "allKoreaJobs": 745,
+    "techJobs": 252,
     "companies": 23,
     "aiJobs": 68,
     "remoteJobs": 55,
-    "hybridJobs": 45,
-    "new7d": 54,
+    "hybridJobs": 46,
+    "new7d": 56,
     "new30d": 84,
     "stacks": 73
   },
@@ -17,15 +17,15 @@
       "name": "Python",
       "category": "언어",
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
-      "count": 104,
+      "count": 106,
       "share": 42,
-      "new7d": 12,
-      "delta7d": 6,
-      "deltaPct": 100,
+      "new7d": 14,
+      "delta7d": 8,
+      "deltaPct": 133,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 42
+          "count": 43
         },
         {
           "name": "당근",
@@ -50,8 +50,8 @@
       "name": "LLM",
       "category": "데이터/AI",
       "blurb": "생성형 AI 제품 개발 수요와 함께 언급이 빠르게 늘고 있습니다.",
-      "count": 70,
-      "share": 28,
+      "count": 69,
+      "share": 27,
       "new7d": 7,
       "delta7d": 2,
       "deltaPct": 40,
@@ -62,7 +62,7 @@
         },
         {
           "name": "쿠팡",
-          "count": 17
+          "count": 16
         },
         {
           "name": "채널톡",
@@ -83,15 +83,15 @@
       "name": "AWS",
       "category": "인프라",
       "blurb": "국내 채용 공고에서 가장 많이 언급되는 클라우드 플랫폼입니다.",
-      "count": 63,
-      "share": 25,
-      "new7d": 6,
-      "delta7d": 5,
-      "deltaPct": 500,
+      "count": 65,
+      "share": 26,
+      "new7d": 8,
+      "delta7d": 7,
+      "deltaPct": 700,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 30
+          "count": 31
         },
         {
           "name": "크래프톤",
@@ -102,12 +102,12 @@
           "count": 6
         },
         {
-          "name": "채널톡",
+          "name": "Snowflake",
           "count": 5
         },
         {
-          "name": "Snowflake",
-          "count": 4
+          "name": "채널톡",
+          "count": 5
         }
       ]
     },
@@ -116,15 +116,15 @@
       "name": "Kubernetes",
       "category": "인프라",
       "blurb": "컨테이너 오케스트레이션 표준으로, DevOps·플랫폼 직군의 필수 역량입니다.",
-      "count": 51,
-      "share": 20,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "count": 52,
+      "share": 21,
+      "new7d": 3,
+      "delta7d": 2,
+      "deltaPct": 200,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 19
+          "count": 20
         },
         {
           "name": "크래프톤",
@@ -149,10 +149,10 @@
       "name": "Java",
       "category": "언어",
       "blurb": "대규모 백엔드와 금융·커머스 시스템에서 꾸준히 수요가 큰 언어입니다.",
-      "count": 47,
+      "count": 48,
       "share": 19,
-      "new7d": 6,
-      "delta7d": 6,
+      "new7d": 7,
+      "delta7d": 7,
       "deltaPct": null,
       "companies": [
         {
@@ -168,12 +168,12 @@
           "count": 4
         },
         {
-          "name": "채널톡",
+          "name": "Snowflake",
           "count": 3
         },
         {
-          "name": "Snowflake",
-          "count": 2
+          "name": "채널톡",
+          "count": 3
         }
       ]
     },
@@ -182,15 +182,15 @@
       "name": "GCP",
       "category": "인프라",
       "blurb": "데이터·ML 워크로드에서 자주 선택되는 클라우드입니다.",
-      "count": 45,
-      "share": 18,
-      "new7d": 5,
-      "delta7d": 4,
-      "deltaPct": 400,
+      "count": 47,
+      "share": 19,
+      "new7d": 7,
+      "delta7d": 6,
+      "deltaPct": 600,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 12
+          "count": 13
         },
         {
           "name": "크래프톤",
@@ -201,12 +201,12 @@
           "count": 6
         },
         {
-          "name": "몰로코",
+          "name": "Snowflake",
           "count": 5
         },
         {
-          "name": "Snowflake",
-          "count": 4
+          "name": "몰로코",
+          "count": 5
         }
       ]
     },
@@ -215,11 +215,11 @@
       "name": "AI 에이전트",
       "category": "데이터/AI",
       "blurb": "AI 에이전트 구축 경험이 채용 요건으로 등장하고 있습니다.",
-      "count": 38,
+      "count": 39,
       "share": 15,
-      "new7d": 6,
-      "delta7d": 2,
-      "deltaPct": 50,
+      "new7d": 7,
+      "delta7d": 3,
+      "deltaPct": 75,
       "companies": [
         {
           "name": "크래프톤",
@@ -230,12 +230,12 @@
           "count": 8
         },
         {
-          "name": "당근",
+          "name": "Snowflake",
           "count": 5
         },
         {
-          "name": "Snowflake",
-          "count": 4
+          "name": "당근",
+          "count": 5
         },
         {
           "name": "채널톡",
@@ -281,23 +281,23 @@
       "name": "Azure",
       "category": "인프라",
       "blurb": "엔터프라이즈 환경에서 널리 쓰이는 클라우드 플랫폼입니다.",
-      "count": 27,
-      "share": 11,
-      "new7d": 4,
-      "delta7d": 3,
-      "deltaPct": 300,
+      "count": 29,
+      "share": 12,
+      "new7d": 6,
+      "delta7d": 5,
+      "deltaPct": 500,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 9
+          "count": 10
+        },
+        {
+          "name": "Snowflake",
+          "count": 5
         },
         {
           "name": "크래프톤",
           "count": 5
-        },
-        {
-          "name": "Snowflake",
-          "count": 4
         },
         {
           "name": "Xsolla",
@@ -314,10 +314,10 @@
       "name": "Apache Spark",
       "category": "데이터/AI",
       "blurb": "대규모 분산 데이터 처리에 사용됩니다.",
-      "count": 24,
+      "count": 25,
       "share": 10,
-      "new7d": 2,
-      "delta7d": 2,
+      "new7d": 3,
+      "delta7d": 3,
       "deltaPct": null,
       "companies": [
         {
@@ -333,11 +333,11 @@
           "count": 4
         },
         {
-          "name": "Gauss Labs",
+          "name": "Snowflake",
           "count": 2
         },
         {
-          "name": "크래프톤",
+          "name": "Gauss Labs",
           "count": 2
         }
       ]
@@ -446,15 +446,15 @@
       "name": "Docker",
       "category": "인프라",
       "blurb": "개발·배포 환경을 통일하는 기본 도구입니다.",
-      "count": 16,
-      "share": 6,
-      "new7d": 0,
-      "delta7d": 0,
+      "count": 17,
+      "share": 7,
+      "new7d": 1,
+      "delta7d": 1,
       "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 8
+          "count": 9
         },
         {
           "name": "채널톡",
@@ -578,15 +578,15 @@
       "name": "Linux",
       "category": "인프라",
       "blurb": "서버 운영의 기본이 되는 운영체제입니다.",
-      "count": 13,
-      "share": 5,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "count": 14,
+      "share": 6,
+      "new7d": 2,
+      "delta7d": 1,
+      "deltaPct": 100,
       "companies": [
         {
           "name": "쿠팡",
-          "count": 7
+          "count": 8
         },
         {
           "name": "크래프톤",
@@ -1475,6 +1475,23 @@
       ]
     },
     {
+      "slug": "computer-vision",
+      "name": "컴퓨터 비전",
+      "category": "데이터/AI",
+      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
+      "count": 2,
+      "share": 1,
+      "new7d": 1,
+      "delta7d": 1,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 2
+        }
+      ]
+    },
+    {
       "slug": "csharp",
       "name": "C#",
       "category": "언어",
@@ -1724,23 +1741,6 @@
       ]
     },
     {
-      "slug": "computer-vision",
-      "name": "컴퓨터 비전",
-      "category": "데이터/AI",
-      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
-      "count": 1,
-      "share": 0,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 1
-        }
-      ]
-    },
-    {
       "slug": "nextjs",
       "name": "Next.js",
       "category": "프론트엔드",
@@ -1920,15 +1920,15 @@
       "slug": "solutions",
       "name": "솔루션 엔지니어링",
       "blurb": "고객 환경에 기술을 적용하고 문제를 해결하는 엔지니어링 직군입니다.",
-      "count": 31,
-      "share": 12
+      "count": 32,
+      "share": 13
     },
     {
       "slug": "security",
       "name": "보안",
       "blurb": "애플리케이션과 인프라 보안을 담당합니다.",
-      "count": 28,
-      "share": 11
+      "count": 29,
+      "share": 12
     },
     {
       "slug": "data",
@@ -1990,8 +1990,8 @@
     {
       "key": "senior",
       "name": "시니어",
-      "count": 93,
-      "share": 37
+      "count": 95,
+      "share": 38
     },
     {
       "key": "lead",
@@ -2022,7 +2022,7 @@
     {
       "key": "onsite",
       "name": "현장",
-      "count": 150,
+      "count": 151,
       "share": 60
     },
     {
@@ -2034,7 +2034,7 @@
     {
       "key": "hybrid",
       "name": "하이브리드",
-      "count": 45,
+      "count": 46,
       "share": 18
     }
   ],
@@ -2046,21 +2046,21 @@
       "homepage": "https://www.coupang.com",
       "careers": "https://www.coupang.jobs",
       "description": "이커머스와 물류를 아우르는 국내 대표 플랫폼",
-      "jobCount": 77,
+      "jobCount": 78,
       "aiCount": 11,
-      "remoteCount": 8,
-      "posted7d": 9,
+      "remoteCount": 9,
+      "posted7d": 10,
       "latestPostedAt": "2026-12-11",
       "topStacks": [
         {
           "slug": "python",
           "name": "Python",
-          "count": 42
+          "count": 43
         },
         {
           "slug": "aws",
           "name": "AWS",
-          "count": 30
+          "count": 31
         },
         {
           "slug": "java",
@@ -2070,23 +2070,23 @@
         {
           "slug": "kubernetes",
           "name": "Kubernetes",
-          "count": 19
+          "count": 20
         },
         {
           "slug": "llm",
           "name": "LLM",
-          "count": 17
+          "count": 16
         }
       ],
       "roles": [
         {
-          "slug": "backend",
-          "name": "백엔드",
-          "count": 19
-        },
-        {
           "slug": "security",
           "name": "보안",
+          "count": 20
+        },
+        {
+          "slug": "backend",
+          "name": "백엔드",
           "count": 19
         },
         {
@@ -2699,6 +2699,53 @@
       ]
     },
     {
+      "slug": "snowflake",
+      "name": "Snowflake",
+      "type": "global",
+      "homepage": "https://www.snowflake.com",
+      "careers": "https://www.snowflake.com/careers",
+      "description": "클라우드 데이터 웨어하우스",
+      "jobCount": 5,
+      "aiCount": 0,
+      "remoteCount": 0,
+      "posted7d": 3,
+      "latestPostedAt": "2026-12-12",
+      "topStacks": [
+        {
+          "slug": "agent",
+          "name": "AI 에이전트",
+          "count": 5
+        },
+        {
+          "slug": "aws",
+          "name": "AWS",
+          "count": 5
+        },
+        {
+          "slug": "gcp",
+          "name": "GCP",
+          "count": 5
+        },
+        {
+          "slug": "azure",
+          "name": "Azure",
+          "count": 5
+        },
+        {
+          "slug": "python",
+          "name": "Python",
+          "count": 4
+        }
+      ],
+      "roles": [
+        {
+          "slug": "solutions",
+          "name": "솔루션 엔지니어링",
+          "count": 5
+        }
+      ]
+    },
+    {
       "slug": "anthropic",
       "name": "Anthropic",
       "type": "global",
@@ -2753,53 +2800,6 @@
       "posted7d": 0,
       "latestPostedAt": "2026-10-01",
       "topStacks": [],
-      "roles": [
-        {
-          "slug": "solutions",
-          "name": "솔루션 엔지니어링",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "slug": "snowflake",
-      "name": "Snowflake",
-      "type": "global",
-      "homepage": "https://www.snowflake.com",
-      "careers": "https://www.snowflake.com/careers",
-      "description": "클라우드 데이터 웨어하우스",
-      "jobCount": 4,
-      "aiCount": 0,
-      "remoteCount": 0,
-      "posted7d": 2,
-      "latestPostedAt": "2026-12-09",
-      "topStacks": [
-        {
-          "slug": "agent",
-          "name": "AI 에이전트",
-          "count": 4
-        },
-        {
-          "slug": "aws",
-          "name": "AWS",
-          "count": 4
-        },
-        {
-          "slug": "gcp",
-          "name": "GCP",
-          "count": 4
-        },
-        {
-          "slug": "azure",
-          "name": "Azure",
-          "count": 4
-        },
-        {
-          "slug": "python",
-          "name": "Python",
-          "count": 3
-        }
-      ],
       "roles": [
         {
           "slug": "solutions",
@@ -3140,11 +3140,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-12",
-      "jobs": 2,
-      "ai": 1
-    },
-    {
       "date": "2026-11-13",
       "jobs": 1,
       "ai": 0
@@ -3286,8 +3281,13 @@
     },
     {
       "date": "2026-12-11",
-      "jobs": 1,
+      "jobs": 2,
       "ai": 1
+    },
+    {
+      "date": "2026-12-12",
+      "jobs": 1,
+      "ai": 0
     }
   ],
   "weekly": [
@@ -3570,14 +3570,14 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "partial": true,
-      "jobs": 53,
-      "aiShare": 42,
-      "remoteShare": 77,
+      "jobs": 55,
+      "aiShare": 40,
+      "remoteShare": 76,
       "topStacks": [
         {
           "slug": "python",
           "name": "Python",
-          "count": 11
+          "count": 13
         },
         {
           "slug": "kotlin",
@@ -3585,9 +3585,9 @@
           "count": 10
         },
         {
-          "slug": "llm",
-          "name": "LLM",
-          "count": 7
+          "slug": "aws",
+          "name": "AWS",
+          "count": 8
         }
       ],
       "topRoles": [
@@ -3605,6 +3605,33 @@
     }
   ],
   "recentJobs": [
+    {
+      "id": "ashby:snowflake:b3d23599-8cd2-48b4-8607-ada1648010fb",
+      "source": "ashby",
+      "company": "Snowflake",
+      "companySlug": "snowflake",
+      "companyType": "global",
+      "title": "Senior Solution Engineer, Manufacturing",
+      "location": "KR-Seoul, South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/snowflake/b3d23599-8cd2-48b4-8607-ada1648010fb",
+      "postedAt": "2026-12-12",
+      "employmentType": "FullTime",
+      "role": "solutions",
+      "roleName": "솔루션 엔지니어링",
+      "isTech": true,
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "spark",
+        "agent",
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:coupang:8466204",
       "source": "greenhouse",
@@ -3631,6 +3658,33 @@
         "agent"
       ],
       "isAi": true
+    },
+    {
+      "id": "greenhouse:coupang:8476222",
+      "source": "greenhouse",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Security Infra Architect (Global Operations & Transportation)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8476222",
+      "postedAt": "2026-12-11",
+      "employmentType": "",
+      "role": "security",
+      "roleName": "보안",
+      "isTech": true,
+      "seniority": "senior",
+      "remote": "hybrid",
+      "stacks": [
+        "python",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes",
+        "docker",
+        "linux"
+      ],
+      "isAi": false
     },
     {
       "id": "greenhouse:coupang:8475745",
@@ -3793,44 +3847,6 @@
       "title": "Lead Engineer - Stock Trading App",
       "location": "Seoul, Korea, Seoul South Korea Seoul",
       "url": "https://jobs.ashbyhq.com/bjakcareer/d3c96ab4-2f95-4645-a9b2-fa5924133ce6",
-      "postedAt": "2026-12-10",
-      "employmentType": "FullTime",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "isTech": true,
-      "seniority": "lead",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": false
-    },
-    {
-      "id": "ashby:bjak:28de3bff-1fa5-4525-99eb-cf288be6f98c",
-      "source": "ashby",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Lead Engineer - Wealth Management App",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/28de3bff-1fa5-4525-99eb-cf288be6f98c",
-      "postedAt": "2026-12-10",
-      "employmentType": "FullTime",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "isTech": true,
-      "seniority": "lead",
-      "remote": "remote",
-      "stacks": [],
-      "isAi": false
-    },
-    {
-      "id": "ashby:bjak:5111c5c1-1788-447b-a401-410368c17150",
-      "source": "ashby",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Lead Engineer - Travel FX App",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/5111c5c1-1788-447b-a401-410368c17150",
       "postedAt": "2026-12-10",
       "employmentType": "FullTime",
       "role": "engineering",
