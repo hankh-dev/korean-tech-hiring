@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:54:05+00:00",
-  "allKoreaJobs": 745,
+  "generatedAt": "2026-12-13T08:59:22+00:00",
+  "allKoreaJobs": 746,
   "techJobs": 252,
   "jobs": [
     {
@@ -1870,6 +1870,26 @@
       "isAi": false
     },
     {
+      "id": "greenhouse:coupang:8345259",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
+      "postedAt": "2026-11-09",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin"
+      ],
+      "isAi": false
+    },
+    {
       "id": "greenhouse:anthropic:5476577008",
       "company": "Anthropic",
       "companySlug": "anthropic",
@@ -2738,26 +2758,6 @@
       "title": "Senior Staff Back-end Engineer (Rocket Pay)",
       "location": "Seoul, South Korea",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8155846",
-      "postedAt": "2026-09-28",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "kotlin"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8236155",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
       "postedAt": "2026-09-28",
       "employmentType": "",
       "role": "backend",

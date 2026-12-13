@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T10:54:05+00:00",
+  "generatedAt": "2026-12-13T08:59:22+00:00",
   "totals": {
-    "allKoreaJobs": 745,
+    "allKoreaJobs": 746,
     "techJobs": 252,
     "companies": 23,
     "aiJobs": 68,
     "remoteJobs": 55,
     "hybridJobs": 46,
-    "new7d": 56,
-    "new30d": 84,
+    "new7d": 55,
+    "new30d": 83,
     "stacks": 73
   },
   "stacks": [
@@ -19,9 +19,9 @@
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
       "count": 106,
       "share": 42,
-      "new7d": 14,
-      "delta7d": 8,
-      "deltaPct": 133,
+      "new7d": 13,
+      "delta7d": 6,
+      "deltaPct": 86,
       "companies": [
         {
           "name": "쿠팡",
@@ -824,9 +824,9 @@
       "blurb": "iOS·macOS 앱 개발의 표준 언어입니다.",
       "count": 8,
       "share": 3,
-      "new7d": 5,
-      "delta7d": 5,
-      "deltaPct": null,
+      "new7d": 4,
+      "delta7d": 3,
+      "deltaPct": 300,
       "companies": [
         {
           "name": "BJAK",
@@ -2049,7 +2049,7 @@
       "jobCount": 78,
       "aiCount": 11,
       "remoteCount": 9,
-      "posted7d": 10,
+      "posted7d": 9,
       "latestPostedAt": "2026-12-11",
       "topStacks": [
         {
@@ -3140,11 +3140,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-13",
-      "jobs": 1,
-      "ai": 0
-    },
-    {
       "date": "2026-11-14",
       "jobs": 0,
       "ai": 0
@@ -3288,6 +3283,11 @@
       "date": "2026-12-12",
       "jobs": 1,
       "ai": 0
+    },
+    {
+      "date": "2026-12-13",
+      "jobs": 0,
+      "ai": 0
     }
   ],
   "weekly": [
@@ -3414,9 +3414,9 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "partial": false,
-      "jobs": 9,
-      "aiShare": 33,
-      "remoteShare": 33,
+      "jobs": 10,
+      "aiShare": 30,
+      "remoteShare": 30,
       "topStacks": [
         {
           "slug": "python",
