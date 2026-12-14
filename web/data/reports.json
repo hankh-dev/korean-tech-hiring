@@ -1,6 +1,90 @@
 {
-  "generatedAt": "2026-12-13T08:59:22+00:00",
+  "generatedAt": "2026-12-14T09:23:06+00:00",
   "reports": [
+    {
+      "slug": "2026-w51",
+      "week": "2026-W51",
+      "label": "2026년 12월 2주차",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "partial": true,
+      "title": "2026년 12월 2주차 테크 채용 리포트",
+      "summary": "2026년 12월 2주차(12/14~12/20) 국내 테크 기업의 신규 개발 공고는 2건이었습니다. 가장 많이 언급된 스택은 Python(1건), 가장 많은 직군은 ML / AI(1건)입니다.",
+      "sections": [
+        {
+          "heading": "이번 주 숫자",
+          "body": "신규 개발 공고 2건, AI 관련 1건(50%), 원격·하이브리드 2건(100%)입니다."
+        },
+        {
+          "heading": "스택 Top 5",
+          "body": "Python 1건, JavaScript 1건, AI 에이전트 1건, Anthropic / Claude 1건"
+        },
+        {
+          "heading": "직군 분포",
+          "body": "ML / AI 1건, 보안 1건"
+        },
+        {
+          "heading": "기업별 신규 공고",
+          "body": "OpenAI 1건, Gauss Labs 1건"
+        },
+        {
+          "heading": "관찰",
+          "body": "이번 주 표본이 적어 추세로 해석하기는 이릅니다. 다음 주 데이터와 함께 보는 것이 좋습니다. 원격·하이브리드 비중이 높은 주였습니다."
+        }
+      ],
+      "stats": {
+        "jobs": 2,
+        "aiJobs": 1,
+        "aiShare": 50,
+        "remoteShare": 100,
+        "topStacks": [
+          {
+            "slug": "python",
+            "name": "Python",
+            "count": 1
+          },
+          {
+            "slug": "javascript",
+            "name": "JavaScript",
+            "count": 1
+          },
+          {
+            "slug": "agent",
+            "name": "AI 에이전트",
+            "count": 1
+          },
+          {
+            "slug": "anthropic",
+            "name": "Anthropic / Claude",
+            "count": 1
+          }
+        ],
+        "topRoles": [
+          {
+            "slug": "ml",
+            "name": "ML / AI",
+            "count": 1
+          },
+          {
+            "slug": "security",
+            "name": "보안",
+            "count": 1
+          }
+        ],
+        "topCompanies": [
+          {
+            "slug": "openai",
+            "name": "OpenAI",
+            "count": 1
+          },
+          {
+            "slug": "gauss-labs",
+            "name": "Gauss Labs",
+            "count": 1
+          }
+        ]
+      }
+    },
     {
       "slug": "2026-w50",
       "week": "2026-W50",
@@ -9,23 +93,23 @@
       "end": "2026-12-13",
       "partial": false,
       "title": "2026년 12월 1주차 테크 채용 리포트",
-      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 55건이었습니다. 가장 많이 언급된 스택은 Python(13건), 가장 많은 직군은 소프트웨어 엔지니어링(22건)입니다.",
+      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 56건이었습니다. 가장 많이 언급된 스택은 Python(14건), 가장 많은 직군은 소프트웨어 엔지니어링(22건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 55건, AI 관련 22건(40%), 원격·하이브리드 42건(76%)입니다."
+          "body": "신규 개발 공고 56건, AI 관련 22건(39%), 원격·하이브리드 42건(75%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 13건, Kotlin 10건, AWS 8건, Java 7건, AI 에이전트 7건"
+          "body": "Python 14건, Kotlin 10건, AWS 9건, Java 8건, AI 에이전트 7건"
         },
         {
           "heading": "직군 분포",
-          "body": "소프트웨어 엔지니어링 22건, 모바일 11건, 백엔드 6건"
+          "body": "소프트웨어 엔지니어링 22건, 모바일 11건, 백엔드 7건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "BJAK 38건, 쿠팡 9건, Snowflake 3건, Anthropic 1건, 루닛 1건"
+          "body": "BJAK 38건, 쿠팡 10건, Snowflake 3건, Anthropic 1건, 루닛 1건"
         },
         {
           "heading": "관찰",
@@ -33,15 +117,15 @@
         }
       ],
       "stats": {
-        "jobs": 55,
+        "jobs": 56,
         "aiJobs": 22,
-        "aiShare": 40,
-        "remoteShare": 76,
+        "aiShare": 39,
+        "remoteShare": 75,
         "topStacks": [
           {
             "slug": "python",
             "name": "Python",
-            "count": 13
+            "count": 14
           },
           {
             "slug": "kotlin",
@@ -51,12 +135,12 @@
           {
             "slug": "aws",
             "name": "AWS",
-            "count": 8
+            "count": 9
           },
           {
             "slug": "java",
             "name": "Java",
-            "count": 7
+            "count": 8
           },
           {
             "slug": "agent",
@@ -78,7 +162,7 @@
           {
             "slug": "backend",
             "name": "백엔드",
-            "count": 6
+            "count": 7
           }
         ],
         "topCompanies": [
@@ -90,7 +174,7 @@
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 9
+            "count": 10
           },
           {
             "slug": "snowflake",
@@ -734,105 +818,6 @@
           {
             "slug": "moloco",
             "name": "몰로코",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "slug": "2026-w43",
-      "week": "2026-W43",
-      "label": "2026년 10월 3주차",
-      "start": "2026-10-19",
-      "end": "2026-10-25",
-      "partial": false,
-      "title": "2026년 10월 3주차 테크 채용 리포트",
-      "summary": "2026년 10월 3주차(10/19~10/25) 국내 테크 기업의 신규 개발 공고는 3건이었습니다. 가장 많이 언급된 스택은 Kubernetes(2건), 가장 많은 직군은 소프트웨어 엔지니어링(1건)입니다.",
-      "sections": [
-        {
-          "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 3건, AI 관련 1건(33%), 원격·하이브리드 1건(33%)입니다."
-        },
-        {
-          "heading": "스택 Top 5",
-          "body": "Kubernetes 2건, Python 1건, Java 1건, Rust 1건, C++ 1건"
-        },
-        {
-          "heading": "직군 분포",
-          "body": "소프트웨어 엔지니어링 1건, DevOps / 인프라 1건, 솔루션 엔지니어링 1건"
-        },
-        {
-          "heading": "기업별 신규 공고",
-          "body": "Gauss Labs 1건, 크래프톤 1건, Figma 1건"
-        },
-        {
-          "heading": "관찰",
-          "body": "이번 주 표본이 적어 추세로 해석하기는 이릅니다. 다음 주 데이터와 함께 보는 것이 좋습니다. 원격·하이브리드 비중이 높은 주였습니다."
-        }
-      ],
-      "stats": {
-        "jobs": 3,
-        "aiJobs": 1,
-        "aiShare": 33,
-        "remoteShare": 33,
-        "topStacks": [
-          {
-            "slug": "kubernetes",
-            "name": "Kubernetes",
-            "count": 2
-          },
-          {
-            "slug": "python",
-            "name": "Python",
-            "count": 1
-          },
-          {
-            "slug": "java",
-            "name": "Java",
-            "count": 1
-          },
-          {
-            "slug": "rust",
-            "name": "Rust",
-            "count": 1
-          },
-          {
-            "slug": "cpp",
-            "name": "C++",
-            "count": 1
-          }
-        ],
-        "topRoles": [
-          {
-            "slug": "engineering",
-            "name": "소프트웨어 엔지니어링",
-            "count": 1
-          },
-          {
-            "slug": "devops",
-            "name": "DevOps / 인프라",
-            "count": 1
-          },
-          {
-            "slug": "solutions",
-            "name": "솔루션 엔지니어링",
-            "count": 1
-          }
-        ],
-        "topCompanies": [
-          {
-            "slug": "gauss-labs",
-            "name": "Gauss Labs",
-            "count": 1
-          },
-          {
-            "slug": "krafton",
-            "name": "크래프톤",
-            "count": 1
-          },
-          {
-            "slug": "figma",
-            "name": "Figma",
             "count": 1
           }
         ]
