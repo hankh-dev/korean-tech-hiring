@@ -1,8 +1,55 @@
 {
-  "generatedAt": "2026-12-17T01:43:24+00:00",
-  "allKoreaJobs": 745,
-  "techJobs": 258,
+  "generatedAt": "2026-12-18T00:14:04+00:00",
+  "allKoreaJobs": 743,
+  "techJobs": 254,
   "jobs": [
+    {
+      "id": "greenhouse:coupang:8222485",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "[Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8222485",
+      "postedAt": "2026-12-16",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "kotlin",
+        "aws",
+        "kubernetes",
+        "docker",
+        "linux",
+        "prometheus",
+        "grafana"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8461778",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Data Scientist (Eats AI & Automation)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461778",
+      "postedAt": "2026-12-16",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "llm"
+      ],
+      "isAi": true
+    },
     {
       "id": "greenhouse:daangn:8235601003",
       "company": "당근",
@@ -1269,25 +1316,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8428590",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "[쿠팡로지스틱스서비스] 밀크런 운송 관리 및 데이터 분석 담당자 모집",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428590",
-      "postedAt": "2026-12-03",
-      "employmentType": "",
-      "role": "data",
-      "roleName": "데이터",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "python"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:coupang:8441015",
       "company": "쿠팡",
       "companySlug": "coupang",
@@ -1817,25 +1845,6 @@
       "isAi": false
     },
     {
-      "id": "ashby:openai:e47f0627-6aef-49b0-beea-f46cb6cc07ad",
-      "company": "OpenAI",
-      "companySlug": "openai",
-      "companyType": "global",
-      "title": "Deployment Lead (DL), FDE - Seoul",
-      "location": "Seoul, South Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/openai/e47f0627-6aef-49b0-beea-f46cb6cc07ad",
-      "postedAt": "2026-11-17",
-      "employmentType": "FullTime",
-      "role": "solutions",
-      "roleName": "솔루션 엔지니어링",
-      "seniority": "lead",
-      "remote": "remote",
-      "stacks": [
-        "llm"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:krafton:8908462002",
       "company": "크래프톤",
       "companySlug": "krafton",
@@ -2157,26 +2166,6 @@
         "agent",
         "kubernetes",
         "github-actions"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8354788",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior~Staff, Data Analyst (Growth Marketing / Contract: 1년 6개월)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354788",
-      "postedAt": "2026-11-08",
-      "employmentType": "",
-      "role": "data",
-      "roleName": "데이터",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "llm"
       ],
       "isAi": false
     },
@@ -2691,26 +2680,6 @@
       "isAi": true
     },
     {
-      "id": "greenhouse:coupang:8239021",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior Staff Data Scientist",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
-      "postedAt": "2026-10-12",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "llm"
-      ],
-      "isAi": true
-    },
-    {
       "id": "greenhouse:krafton:8819357002",
       "company": "크래프톤",
       "companySlug": "krafton",
@@ -2975,27 +2944,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:krafton:8836426002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴)",
-      "location": "Seoul; Seoul, South Korea",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8836426002",
-      "postedAt": "2026-09-23",
-      "employmentType": "Internship",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "pytorch",
-        "llm",
-        "agent"
-      ],
-      "isAi": true
-    },
-    {
       "id": "lever:veeva:0de34a06-2a19-4806-bd75-cd7b9d54c80c",
       "company": "Veeva",
       "companySlug": "veeva",
@@ -3197,52 +3145,6 @@
         "python",
         "spark",
         "hadoop"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8203405",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior, Network Security Engineer (Detection Operations)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8203405",
-      "postedAt": "2026-09-15",
-      "employmentType": "",
-      "role": "security",
-      "roleName": "보안",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "javascript",
-        "aws",
-        "gcp",
-        "azure"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8199951",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff, Network Security Engineer (Detection Operations)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8199951",
-      "postedAt": "2026-09-15",
-      "employmentType": "",
-      "role": "security",
-      "roleName": "보안",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "javascript",
-        "aws",
-        "gcp",
-        "azure"
       ],
       "isAi": false
     },
@@ -3725,6 +3627,26 @@
         "javascript"
       ],
       "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8048155",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff Data Scientist",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+      "postedAt": "2026-08-11",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "computer-vision"
+      ],
+      "isAi": true
     },
     {
       "id": "lever:palantir:d5f11334-3a73-4094-b7e0-d05b54e475b8",
