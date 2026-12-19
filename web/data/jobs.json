@@ -1,8 +1,95 @@
 {
-  "generatedAt": "2026-12-18T00:14:04+00:00",
-  "allKoreaJobs": 743,
+  "generatedAt": "2026-12-19T00:07:31+00:00",
+  "allKoreaJobs": 742,
   "techJobs": 254,
   "jobs": [
+    {
+      "id": "greenhouse:coupang:8500057",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500057",
+      "postedAt": "2026-12-18",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "aws"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8500265",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500265",
+      "postedAt": "2026-12-18",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "aws"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "ashby:notion:c2dbf320-838c-4740-8744-54393fc6f823",
+      "company": "Notion",
+      "companySlug": "notion",
+      "companyType": "global",
+      "title": "Customer Security Assurance Analyst",
+      "location": "Seoul, South Korea, South Korea South Korea Seoul",
+      "url": "https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823",
+      "postedAt": "2026-12-18",
+      "employmentType": "FullTime",
+      "role": "security",
+      "roleName": "보안",
+      "seniority": "unknown",
+      "remote": "remote",
+      "stacks": [
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8500026",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff Back-end Engineer (Core Member Architect)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8500026",
+      "postedAt": "2026-12-17",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin",
+        "spark",
+        "airflow",
+        "aws",
+        "kubernetes",
+        "prometheus",
+        "grafana",
+        "kafka",
+        "cassandra"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:coupang:8222485",
       "company": "쿠팡",
@@ -55,7 +142,7 @@
       "company": "당근",
       "companySlug": "daangn",
       "companyType": "korean",
-      "title": "[2027 당근 ML] Software Engineer, Machine Learning (석사, 신입)",
+      "title": "Software Engineer, Machine Learning (석사, 신입)",
       "location": "SEOUL",
       "url": "https://about.daangn.com?gh_jid=8235601003",
       "postedAt": "2026-12-16",
@@ -1646,29 +1733,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:moloco:8215108003",
-      "company": "몰로코",
-      "companySlug": "moloco",
-      "companyType": "korean",
-      "title": "QA Engineer Intern (3-month Internship)",
-      "location": "Seoul, Korea",
-      "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
-      "postedAt": "2026-11-25",
-      "employmentType": "",
-      "role": "qa",
-      "roleName": "QA",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "typescript",
-        "javascript",
-        "anthropic",
-        "agent"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:coupang:8413572",
       "company": "쿠팡",
       "companySlug": "coupang",
@@ -2680,6 +2744,26 @@
       "isAi": true
     },
     {
+      "id": "greenhouse:coupang:8239021",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff Data Scientist",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
+      "postedAt": "2026-10-12",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "llm"
+      ],
+      "isAi": true
+    },
+    {
       "id": "greenhouse:krafton:8819357002",
       "company": "크래프톤",
       "companySlug": "krafton",
@@ -2997,26 +3081,6 @@
       "remote": "onsite",
       "stacks": [
         "gcp"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:moloco:8003052003",
-      "company": "몰로코",
-      "companySlug": "moloco",
-      "companyType": "korean",
-      "title": "QA Engineer (1-Year Contract)",
-      "location": "Seoul, Korea",
-      "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
-      "postedAt": "2026-09-22",
-      "employmentType": "",
-      "role": "qa",
-      "roleName": "QA",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "llm",
-        "agent"
       ],
       "isAi": false
     },
@@ -3629,26 +3693,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8048155",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior Staff Data Scientist",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-      "postedAt": "2026-08-11",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "computer-vision"
-      ],
-      "isAi": true
-    },
-    {
       "id": "lever:palantir:d5f11334-3a73-4094-b7e0-d05b54e475b8",
       "company": "Palantir",
       "companySlug": "palantir",
@@ -3779,27 +3823,6 @@
         "airflow",
         "anthropic",
         "bigquery"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:datadog:8095826",
-      "company": "Datadog",
-      "companySlug": "datadog",
-      "companyType": "global",
-      "title": "Technical Escalations Engineer II (Revenue and Cost Management) - APJ",
-      "location": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8095826/?gh_jid=8095826",
-      "postedAt": "2026-07-30",
-      "employmentType": "",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "seniority": "unknown",
-      "remote": "hybrid",
-      "stacks": [
-        "aws",
-        "gcp",
-        "azure"
       ],
       "isAi": false
     },
@@ -5142,28 +5165,6 @@
         "bigquery"
       ],
       "isAi": true
-    },
-    {
-      "id": "greenhouse:daangn:5811688003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Site Reliability Engineer - 인프라 (클러스터)",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=5811688003",
-      "postedAt": "2023-11-20",
-      "employmentType": "정규직",
-      "role": "devops",
-      "roleName": "DevOps / 인프라",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "agent",
-        "kubernetes",
-        "linux",
-        "prometheus"
-      ],
-      "isAi": false
     },
     {
       "id": "greenhouse:daangn:5781885003",
