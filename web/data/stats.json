@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T00:07:31+00:00",
+  "generatedAt": "2026-12-19T23:44:09+00:00",
   "totals": {
-    "allKoreaJobs": 742,
+    "allKoreaJobs": 741,
     "techJobs": 254,
     "companies": 23,
     "aiJobs": 72,
     "remoteJobs": 58,
     "hybridJobs": 46,
-    "new7d": 35,
-    "new30d": 91,
+    "new7d": 33,
+    "new30d": 90,
     "stacks": 73
   },
   "stacks": [
@@ -19,9 +19,9 @@
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
       "count": 105,
       "share": 41,
-      "new7d": 9,
-      "delta7d": -2,
-      "deltaPct": -18,
+      "new7d": 7,
+      "delta7d": -5,
+      "deltaPct": -42,
       "companies": [
         {
           "name": "쿠팡",
@@ -85,9 +85,9 @@
       "blurb": "국내 채용 공고에서 가장 많이 언급되는 클라우드 플랫폼입니다.",
       "count": 67,
       "share": 26,
-      "new7d": 8,
-      "delta7d": 1,
-      "deltaPct": 14,
+      "new7d": 6,
+      "delta7d": -3,
+      "deltaPct": -33,
       "companies": [
         {
           "name": "쿠팡",
@@ -151,9 +151,9 @@
       "blurb": "대규모 백엔드와 금융·커머스 시스템에서 꾸준히 수요가 큰 언어입니다.",
       "count": 51,
       "share": 20,
-      "new7d": 5,
-      "delta7d": -1,
-      "deltaPct": -17,
+      "new7d": 3,
+      "delta7d": -5,
+      "deltaPct": -62,
       "companies": [
         {
           "name": "쿠팡",
@@ -184,9 +184,9 @@
       "blurb": "데이터·ML 워크로드에서 자주 선택되는 클라우드입니다.",
       "count": 44,
       "share": 17,
-      "new7d": 2,
-      "delta7d": -4,
-      "deltaPct": -67,
+      "new7d": 1,
+      "delta7d": -6,
+      "deltaPct": -86,
       "companies": [
         {
           "name": "쿠팡",
@@ -217,9 +217,9 @@
       "blurb": "AI 에이전트 구축 경험이 채용 요건으로 등장하고 있습니다.",
       "count": 39,
       "share": 15,
-      "new7d": 3,
-      "delta7d": -3,
-      "deltaPct": -50,
+      "new7d": 2,
+      "delta7d": -5,
+      "deltaPct": -71,
       "companies": [
         {
           "name": "크래프톤",
@@ -283,9 +283,9 @@
       "blurb": "엔터프라이즈 환경에서 널리 쓰이는 클라우드 플랫폼입니다.",
       "count": 26,
       "share": 10,
-      "new7d": 2,
-      "delta7d": -3,
-      "deltaPct": -60,
+      "new7d": 1,
+      "delta7d": -5,
+      "deltaPct": -83,
       "companies": [
         {
           "name": "쿠팡",
@@ -316,9 +316,9 @@
       "blurb": "대규모 분산 데이터 처리에 사용됩니다.",
       "count": 26,
       "share": 10,
-      "new7d": 2,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "new7d": 1,
+      "delta7d": -2,
+      "deltaPct": -67,
       "companies": [
         {
           "name": "쿠팡",
@@ -580,9 +580,9 @@
       "blurb": "게임 엔진·임베디드·고성능 시스템에서 사용됩니다.",
       "count": 14,
       "share": 6,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "쿠팡",
@@ -871,8 +871,8 @@
       "count": 8,
       "share": 3,
       "new7d": 4,
-      "delta7d": 3,
-      "deltaPct": 300,
+      "delta7d": 4,
+      "deltaPct": null,
       "companies": [
         {
           "name": "BJAK",
@@ -2061,7 +2061,7 @@
       "jobCount": 79,
       "aiCount": 13,
       "remoteCount": 9,
-      "posted7d": 8,
+      "posted7d": 7,
       "latestPostedAt": "2026-12-18",
       "topStacks": [
         {
@@ -2757,7 +2757,7 @@
       "jobCount": 5,
       "aiCount": 0,
       "remoteCount": 0,
-      "posted7d": 1,
+      "posted7d": 0,
       "latestPostedAt": "2026-12-13",
       "topStacks": [
         {
@@ -3152,11 +3152,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-20",
-      "jobs": 1,
-      "ai": 0
-    },
-    {
       "date": "2026-11-21",
       "jobs": 1,
       "ai": 1
@@ -3298,6 +3293,11 @@
     },
     {
       "date": "2026-12-19",
+      "jobs": 0,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-20",
       "jobs": 0,
       "ai": 0
     }
