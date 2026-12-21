@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:44:09+00:00",
+  "generatedAt": "2026-12-21T00:13:37+00:00",
   "totals": {
     "allKoreaJobs": 741,
     "techJobs": 254,
@@ -7,7 +7,7 @@
     "aiJobs": 72,
     "remoteJobs": 58,
     "hybridJobs": 46,
-    "new7d": 33,
+    "new7d": 31,
     "new30d": 90,
     "stacks": 73
   },
@@ -19,9 +19,9 @@
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
       "count": 105,
       "share": 41,
-      "new7d": 7,
-      "delta7d": -5,
-      "deltaPct": -42,
+      "new7d": 6,
+      "delta7d": -7,
+      "deltaPct": -54,
       "companies": [
         {
           "name": "쿠팡",
@@ -36,11 +36,11 @@
           "count": 8
         },
         {
-          "name": "Gauss Labs",
+          "name": "몰로코",
           "count": 7
         },
         {
-          "name": "몰로코",
+          "name": "Gauss Labs",
           "count": 7
         }
       ]
@@ -53,8 +53,8 @@
       "count": 70,
       "share": 28,
       "new7d": 5,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "delta7d": 1,
+      "deltaPct": 25,
       "companies": [
         {
           "name": "쿠팡",
@@ -86,8 +86,8 @@
       "count": 67,
       "share": 26,
       "new7d": 6,
-      "delta7d": -3,
-      "deltaPct": -33,
+      "delta7d": -2,
+      "deltaPct": -25,
       "companies": [
         {
           "name": "쿠팡",
@@ -151,9 +151,9 @@
       "blurb": "대규모 백엔드와 금융·커머스 시스템에서 꾸준히 수요가 큰 언어입니다.",
       "count": 51,
       "share": 20,
-      "new7d": 3,
-      "delta7d": -5,
-      "deltaPct": -62,
+      "new7d": 4,
+      "delta7d": -3,
+      "deltaPct": -43,
       "companies": [
         {
           "name": "쿠팡",
@@ -185,8 +185,8 @@
       "count": 44,
       "share": 17,
       "new7d": 1,
-      "delta7d": -6,
-      "deltaPct": -86,
+      "delta7d": -5,
+      "deltaPct": -83,
       "companies": [
         {
           "name": "쿠팡",
@@ -217,9 +217,9 @@
       "blurb": "AI 에이전트 구축 경험이 채용 요건으로 등장하고 있습니다.",
       "count": 39,
       "share": 15,
-      "new7d": 2,
-      "delta7d": -5,
-      "deltaPct": -71,
+      "new7d": 1,
+      "delta7d": -7,
+      "deltaPct": -88,
       "companies": [
         {
           "name": "크래프톤",
@@ -251,8 +251,8 @@
       "count": 35,
       "share": 14,
       "new7d": 10,
-      "delta7d": 8,
-      "deltaPct": 400,
+      "delta7d": 9,
+      "deltaPct": 900,
       "companies": [
         {
           "name": "쿠팡",
@@ -284,8 +284,8 @@
       "count": 26,
       "share": 10,
       "new7d": 1,
-      "delta7d": -5,
-      "deltaPct": -83,
+      "delta7d": -4,
+      "deltaPct": -80,
       "companies": [
         {
           "name": "쿠팡",
@@ -310,39 +310,6 @@
       ]
     },
     {
-      "slug": "spark",
-      "name": "Apache Spark",
-      "category": "데이터/AI",
-      "blurb": "대규모 분산 데이터 처리에 사용됩니다.",
-      "count": 26,
-      "share": 10,
-      "new7d": 1,
-      "delta7d": -2,
-      "deltaPct": -67,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 10
-        },
-        {
-          "name": "Databricks",
-          "count": 5
-        },
-        {
-          "name": "몰로코",
-          "count": 4
-        },
-        {
-          "name": "Snowflake",
-          "count": 2
-        },
-        {
-          "name": "Gauss Labs",
-          "count": 2
-        }
-      ]
-    },
-    {
       "slug": "kafka",
       "name": "Kafka",
       "category": "데이터베이스",
@@ -350,8 +317,8 @@
       "count": 26,
       "share": 10,
       "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "delta7d": 1,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -376,6 +343,39 @@
       ]
     },
     {
+      "slug": "spark",
+      "name": "Apache Spark",
+      "category": "데이터/AI",
+      "blurb": "대규모 분산 데이터 처리에 사용됩니다.",
+      "count": 25,
+      "share": 10,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 10
+        },
+        {
+          "name": "Databricks",
+          "count": 5
+        },
+        {
+          "name": "몰로코",
+          "count": 3
+        },
+        {
+          "name": "Snowflake",
+          "count": 2
+        },
+        {
+          "name": "Gauss Labs",
+          "count": 2
+        }
+      ]
+    },
+    {
       "slug": "typescript",
       "name": "TypeScript",
       "category": "언어",
@@ -383,8 +383,8 @@
       "count": 22,
       "share": 9,
       "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "delta7d": 1,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -448,9 +448,9 @@
       "blurb": "Claude API 기반 서비스와 AI 에이전트 개발에서 언급됩니다.",
       "count": 17,
       "share": 7,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "크래프톤",
@@ -481,9 +481,9 @@
       "blurb": "웹 프론트엔드의 기본 언어로, React·Vue 생태계의 기반입니다.",
       "count": 17,
       "share": 7,
-      "new7d": 2,
-      "delta7d": 2,
-      "deltaPct": null,
+      "new7d": 1,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "OpenAI",
@@ -548,8 +548,8 @@
       "count": 15,
       "share": 6,
       "new7d": 2,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "delta7d": 1,
+      "deltaPct": 100,
       "companies": [
         {
           "name": "쿠팡",
@@ -647,8 +647,8 @@
       "count": 13,
       "share": 5,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "몰로코",
@@ -1266,6 +1266,39 @@
       ]
     },
     {
+      "slug": "go",
+      "name": "Go",
+      "category": "언어",
+      "blurb": "클라우드·인프라·대규모 트래픽 서비스에서 선호되는 언어입니다.",
+      "count": 5,
+      "share": 2,
+      "new7d": 1,
+      "delta7d": 1,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "몰로코",
+          "count": 1
+        },
+        {
+          "name": "Gauss Labs",
+          "count": 1
+        },
+        {
+          "name": "쿠팡",
+          "count": 1
+        },
+        {
+          "name": "채널톡",
+          "count": 1
+        },
+        {
+          "name": "당근",
+          "count": 1
+        }
+      ]
+    },
+    {
       "slug": "prometheus",
       "name": "Prometheus",
       "category": "인프라",
@@ -1286,39 +1319,6 @@
         },
         {
           "name": "Gauss Labs",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "go",
-      "name": "Go",
-      "category": "언어",
-      "blurb": "클라우드·인프라·대규모 트래픽 서비스에서 선호되는 언어입니다.",
-      "count": 5,
-      "share": 2,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "Gauss Labs",
-          "count": 1
-        },
-        {
-          "name": "몰로코",
-          "count": 1
-        },
-        {
-          "name": "쿠팡",
-          "count": 1
-        },
-        {
-          "name": "채널톡",
-          "count": 1
-        },
-        {
-          "name": "당근",
           "count": 1
         }
       ]
@@ -1352,8 +1352,8 @@
       "count": 4,
       "share": 2,
       "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "delta7d": 1,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -1398,8 +1398,8 @@
       "count": 3,
       "share": 1,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -1486,8 +1486,8 @@
       "count": 2,
       "share": 1,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -2061,7 +2061,7 @@
       "jobCount": 79,
       "aiCount": 13,
       "remoteCount": 9,
-      "posted7d": 7,
+      "posted7d": 6,
       "latestPostedAt": "2026-12-18",
       "topStacks": [
         {
@@ -2346,7 +2346,7 @@
       "jobCount": 8,
       "aiCount": 3,
       "remoteCount": 8,
-      "posted7d": 1,
+      "posted7d": 0,
       "latestPostedAt": "2026-12-14",
       "topStacks": [
         {
@@ -2403,8 +2403,8 @@
       "jobCount": 8,
       "aiCount": 4,
       "remoteCount": 0,
-      "posted7d": 0,
-      "latestPostedAt": "2026-10-26",
+      "posted7d": 1,
+      "latestPostedAt": "2026-12-20",
       "topStacks": [
         {
           "slug": "python",
@@ -2429,7 +2429,7 @@
         {
           "slug": "spark",
           "name": "Apache Spark",
-          "count": 4
+          "count": 3
         }
       ],
       "roles": [
@@ -2455,7 +2455,7 @@
       "jobCount": 7,
       "aiCount": 6,
       "remoteCount": 7,
-      "posted7d": 2,
+      "posted7d": 1,
       "latestPostedAt": "2026-12-15",
       "topStacks": [
         {
@@ -3152,11 +3152,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-21",
-      "jobs": 1,
-      "ai": 1
-    },
-    {
       "date": "2026-11-22",
       "jobs": 0,
       "ai": 0
@@ -3298,50 +3293,16 @@
     },
     {
       "date": "2026-12-20",
+      "jobs": 1,
+      "ai": 1
+    },
+    {
+      "date": "2026-12-21",
       "jobs": 0,
       "ai": 0
     }
   ],
   "weekly": [
-    {
-      "week": "2026-W44",
-      "label": "2026년 10월 4주차",
-      "start": "2026-10-26",
-      "end": "2026-11-01",
-      "partial": false,
-      "jobs": 7,
-      "aiShare": 29,
-      "remoteShare": 14,
-      "topStacks": [
-        {
-          "slug": "python",
-          "name": "Python",
-          "count": 5
-        },
-        {
-          "slug": "java",
-          "name": "Java",
-          "count": 2
-        },
-        {
-          "slug": "llm",
-          "name": "LLM",
-          "count": 2
-        }
-      ],
-      "topRoles": [
-        {
-          "slug": "ml",
-          "name": "ML / AI",
-          "count": 2
-        },
-        {
-          "slug": "mobile",
-          "name": "모바일",
-          "count": 1
-        }
-      ]
-    },
     {
       "week": "2026-W45",
       "label": "2026년 11월 1주차",
@@ -3581,10 +3542,10 @@
       "label": "2026년 12월 2주차",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "partial": true,
-      "jobs": 33,
-      "aiShare": 61,
-      "remoteShare": 76,
+      "partial": false,
+      "jobs": 34,
+      "aiShare": 62,
+      "remoteShare": 74,
       "topStacks": [
         {
           "slug": "kotlin",
@@ -3594,7 +3555,7 @@
         {
           "slug": "python",
           "name": "Python",
-          "count": 7
+          "count": 8
         },
         {
           "slug": "aws",
@@ -3611,12 +3572,47 @@
         {
           "slug": "ml",
           "name": "ML / AI",
-          "count": 8
+          "count": 9
         }
       ]
+    },
+    {
+      "week": "2026-W52",
+      "label": "2026년 12월 3주차",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "partial": true,
+      "jobs": 0,
+      "aiShare": 0,
+      "remoteShare": 0,
+      "topStacks": [],
+      "topRoles": []
     }
   ],
   "recentJobs": [
+    {
+      "id": "greenhouse:moloco:8235022003",
+      "source": "greenhouse",
+      "company": "몰로코",
+      "companySlug": "moloco",
+      "companyType": "korean",
+      "title": "Machine Learning Engineer Intern (3-month Internship)",
+      "location": "Seoul, Korea",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8235022003",
+      "postedAt": "2026-12-20",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "isTech": true,
+      "seniority": "intern",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "go"
+      ],
+      "isAi": true
+    },
     {
       "id": "greenhouse:coupang:8500057",
       "source": "greenhouse",
@@ -3871,28 +3867,6 @@
         "swift"
       ],
       "isAi": true
-    },
-    {
-      "id": "ashby:bjak:807840da-b33b-4560-98b8-0c5c5fab70a0",
-      "source": "ashby",
-      "company": "BJAK",
-      "companySlug": "bjak",
-      "companyType": "global",
-      "title": "Android Software Engineer",
-      "location": "Seoul, Korea, Seoul South Korea Seoul",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/807840da-b33b-4560-98b8-0c5c5fab70a0",
-      "postedAt": "2026-12-16",
-      "employmentType": "FullTime",
-      "role": "mobile",
-      "roleName": "모바일",
-      "isTech": true,
-      "seniority": "unknown",
-      "remote": "remote",
-      "stacks": [
-        "kotlin",
-        "tensorflow"
-      ],
-      "isAi": false
     }
   ],
   "meta": {

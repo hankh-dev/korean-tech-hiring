@@ -1,8 +1,29 @@
 {
-  "generatedAt": "2026-12-19T23:44:09+00:00",
+  "generatedAt": "2026-12-21T00:13:37+00:00",
   "allKoreaJobs": 741,
   "techJobs": 254,
   "jobs": [
+    {
+      "id": "greenhouse:moloco:8235022003",
+      "company": "몰로코",
+      "companySlug": "moloco",
+      "companyType": "korean",
+      "title": "Machine Learning Engineer Intern (3-month Internship)",
+      "location": "Seoul, Korea",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8235022003",
+      "postedAt": "2026-12-20",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "intern",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "go"
+      ],
+      "isAi": true
+    },
     {
       "id": "greenhouse:coupang:8500057",
       "company": "쿠팡",
@@ -2609,28 +2630,6 @@
         "python"
       ],
       "isAi": false
-    },
-    {
-      "id": "greenhouse:moloco:8044892003",
-      "company": "몰로코",
-      "companySlug": "moloco",
-      "companyType": "korean",
-      "title": "Machine Learning Engineer Intern (3-month Internship)",
-      "location": "Seoul, Korea",
-      "url": "https://job-boards.greenhouse.io/moloco/jobs/8044892003",
-      "postedAt": "2026-10-26",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "java",
-        "go",
-        "spark"
-      ],
-      "isAi": true
     },
     {
       "id": "lever:gauss-labs:9449d999-7a9e-484b-af4b-132f91ddde81",

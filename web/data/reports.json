@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:44:09+00:00",
+  "generatedAt": "2026-12-21T00:13:37+00:00",
   "reports": [
     {
       "slug": "2026-w51",
@@ -9,23 +9,23 @@
       "end": "2026-12-20",
       "partial": false,
       "title": "2026년 12월 2주차 테크 채용 리포트",
-      "summary": "2026년 12월 2주차(12/14~12/20) 국내 테크 기업의 신규 개발 공고는 33건이었습니다. 가장 많이 언급된 스택은 Kotlin(10건), 가장 많은 직군은 모바일(11건)입니다.",
+      "summary": "2026년 12월 2주차(12/14~12/20) 국내 테크 기업의 신규 개발 공고는 34건이었습니다. 가장 많이 언급된 스택은 Kotlin(10건), 가장 많은 직군은 모바일(11건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 33건, AI 관련 20건(61%), 원격·하이브리드 25건(76%)입니다."
+          "body": "신규 개발 공고 34건, AI 관련 21건(62%), 원격·하이브리드 25건(74%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Kotlin 10건, Python 7건, AWS 6건, LLM 5건, TensorFlow 4건"
+          "body": "Kotlin 10건, Python 8건, AWS 6건, LLM 5건, Java 4건"
         },
         {
           "heading": "직군 분포",
-          "body": "모바일 11건, ML / AI 8건, 백엔드 6건"
+          "body": "모바일 11건, ML / AI 9건, 백엔드 6건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "BJAK 21건, 쿠팡 7건, OpenAI 2건, Notion 1건, 당근 1건"
+          "body": "BJAK 21건, 쿠팡 7건, OpenAI 2건, 몰로코 1건, Notion 1건"
         },
         {
           "heading": "관찰",
@@ -33,10 +33,10 @@
         }
       ],
       "stats": {
-        "jobs": 33,
-        "aiJobs": 20,
-        "aiShare": 61,
-        "remoteShare": 76,
+        "jobs": 34,
+        "aiJobs": 21,
+        "aiShare": 62,
+        "remoteShare": 74,
         "topStacks": [
           {
             "slug": "kotlin",
@@ -46,7 +46,7 @@
           {
             "slug": "python",
             "name": "Python",
-            "count": 7
+            "count": 8
           },
           {
             "slug": "aws",
@@ -59,8 +59,8 @@
             "count": 5
           },
           {
-            "slug": "tensorflow",
-            "name": "TensorFlow",
+            "slug": "java",
+            "name": "Java",
             "count": 4
           }
         ],
@@ -73,7 +73,7 @@
           {
             "slug": "ml",
             "name": "ML / AI",
-            "count": 8
+            "count": 9
           },
           {
             "slug": "backend",
@@ -98,13 +98,13 @@
             "count": 2
           },
           {
-            "slug": "notion",
-            "name": "Notion",
+            "slug": "moloco",
+            "name": "몰로코",
             "count": 1
           },
           {
-            "slug": "daangn",
-            "name": "당근",
+            "slug": "notion",
+            "name": "Notion",
             "count": 1
           }
         ]
@@ -729,110 +729,6 @@
           {
             "slug": "channel-corp",
             "name": "채널톡",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "slug": "2026-w44",
-      "week": "2026-W44",
-      "label": "2026년 10월 4주차",
-      "start": "2026-10-26",
-      "end": "2026-11-01",
-      "partial": false,
-      "title": "2026년 10월 4주차 테크 채용 리포트",
-      "summary": "2026년 10월 4주차(10/26~11/1) 국내 테크 기업의 신규 개발 공고는 7건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(2건)입니다.",
-      "sections": [
-        {
-          "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 7건, AI 관련 2건(29%), 원격·하이브리드 1건(14%)입니다."
-        },
-        {
-          "heading": "스택 Top 5",
-          "body": "Python 5건, Java 2건, LLM 2건, Apache Spark 2건, 추천 시스템 1건"
-        },
-        {
-          "heading": "직군 분포",
-          "body": "ML / AI 2건, 모바일 1건, 백엔드 1건"
-        },
-        {
-          "heading": "기업별 신규 공고",
-          "body": "쿠팡 4건, 루닛 1건, Databricks 1건, 몰로코 1건"
-        },
-        {
-          "heading": "관찰",
-          "body": "AI 관련 공고가 일정 비중을 유지하고 있습니다. 직군별로는 ML/AI와 백엔드의 경계가 흐려지는 흐름이 보입니다. 대부분 현장 근무 공고였습니다."
-        }
-      ],
-      "stats": {
-        "jobs": 7,
-        "aiJobs": 2,
-        "aiShare": 29,
-        "remoteShare": 14,
-        "topStacks": [
-          {
-            "slug": "python",
-            "name": "Python",
-            "count": 5
-          },
-          {
-            "slug": "java",
-            "name": "Java",
-            "count": 2
-          },
-          {
-            "slug": "llm",
-            "name": "LLM",
-            "count": 2
-          },
-          {
-            "slug": "spark",
-            "name": "Apache Spark",
-            "count": 2
-          },
-          {
-            "slug": "recommendation",
-            "name": "추천 시스템",
-            "count": 1
-          }
-        ],
-        "topRoles": [
-          {
-            "slug": "ml",
-            "name": "ML / AI",
-            "count": 2
-          },
-          {
-            "slug": "mobile",
-            "name": "모바일",
-            "count": 1
-          },
-          {
-            "slug": "backend",
-            "name": "백엔드",
-            "count": 1
-          }
-        ],
-        "topCompanies": [
-          {
-            "slug": "coupang",
-            "name": "쿠팡",
-            "count": 4
-          },
-          {
-            "slug": "lunit",
-            "name": "루닛",
-            "count": 1
-          },
-          {
-            "slug": "databricks",
-            "name": "Databricks",
-            "count": 1
-          },
-          {
-            "slug": "moloco",
-            "name": "몰로코",
             "count": 1
           }
         ]
