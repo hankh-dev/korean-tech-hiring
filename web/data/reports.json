@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:34:09+00:00",
+  "generatedAt": "2026-12-23T01:04:04+00:00",
   "reports": [
     {
       "slug": "2026-w52",
@@ -9,23 +9,23 @@
       "end": "2026-12-27",
       "partial": true,
       "title": "2026년 12월 3주차 테크 채용 리포트",
-      "summary": "2026년 12월 3주차(12/21~12/27) 국내 테크 기업의 신규 개발 공고는 6건이었습니다. 가장 많이 언급된 스택은 Python(2건), 가장 많은 직군은 ML / AI(2건)입니다.",
+      "summary": "2026년 12월 3주차(12/21~12/27) 국내 테크 기업의 신규 개발 공고는 23건이었습니다. 가장 많이 언급된 스택은 Kotlin(8건), 가장 많은 직군은 모바일(11건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 6건, AI 관련 4건(67%), 원격·하이브리드 6건(100%)입니다."
+          "body": "신규 개발 공고 23건, AI 관련 14건(61%), 원격·하이브리드 21건(91%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 2건, LLM 2건, RAG 2건, TypeScript 1건, JavaScript 1건"
+          "body": "Kotlin 8건, TensorFlow 4건, Swift 4건, Python 3건, LLM 2건"
         },
         {
           "heading": "직군 분포",
-          "body": "ML / AI 2건, 백엔드 2건, 풀스택 2건"
+          "body": "모바일 11건, 소프트웨어 엔지니어링 4건, ML / AI 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "BJAK 6건"
+          "body": "BJAK 21건, 쿠팡 2건"
         },
         {
           "heading": "관찰",
@@ -33,51 +33,51 @@
         }
       ],
       "stats": {
-        "jobs": 6,
-        "aiJobs": 4,
-        "aiShare": 67,
-        "remoteShare": 100,
+        "jobs": 23,
+        "aiJobs": 14,
+        "aiShare": 61,
+        "remoteShare": 91,
         "topStacks": [
+          {
+            "slug": "kotlin",
+            "name": "Kotlin",
+            "count": 8
+          },
+          {
+            "slug": "tensorflow",
+            "name": "TensorFlow",
+            "count": 4
+          },
+          {
+            "slug": "swift",
+            "name": "Swift",
+            "count": 4
+          },
           {
             "slug": "python",
             "name": "Python",
-            "count": 2
+            "count": 3
           },
           {
             "slug": "llm",
             "name": "LLM",
             "count": 2
-          },
-          {
-            "slug": "rag",
-            "name": "RAG",
-            "count": 2
-          },
-          {
-            "slug": "typescript",
-            "name": "TypeScript",
-            "count": 1
-          },
-          {
-            "slug": "javascript",
-            "name": "JavaScript",
-            "count": 1
           }
         ],
         "topRoles": [
           {
+            "slug": "mobile",
+            "name": "모바일",
+            "count": 11
+          },
+          {
+            "slug": "engineering",
+            "name": "소프트웨어 엔지니어링",
+            "count": 4
+          },
+          {
             "slug": "ml",
             "name": "ML / AI",
-            "count": 2
-          },
-          {
-            "slug": "backend",
-            "name": "백엔드",
-            "count": 2
-          },
-          {
-            "slug": "fullstack",
-            "name": "풀스택",
             "count": 2
           }
         ],
@@ -85,7 +85,12 @@
           {
             "slug": "bjak",
             "name": "BJAK",
-            "count": 6
+            "count": 21
+          },
+          {
+            "slug": "coupang",
+            "name": "쿠팡",
+            "count": 2
           }
         ]
       }
@@ -98,23 +103,23 @@
       "end": "2026-12-20",
       "partial": false,
       "title": "2026년 12월 2주차 테크 채용 리포트",
-      "summary": "2026년 12월 2주차(12/14~12/20) 국내 테크 기업의 신규 개발 공고는 28건이었습니다. 가장 많이 언급된 스택은 Kotlin(10건), 가장 많은 직군은 모바일(11건)입니다.",
+      "summary": "2026년 12월 2주차(12/14~12/20) 국내 테크 기업의 신규 개발 공고는 13건이었습니다. 가장 많이 언급된 스택은 Python(6건), 가장 많은 직군은 ML / AI(7건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 28건, AI 관련 17건(61%), 원격·하이브리드 19건(68%)입니다."
+          "body": "신규 개발 공고 13건, AI 관련 7건(54%), 원격·하이브리드 4건(31%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Kotlin 10건, Python 6건, AWS 6건, TensorFlow 4건, Swift 4건"
+          "body": "Python 6건, AWS 6건, Java 3건, LLM 3건, Kotlin 2건"
         },
         {
           "heading": "직군 분포",
-          "body": "모바일 11건, ML / AI 7건, 백엔드 4건"
+          "body": "ML / AI 7건, 백엔드 4건, 보안 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "BJAK 15건, 쿠팡 8건, OpenAI 2건, Notion 1건, 당근 1건"
+          "body": "쿠팡 8건, OpenAI 2건, Notion 1건, 당근 1건, Gauss Labs 1건"
         },
         {
           "heading": "관찰",
@@ -122,16 +127,11 @@
         }
       ],
       "stats": {
-        "jobs": 28,
-        "aiJobs": 17,
-        "aiShare": 61,
-        "remoteShare": 68,
+        "jobs": 13,
+        "aiJobs": 7,
+        "aiShare": 54,
+        "remoteShare": 31,
         "topStacks": [
-          {
-            "slug": "kotlin",
-            "name": "Kotlin",
-            "count": 10
-          },
           {
             "slug": "python",
             "name": "Python",
@@ -143,22 +143,22 @@
             "count": 6
           },
           {
-            "slug": "tensorflow",
-            "name": "TensorFlow",
-            "count": 4
+            "slug": "java",
+            "name": "Java",
+            "count": 3
           },
           {
-            "slug": "swift",
-            "name": "Swift",
-            "count": 4
+            "slug": "llm",
+            "name": "LLM",
+            "count": 3
+          },
+          {
+            "slug": "kotlin",
+            "name": "Kotlin",
+            "count": 2
           }
         ],
         "topRoles": [
-          {
-            "slug": "mobile",
-            "name": "모바일",
-            "count": 11
-          },
           {
             "slug": "ml",
             "name": "ML / AI",
@@ -168,14 +168,14 @@
             "slug": "backend",
             "name": "백엔드",
             "count": 4
+          },
+          {
+            "slug": "security",
+            "name": "보안",
+            "count": 2
           }
         ],
         "topCompanies": [
-          {
-            "slug": "bjak",
-            "name": "BJAK",
-            "count": 15
-          },
           {
             "slug": "coupang",
             "name": "쿠팡",
@@ -194,6 +194,11 @@
           {
             "slug": "daangn",
             "name": "당근",
+            "count": 1
+          },
+          {
+            "slug": "gauss-labs",
+            "name": "Gauss Labs",
             "count": 1
           }
         ]
@@ -425,44 +430,44 @@
       "end": "2026-11-29",
       "partial": false,
       "title": "2026년 11월 4주차 테크 채용 리포트",
-      "summary": "2026년 11월 4주차(11/23~11/29) 국내 테크 기업의 신규 개발 공고는 9건이었습니다. 가장 많이 언급된 스택은 AWS(5건), 가장 많은 직군은 보안(5건)입니다.",
+      "summary": "2026년 11월 4주차(11/23~11/29) 국내 테크 기업의 신규 개발 공고는 8건이었습니다. 가장 많이 언급된 스택은 AWS(4건), 가장 많은 직군은 보안(4건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 9건, AI 관련 0건(0%), 원격·하이브리드 3건(33%)입니다."
+          "body": "신규 개발 공고 8건, AI 관련 0건(0%), 원격·하이브리드 2건(25%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "AWS 5건, Kubernetes 5건, Python 4건, Java 3건, LLM 3건"
+          "body": "AWS 4건, Kubernetes 4건, Python 4건, Java 3건, Kotlin 2건"
         },
         {
           "heading": "직군 분포",
-          "body": "보안 5건, 백엔드 2건, 소프트웨어 엔지니어링 2건"
+          "body": "보안 4건, 백엔드 2건, 소프트웨어 엔지니어링 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 8건, 채널톡 1건"
+          "body": "쿠팡 8건"
         },
         {
           "heading": "관찰",
-          "body": "AI 관련 공고 비중은 아직 낮지만, 특정 기업의 대형 공고에 따라 변동할 수 있습니다. 스택 언급은 공고 원문의 요구사항을 기준으로 집계했습니다. 원격·하이브리드 비중이 높은 주였습니다."
+          "body": "AI 관련 공고 비중은 아직 낮지만, 특정 기업의 대형 공고에 따라 변동할 수 있습니다. 스택 언급은 공고 원문의 요구사항을 기준으로 집계했습니다. 대부분 현장 근무 공고였습니다."
         }
       ],
       "stats": {
-        "jobs": 9,
+        "jobs": 8,
         "aiJobs": 0,
         "aiShare": 0,
-        "remoteShare": 33,
+        "remoteShare": 25,
         "topStacks": [
           {
             "slug": "aws",
             "name": "AWS",
-            "count": 5
+            "count": 4
           },
           {
             "slug": "kubernetes",
             "name": "Kubernetes",
-            "count": 5
+            "count": 4
           },
           {
             "slug": "python",
@@ -475,16 +480,16 @@
             "count": 3
           },
           {
-            "slug": "llm",
-            "name": "LLM",
-            "count": 3
+            "slug": "kotlin",
+            "name": "Kotlin",
+            "count": 2
           }
         ],
         "topRoles": [
           {
             "slug": "security",
             "name": "보안",
-            "count": 5
+            "count": 4
           },
           {
             "slug": "backend",
@@ -502,11 +507,6 @@
             "slug": "coupang",
             "name": "쿠팡",
             "count": 8
-          },
-          {
-            "slug": "channel-corp",
-            "name": "채널톡",
-            "count": 1
           }
         ]
       }
@@ -618,23 +618,23 @@
       "end": "2026-11-15",
       "partial": false,
       "title": "2026년 11월 2주차 테크 채용 리포트",
-      "summary": "2026년 11월 2주차(11/9~11/15) 국내 테크 기업의 신규 개발 공고는 9건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
+      "summary": "2026년 11월 2주차(11/9~11/15) 국내 테크 기업의 신규 개발 공고는 8건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 9건, AI 관련 3건(33%), 원격·하이브리드 3건(33%)입니다."
+          "body": "신규 개발 공고 8건, AI 관련 3건(38%), 원격·하이브리드 3건(38%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 5건, Java 4건, Kubernetes 4건, AWS 3건, Docker 3건"
+          "body": "Python 5건, Kubernetes 4건, Java 3건, AWS 3건, Docker 3건"
         },
         {
           "heading": "직군 분포",
-          "body": "ML / AI 3건, 백엔드 2건, 보안 2건"
+          "body": "ML / AI 3건, 보안 2건, 백엔드 1건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 6건, 채널톡 2건, Anthropic 1건"
+          "body": "쿠팡 5건, 채널톡 2건, Anthropic 1건"
         },
         {
           "heading": "관찰",
@@ -642,10 +642,10 @@
         }
       ],
       "stats": {
-        "jobs": 9,
+        "jobs": 8,
         "aiJobs": 3,
-        "aiShare": 33,
-        "remoteShare": 33,
+        "aiShare": 38,
+        "remoteShare": 38,
         "topStacks": [
           {
             "slug": "python",
@@ -653,14 +653,14 @@
             "count": 5
           },
           {
-            "slug": "java",
-            "name": "Java",
-            "count": 4
-          },
-          {
             "slug": "kubernetes",
             "name": "Kubernetes",
             "count": 4
+          },
+          {
+            "slug": "java",
+            "name": "Java",
+            "count": 3
           },
           {
             "slug": "aws",
@@ -680,21 +680,21 @@
             "count": 3
           },
           {
-            "slug": "backend",
-            "name": "백엔드",
-            "count": 2
-          },
-          {
             "slug": "security",
             "name": "보안",
             "count": 2
+          },
+          {
+            "slug": "backend",
+            "name": "백엔드",
+            "count": 1
           }
         ],
         "topCompanies": [
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 6
+            "count": 5
           },
           {
             "slug": "channel-corp",
@@ -717,23 +717,23 @@
       "end": "2026-11-08",
       "partial": false,
       "title": "2026년 11월 1주차 테크 채용 리포트",
-      "summary": "2026년 11월 1주차(11/2~11/8) 국내 테크 기업의 신규 개발 공고는 16건이었습니다. 가장 많이 언급된 스택은 Python(11건), 가장 많은 직군은 보안(4건)입니다.",
+      "summary": "2026년 11월 1주차(11/2~11/8) 국내 테크 기업의 신규 개발 공고는 15건이었습니다. 가장 많이 언급된 스택은 Python(10건), 가장 많은 직군은 보안(4건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 16건, AI 관련 1건(6%), 원격·하이브리드 3건(19%)입니다."
+          "body": "신규 개발 공고 15건, AI 관련 1건(7%), 원격·하이브리드 3건(20%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 11건, LLM 6건, AWS 3건, AI 에이전트 3건, Kubernetes 3건"
+          "body": "Python 10건, LLM 6건, AWS 3건, AI 에이전트 3건, Kubernetes 3건"
         },
         {
           "heading": "직군 분포",
-          "body": "보안 4건, 소프트웨어 엔지니어링 4건, 데이터 3건"
+          "body": "보안 4건, 소프트웨어 엔지니어링 4건, 데이터 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 7건, 크래프톤 4건, Databricks 2건, Datadog 1건, 채널톡 1건"
+          "body": "쿠팡 6건, 크래프톤 4건, Databricks 2건, Datadog 1건, 채널톡 1건"
         },
         {
           "heading": "관찰",
@@ -741,15 +741,15 @@
         }
       ],
       "stats": {
-        "jobs": 16,
+        "jobs": 15,
         "aiJobs": 1,
-        "aiShare": 6,
-        "remoteShare": 19,
+        "aiShare": 7,
+        "remoteShare": 20,
         "topStacks": [
           {
             "slug": "python",
             "name": "Python",
-            "count": 11
+            "count": 10
           },
           {
             "slug": "llm",
@@ -786,14 +786,14 @@
           {
             "slug": "data",
             "name": "데이터",
-            "count": 3
+            "count": 2
           }
         ],
         "topCompanies": [
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 7
+            "count": 6
           },
           {
             "slug": "krafton",
