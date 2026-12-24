@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T01:04:04+00:00",
-  "allKoreaJobs": 738,
-  "techJobs": 251,
+  "generatedAt": "2026-12-24T01:11:18+00:00",
+  "allKoreaJobs": 731,
+  "techJobs": 249,
   "jobs": [
     {
       "id": "greenhouse:coupang:8508706",
@@ -1260,31 +1260,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8461884",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Backend Engineer, Security",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461884",
-      "postedAt": "2026-12-08",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "cpp",
-        "grpc",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:coupang:8418381",
       "company": "쿠팡",
       "companySlug": "coupang",
@@ -2113,6 +2088,26 @@
       "isAi": false
     },
     {
+      "id": "greenhouse:coupang:8345259",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
+      "postedAt": "2026-11-09",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin"
+      ],
+      "isAi": false
+    },
+    {
       "id": "greenhouse:anthropic:5476577008",
       "company": "Anthropic",
       "companySlug": "anthropic",
@@ -2896,26 +2891,6 @@
       "title": "Senior Staff Back-end Engineer (Rocket Pay)",
       "location": "Seoul, South Korea",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8155846",
-      "postedAt": "2026-09-28",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "kotlin"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8236155",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
       "postedAt": "2026-09-28",
       "employmentType": "",
       "role": "backend",
@@ -4590,34 +4565,6 @@
         "pytorch",
         "llm",
         "agent"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "greenhouse:sendbird:8276676002",
-      "company": "센드버드",
-      "companySlug": "sendbird",
-      "companyType": "korean",
-      "title": "AI Agent Engineer, Intern",
-      "location": "Seoul, South Korea",
-      "url": "https://sendbird.com/careers?gh_jid=8276676002",
-      "postedAt": "2025-11-19",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "django",
-        "fastapi",
-        "llm",
-        "rag",
-        "langchain",
-        "prompt",
-        "agent",
-        "aws",
-        "gcp"
       ],
       "isAi": true
     },
