@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-24T01:11:18+00:00",
-  "allKoreaJobs": 731,
-  "techJobs": 249,
+  "generatedAt": "2026-12-25T01:06:02+00:00",
+  "allKoreaJobs": 735,
+  "techJobs": 250,
   "jobs": [
+    {
+      "id": "greenhouse:databricks:8963292002",
+      "company": "Databricks",
+      "companySlug": "databricks",
+      "companyType": "global",
+      "title": "Sr. Forward Deployed Engineer",
+      "location": "Seoul, South Korea",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963292002",
+      "postedAt": "2026-12-24",
+      "employmentType": "",
+      "role": "solutions",
+      "roleName": "솔루션 엔지니어링",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "typescript",
+        "javascript",
+        "scala",
+        "spark",
+        "mlops",
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:coupang:8508706",
       "company": "쿠팡",
@@ -2088,26 +2115,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8345259",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
-      "postedAt": "2026-11-09",
-      "employmentType": "",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "java",
-        "kotlin"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:anthropic:5476577008",
       "company": "Anthropic",
       "companySlug": "anthropic",
@@ -2685,6 +2692,26 @@
       "isAi": true
     },
     {
+      "id": "greenhouse:coupang:8239021",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff Data Scientist",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
+      "postedAt": "2026-10-12",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "llm"
+      ],
+      "isAi": true
+    },
+    {
       "id": "greenhouse:krafton:8819357002",
       "company": "크래프톤",
       "companySlug": "krafton",
@@ -2891,6 +2918,26 @@
       "title": "Senior Staff Back-end Engineer (Rocket Pay)",
       "location": "Seoul, South Korea",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8155846",
+      "postedAt": "2026-09-28",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "kotlin"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:8236155",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
       "postedAt": "2026-09-28",
       "employmentType": "",
       "role": "backend",
@@ -3575,26 +3622,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8048155",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior Staff Data Scientist",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-      "postedAt": "2026-08-11",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "computer-vision"
-      ],
-      "isAi": true
-    },
-    {
       "id": "lever:palantir:d5f11334-3a73-4094-b7e0-d05b54e475b8",
       "company": "Palantir",
       "companySlug": "palantir",
@@ -4208,33 +4235,6 @@
         "aws",
         "kubernetes",
         "docker"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:databricks:8540455002",
-      "company": "Databricks",
-      "companySlug": "databricks",
-      "companyType": "global",
-      "title": "Forward Deployed Engineer",
-      "location": "Seoul, South Korea",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
-      "postedAt": "2026-05-13",
-      "employmentType": "",
-      "role": "solutions",
-      "roleName": "솔루션 엔지니어링",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "typescript",
-        "javascript",
-        "scala",
-        "spark",
-        "mlops",
-        "aws",
-        "gcp",
-        "azure"
       ],
       "isAi": false
     },
@@ -5008,6 +5008,26 @@
         "aws",
         "kafka",
         "cassandra"
+      ],
+      "isAi": false
+    },
+    {
+      "id": "greenhouse:coupang:5848138",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff, Back-end Engineer (Global Operations Technology)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=5848138",
+      "postedAt": "2024-03-25",
+      "employmentType": "",
+      "role": "backend",
+      "roleName": "백엔드",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "java",
+        "aws"
       ],
       "isAi": false
     },
