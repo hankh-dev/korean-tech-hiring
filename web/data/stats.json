@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:06:02+00:00",
+  "generatedAt": "2026-12-26T00:56:27+00:00",
   "totals": {
     "allKoreaJobs": 735,
     "techJobs": 250,
@@ -8,7 +8,7 @@
     "remoteJobs": 58,
     "hybridJobs": 45,
     "new7d": 25,
-    "new30d": 88,
+    "new30d": 86,
     "stacks": 71
   },
   "stacks": [
@@ -3094,11 +3094,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-26",
-      "jobs": 2,
-      "ai": 0
-    },
-    {
       "date": "2026-11-27",
       "jobs": 3,
       "ai": 0
@@ -3242,6 +3237,11 @@
       "date": "2026-12-25",
       "jobs": 0,
       "ai": 0
+    },
+    {
+      "date": "2026-12-26",
+      "jobs": 0,
+      "ai": 0
     }
   ],
   "weekly": [
@@ -3290,9 +3290,9 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "partial": false,
-      "jobs": 8,
-      "aiShare": 38,
-      "remoteShare": 38,
+      "jobs": 9,
+      "aiShare": 33,
+      "remoteShare": 33,
       "topStacks": [
         {
           "slug": "python",
@@ -3300,14 +3300,14 @@
           "count": 5
         },
         {
-          "slug": "kubernetes",
-          "name": "Kubernetes",
+          "slug": "java",
+          "name": "Java",
           "count": 4
         },
         {
-          "slug": "java",
-          "name": "Java",
-          "count": 3
+          "slug": "kubernetes",
+          "name": "Kubernetes",
+          "count": 4
         }
       ],
       "topRoles": [
@@ -3317,8 +3317,8 @@
           "count": 3
         },
         {
-          "slug": "security",
-          "name": "보안",
+          "slug": "backend",
+          "name": "백엔드",
           "count": 2
         }
       ]

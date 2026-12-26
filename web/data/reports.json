@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:06:02+00:00",
+  "generatedAt": "2026-12-26T00:56:27+00:00",
   "reports": [
     {
       "slug": "2026-w52",
@@ -623,23 +623,23 @@
       "end": "2026-11-15",
       "partial": false,
       "title": "2026년 11월 2주차 테크 채용 리포트",
-      "summary": "2026년 11월 2주차(11/9~11/15) 국내 테크 기업의 신규 개발 공고는 8건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
+      "summary": "2026년 11월 2주차(11/9~11/15) 국내 테크 기업의 신규 개발 공고는 9건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 8건, AI 관련 3건(38%), 원격·하이브리드 3건(38%)입니다."
+          "body": "신규 개발 공고 9건, AI 관련 3건(33%), 원격·하이브리드 3건(33%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 5건, Kubernetes 4건, Java 3건, AWS 3건, Docker 3건"
+          "body": "Python 5건, Java 4건, Kubernetes 4건, AWS 3건, Docker 3건"
         },
         {
           "heading": "직군 분포",
-          "body": "ML / AI 3건, 보안 2건, 백엔드 1건"
+          "body": "ML / AI 3건, 백엔드 2건, 보안 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 5건, 채널톡 2건, Anthropic 1건"
+          "body": "쿠팡 6건, 채널톡 2건, Anthropic 1건"
         },
         {
           "heading": "관찰",
@@ -647,10 +647,10 @@
         }
       ],
       "stats": {
-        "jobs": 8,
+        "jobs": 9,
         "aiJobs": 3,
-        "aiShare": 38,
-        "remoteShare": 38,
+        "aiShare": 33,
+        "remoteShare": 33,
         "topStacks": [
           {
             "slug": "python",
@@ -658,14 +658,14 @@
             "count": 5
           },
           {
-            "slug": "kubernetes",
-            "name": "Kubernetes",
+            "slug": "java",
+            "name": "Java",
             "count": 4
           },
           {
-            "slug": "java",
-            "name": "Java",
-            "count": 3
+            "slug": "kubernetes",
+            "name": "Kubernetes",
+            "count": 4
           },
           {
             "slug": "aws",
@@ -685,21 +685,21 @@
             "count": 3
           },
           {
-            "slug": "security",
-            "name": "보안",
+            "slug": "backend",
+            "name": "백엔드",
             "count": 2
           },
           {
-            "slug": "backend",
-            "name": "백엔드",
-            "count": 1
+            "slug": "security",
+            "name": "보안",
+            "count": 2
           }
         ],
         "topCompanies": [
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 5
+            "count": 6
           },
           {
             "slug": "channel-corp",
