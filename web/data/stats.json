@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:56:27+00:00",
+  "generatedAt": "2026-12-27T00:23:19+00:00",
   "totals": {
     "allKoreaJobs": 735,
     "techJobs": 250,
@@ -7,8 +7,8 @@
     "aiJobs": 71,
     "remoteJobs": 58,
     "hybridJobs": 45,
-    "new7d": 25,
-    "new30d": 86,
+    "new7d": 24,
+    "new30d": 83,
     "stacks": 71
   },
   "stacks": [
@@ -19,9 +19,9 @@
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
       "count": 104,
       "share": 42,
-      "new7d": 5,
+      "new7d": 4,
       "delta7d": -2,
-      "deltaPct": -29,
+      "deltaPct": -33,
       "companies": [
         {
           "name": "쿠팡",
@@ -86,8 +86,8 @@
       "count": 65,
       "share": 26,
       "new7d": 1,
-      "delta7d": -7,
-      "deltaPct": -88,
+      "delta7d": -5,
+      "deltaPct": -83,
       "companies": [
         {
           "name": "쿠팡",
@@ -119,7 +119,7 @@
       "count": 50,
       "share": 20,
       "new7d": 0,
-      "delta7d": -5,
+      "delta7d": -3,
       "deltaPct": -100,
       "companies": [
         {
@@ -185,8 +185,8 @@
       "count": 42,
       "share": 17,
       "new7d": 1,
-      "delta7d": -1,
-      "deltaPct": -50,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -218,7 +218,7 @@
       "count": 38,
       "share": 15,
       "new7d": 0,
-      "delta7d": -3,
+      "delta7d": -2,
       "deltaPct": -100,
       "companies": [
         {
@@ -284,8 +284,8 @@
       "count": 25,
       "share": 10,
       "new7d": 1,
-      "delta7d": -1,
-      "deltaPct": -50,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -317,8 +317,8 @@
       "count": 25,
       "share": 10,
       "new7d": 1,
-      "delta7d": -1,
-      "deltaPct": -50,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -581,7 +581,7 @@
       "count": 13,
       "share": 5,
       "new7d": 0,
-      "delta7d": -2,
+      "delta7d": -1,
       "deltaPct": -100,
       "companies": [
         {
@@ -2003,7 +2003,7 @@
       "jobCount": 81,
       "aiCount": 14,
       "remoteCount": 9,
-      "posted7d": 3,
+      "posted7d": 2,
       "latestPostedAt": "2026-12-22",
       "topStacks": [
         {
@@ -3094,11 +3094,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-11-27",
-      "jobs": 3,
-      "ai": 0
-    },
-    {
       "date": "2026-11-28",
       "jobs": 0,
       "ai": 0
@@ -3242,6 +3237,11 @@
       "date": "2026-12-26",
       "jobs": 0,
       "ai": 0
+    },
+    {
+      "date": "2026-12-27",
+      "jobs": 0,
+      "ai": 0
     }
   ],
   "weekly": [
@@ -3290,9 +3290,9 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "partial": false,
-      "jobs": 9,
-      "aiShare": 33,
-      "remoteShare": 33,
+      "jobs": 8,
+      "aiShare": 38,
+      "remoteShare": 38,
       "topStacks": [
         {
           "slug": "python",
@@ -3300,14 +3300,14 @@
           "count": 5
         },
         {
-          "slug": "java",
-          "name": "Java",
-          "count": 4
-        },
-        {
           "slug": "kubernetes",
           "name": "Kubernetes",
           "count": 4
+        },
+        {
+          "slug": "java",
+          "name": "Java",
+          "count": 3
         }
       ],
       "topRoles": [
@@ -3317,8 +3317,8 @@
           "count": 3
         },
         {
-          "slug": "backend",
-          "name": "백엔드",
+          "slug": "security",
+          "name": "보안",
           "count": 2
         }
       ]
