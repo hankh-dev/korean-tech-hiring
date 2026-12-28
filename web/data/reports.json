@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:23:19+00:00",
+  "generatedAt": "2026-12-28T00:37:53+00:00",
   "reports": [
     {
       "slug": "2026-w52",
@@ -217,15 +217,15 @@
       "end": "2026-12-13",
       "partial": false,
       "title": "2026년 12월 1주차 테크 채용 리포트",
-      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 35건이었습니다. 가장 많이 언급된 스택은 Python(12건), 가장 많은 직군은 소프트웨어 엔지니어링(18건)입니다.",
+      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 34건이었습니다. 가장 많이 언급된 스택은 Python(11건), 가장 많은 직군은 소프트웨어 엔지니어링(18건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 35건, AI 관련 8건(23%), 원격·하이브리드 22건(63%)입니다."
+          "body": "신규 개발 공고 34건, AI 관련 7건(21%), 원격·하이브리드 22건(65%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 12건, AWS 8건, Java 7건, AI 에이전트 7건, GCP 6건"
+          "body": "Python 11건, AWS 8건, Java 7건, AI 에이전트 6건, GCP 6건"
         },
         {
           "heading": "직군 분포",
@@ -241,15 +241,15 @@
         }
       ],
       "stats": {
-        "jobs": 35,
-        "aiJobs": 8,
-        "aiShare": 23,
-        "remoteShare": 63,
+        "jobs": 34,
+        "aiJobs": 7,
+        "aiShare": 21,
+        "remoteShare": 65,
         "topStacks": [
           {
             "slug": "python",
             "name": "Python",
-            "count": 12
+            "count": 11
           },
           {
             "slug": "aws",
@@ -264,7 +264,7 @@
           {
             "slug": "agent",
             "name": "AI 에이전트",
-            "count": 7
+            "count": 6
           },
           {
             "slug": "gcp",
@@ -326,39 +326,39 @@
       "end": "2026-12-06",
       "partial": false,
       "title": "2026년 11월 5주차 테크 채용 리포트",
-      "summary": "2026년 11월 5주차(11/30~12/6) 국내 테크 기업의 신규 개발 공고는 11건이었습니다. 가장 많이 언급된 스택은 Python(6건), 가장 많은 직군은 ML / AI(3건)입니다.",
+      "summary": "2026년 11월 5주차(11/30~12/6) 국내 테크 기업의 신규 개발 공고는 10건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 11건, AI 관련 4건(36%), 원격·하이브리드 3건(27%)입니다."
+          "body": "신규 개발 공고 10건, AI 관련 4건(40%), 원격·하이브리드 3건(30%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 6건, LLM 5건, AI 에이전트 4건, Swift 1건, PyTorch 1건"
+          "body": "Python 5건, LLM 5건, AI 에이전트 3건, Swift 1건, PyTorch 1건"
         },
         {
           "heading": "직군 분포",
-          "body": "ML / AI 3건, 백엔드 2건, QA 2건"
+          "body": "ML / AI 3건, QA 2건, DevOps / 인프라 2건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 5건, 센드버드 1건, 당근 1건, OpenAI 1건, 크래프톤 1건"
+          "body": "쿠팡 5건, 센드버드 1건, OpenAI 1건, 크래프톤 1건, Snowflake 1건"
         },
         {
           "heading": "관찰",
-          "body": "AI 관련 공고 비중이 30%를 넘었습니다. ML/AI 직군과 LLM·RAG 스택 언급이 함께 늘고 있는지 다음 주와 비교해 볼 만합니다. 대부분 현장 근무 공고였습니다."
+          "body": "AI 관련 공고 비중이 30%를 넘었습니다. ML/AI 직군과 LLM·RAG 스택 언급이 함께 늘고 있는지 다음 주와 비교해 볼 만합니다. 원격·하이브리드 비중이 높은 주였습니다."
         }
       ],
       "stats": {
-        "jobs": 11,
+        "jobs": 10,
         "aiJobs": 4,
-        "aiShare": 36,
-        "remoteShare": 27,
+        "aiShare": 40,
+        "remoteShare": 30,
         "topStacks": [
           {
             "slug": "python",
             "name": "Python",
-            "count": 6
+            "count": 5
           },
           {
             "slug": "llm",
@@ -368,7 +368,7 @@
           {
             "slug": "agent",
             "name": "AI 에이전트",
-            "count": 4
+            "count": 3
           },
           {
             "slug": "swift",
@@ -388,13 +388,13 @@
             "count": 3
           },
           {
-            "slug": "backend",
-            "name": "백엔드",
+            "slug": "qa",
+            "name": "QA",
             "count": 2
           },
           {
-            "slug": "qa",
-            "name": "QA",
+            "slug": "devops",
+            "name": "DevOps / 인프라",
             "count": 2
           }
         ],
@@ -410,11 +410,6 @@
             "count": 1
           },
           {
-            "slug": "daangn",
-            "name": "당근",
-            "count": 1
-          },
-          {
             "slug": "openai",
             "name": "OpenAI",
             "count": 1
@@ -422,6 +417,11 @@
           {
             "slug": "krafton",
             "name": "크래프톤",
+            "count": 1
+          },
+          {
+            "slug": "snowflake",
+            "name": "Snowflake",
             "count": 1
           }
         ]
@@ -709,115 +709,6 @@
           {
             "slug": "anthropic",
             "name": "Anthropic",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "slug": "2026-w45",
-      "week": "2026-W45",
-      "label": "2026년 11월 1주차",
-      "start": "2026-11-02",
-      "end": "2026-11-08",
-      "partial": false,
-      "title": "2026년 11월 1주차 테크 채용 리포트",
-      "summary": "2026년 11월 1주차(11/2~11/8) 국내 테크 기업의 신규 개발 공고는 15건이었습니다. 가장 많이 언급된 스택은 Python(10건), 가장 많은 직군은 보안(4건)입니다.",
-      "sections": [
-        {
-          "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 15건, AI 관련 1건(7%), 원격·하이브리드 3건(20%)입니다."
-        },
-        {
-          "heading": "스택 Top 5",
-          "body": "Python 10건, LLM 6건, AWS 3건, AI 에이전트 3건, Kubernetes 3건"
-        },
-        {
-          "heading": "직군 분포",
-          "body": "보안 4건, 소프트웨어 엔지니어링 4건, 데이터 2건"
-        },
-        {
-          "heading": "기업별 신규 공고",
-          "body": "쿠팡 6건, 크래프톤 4건, Databricks 2건, Datadog 1건, 채널톡 1건"
-        },
-        {
-          "heading": "관찰",
-          "body": "AI 관련 공고 비중은 아직 낮지만, 특정 기업의 대형 공고에 따라 변동할 수 있습니다. 스택 언급은 공고 원문의 요구사항을 기준으로 집계했습니다. 대부분 현장 근무 공고였습니다."
-        }
-      ],
-      "stats": {
-        "jobs": 15,
-        "aiJobs": 1,
-        "aiShare": 7,
-        "remoteShare": 20,
-        "topStacks": [
-          {
-            "slug": "python",
-            "name": "Python",
-            "count": 10
-          },
-          {
-            "slug": "llm",
-            "name": "LLM",
-            "count": 6
-          },
-          {
-            "slug": "aws",
-            "name": "AWS",
-            "count": 3
-          },
-          {
-            "slug": "agent",
-            "name": "AI 에이전트",
-            "count": 3
-          },
-          {
-            "slug": "kubernetes",
-            "name": "Kubernetes",
-            "count": 3
-          }
-        ],
-        "topRoles": [
-          {
-            "slug": "security",
-            "name": "보안",
-            "count": 4
-          },
-          {
-            "slug": "engineering",
-            "name": "소프트웨어 엔지니어링",
-            "count": 4
-          },
-          {
-            "slug": "data",
-            "name": "데이터",
-            "count": 2
-          }
-        ],
-        "topCompanies": [
-          {
-            "slug": "coupang",
-            "name": "쿠팡",
-            "count": 6
-          },
-          {
-            "slug": "krafton",
-            "name": "크래프톤",
-            "count": 4
-          },
-          {
-            "slug": "databricks",
-            "name": "Databricks",
-            "count": 2
-          },
-          {
-            "slug": "datadog",
-            "name": "Datadog",
-            "count": 1
-          },
-          {
-            "slug": "channel-corp",
-            "name": "채널톡",
             "count": 1
           }
         ]

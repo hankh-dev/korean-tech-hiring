@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T00:23:19+00:00",
-  "allKoreaJobs": 735,
-  "techJobs": 250,
+  "generatedAt": "2026-12-28T00:37:53+00:00",
+  "allKoreaJobs": 729,
+  "techJobs": 247,
   "jobs": [
     {
       "id": "greenhouse:databricks:8963292002",
@@ -1325,27 +1325,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:daangn:8228207003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Machine Learning (인턴) - ML 인프라",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=8228207003",
-      "postedAt": "2026-12-08",
-      "employmentType": "인턴",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "llm",
-        "agent"
-      ],
-      "isAi": true
-    },
-    {
       "id": "ashby:snowflake:0be92cda-a07a-4df5-a8a3-5ca11c3f791d",
       "company": "Snowflake",
       "companySlug": "snowflake",
@@ -1516,31 +1495,6 @@
       "seniority": "unknown",
       "remote": "onsite",
       "stacks": [],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:daangn:8220771003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=8220771003",
-      "postedAt": "2026-12-02",
-      "employmentType": "인턴",
-      "role": "backend",
-      "roleName": "백엔드",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "grpc",
-        "agent",
-        "kafka",
-        "redis",
-        "postgresql",
-        "mysql"
-      ],
       "isAi": false
     },
     {
@@ -4865,27 +4819,6 @@
         "nlp"
       ],
       "isAi": true
-    },
-    {
-      "id": "greenhouse:daangn:6338693003",
-      "company": "당근",
-      "companySlug": "daangn",
-      "companyType": "korean",
-      "title": "Software Engineer, Frontend (인턴) - 중고차",
-      "location": "SEOUL",
-      "url": "https://about.daangn.com?gh_jid=6338693003",
-      "postedAt": "2025-01-25",
-      "employmentType": "인턴",
-      "role": "frontend",
-      "roleName": "프론트엔드",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "typescript",
-        "graphql",
-        "nodejs"
-      ],
-      "isAi": false
     },
     {
       "id": "lever:channel-corp:da3ad3ca-7df8-4583-8c1e-68113f5dc6d9",
