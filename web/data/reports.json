@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:37:53+00:00",
+  "generatedAt": "2026-12-29T03:28:54+00:00",
   "reports": [
     {
       "slug": "2026-w52",
@@ -326,23 +326,23 @@
       "end": "2026-12-06",
       "partial": false,
       "title": "2026년 11월 5주차 테크 채용 리포트",
-      "summary": "2026년 11월 5주차(11/30~12/6) 국내 테크 기업의 신규 개발 공고는 10건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
+      "summary": "2026년 11월 5주차(11/30~12/6) 국내 테크 기업의 신규 개발 공고는 9건이었습니다. 가장 많이 언급된 스택은 Python(5건), 가장 많은 직군은 ML / AI(3건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 10건, AI 관련 4건(40%), 원격·하이브리드 3건(30%)입니다."
+          "body": "신규 개발 공고 9건, AI 관련 3건(33%), 원격·하이브리드 3건(33%)입니다."
         },
         {
           "heading": "스택 Top 5",
-          "body": "Python 5건, LLM 5건, AI 에이전트 3건, Swift 1건, PyTorch 1건"
+          "body": "Python 5건, LLM 4건, AI 에이전트 2건, Swift 1건, PyTorch 1건"
         },
         {
           "heading": "직군 분포",
-          "body": "ML / AI 3건, QA 2건, DevOps / 인프라 2건"
+          "body": "ML / AI 3건, QA 2건, 데이터 1건"
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "쿠팡 5건, 센드버드 1건, OpenAI 1건, 크래프톤 1건, Snowflake 1건"
+          "body": "쿠팡 5건, 센드버드 1건, OpenAI 1건, Snowflake 1건, Gauss Labs 1건"
         },
         {
           "heading": "관찰",
@@ -350,10 +350,10 @@
         }
       ],
       "stats": {
-        "jobs": 10,
-        "aiJobs": 4,
-        "aiShare": 40,
-        "remoteShare": 30,
+        "jobs": 9,
+        "aiJobs": 3,
+        "aiShare": 33,
+        "remoteShare": 33,
         "topStacks": [
           {
             "slug": "python",
@@ -363,12 +363,12 @@
           {
             "slug": "llm",
             "name": "LLM",
-            "count": 5
+            "count": 4
           },
           {
             "slug": "agent",
             "name": "AI 에이전트",
-            "count": 3
+            "count": 2
           },
           {
             "slug": "swift",
@@ -393,9 +393,9 @@
             "count": 2
           },
           {
-            "slug": "devops",
-            "name": "DevOps / 인프라",
-            "count": 2
+            "slug": "data",
+            "name": "데이터",
+            "count": 1
           }
         ],
         "topCompanies": [
@@ -415,13 +415,13 @@
             "count": 1
           },
           {
-            "slug": "krafton",
-            "name": "크래프톤",
+            "slug": "snowflake",
+            "name": "Snowflake",
             "count": 1
           },
           {
-            "slug": "snowflake",
-            "name": "Snowflake",
+            "slug": "gauss-labs",
+            "name": "Gauss Labs",
             "count": 1
           }
         ]
