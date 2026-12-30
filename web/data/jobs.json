@@ -1,8 +1,33 @@
 {
-  "generatedAt": "2026-12-29T03:28:54+00:00",
-  "allKoreaJobs": 703,
-  "techJobs": 238,
+  "generatedAt": "2026-12-30T01:46:23+00:00",
+  "allKoreaJobs": 676,
+  "techJobs": 228,
   "jobs": [
+    {
+      "id": "greenhouse:coupang:8518372",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Tier1 Security Analyst (계약직 - 선임 분석가)",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8518372",
+      "postedAt": "2026-12-29",
+      "employmentType": "",
+      "role": "security",
+      "roleName": "보안",
+      "seniority": "unknown",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes",
+        "docker",
+        "linux"
+      ],
+      "isAi": false
+    },
     {
       "id": "greenhouse:databricks:8963292002",
       "company": "Databricks",
@@ -2472,26 +2497,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:krafton:8883198002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] AI Infra Engineer Lead (8년 이상)",
-      "location": "Seoul; Seoul, South Korea",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8883198002",
-      "postedAt": "2026-10-21",
-      "employmentType": "Regular",
-      "role": "devops",
-      "roleName": "DevOps / 인프라",
-      "seniority": "lead",
-      "remote": "onsite",
-      "stacks": [
-        "llm",
-        "kubernetes"
-      ],
-      "isAi": true
-    },
-    {
       "id": "greenhouse:figma:6225172004",
       "company": "Figma",
       "companySlug": "figma",
@@ -2551,6 +2556,26 @@
         "anthropic",
         "prompt",
         "agent"
+      ],
+      "isAi": true
+    },
+    {
+      "id": "greenhouse:coupang:8239021",
+      "company": "쿠팡",
+      "companySlug": "coupang",
+      "companyType": "korean",
+      "title": "Senior Staff Data Scientist",
+      "location": "Seoul, South Korea",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
+      "postedAt": "2026-10-12",
+      "employmentType": "",
+      "role": "ml",
+      "roleName": "ML / AI",
+      "seniority": "senior",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "llm"
       ],
       "isAi": true
     },
@@ -2712,25 +2737,6 @@
         "gcp"
       ],
       "isAi": true
-    },
-    {
-      "id": "greenhouse:krafton:8581568002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[Publishing Platform Div.] Game Security S/W Engineer (5년 이상)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8581568002",
-      "postedAt": "2026-09-28",
-      "employmentType": "Regular",
-      "role": "security",
-      "roleName": "보안",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "cpp"
-      ],
-      "isAi": false
     },
     {
       "id": "greenhouse:coupang:8155846",
@@ -2895,23 +2901,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8203471",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior Staff Security Engineer, Mobile Security (Digital Trust)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8203471",
-      "postedAt": "2026-09-18",
-      "employmentType": "",
-      "role": "security",
-      "roleName": "보안",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [],
-      "isAi": false
-    },
-    {
       "id": "lever:xsolla:c1753d0f-3a5f-4e2f-b168-bbd3bab72015",
       "company": "Xsolla",
       "companySlug": "xsolla",
@@ -2946,27 +2935,6 @@
         "java",
         "kotlin",
         "flutter"
-      ],
-      "isAi": false
-    },
-    {
-      "id": "greenhouse:krafton:8581502002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[Publishing Platform Div.] Game Security Data Scientist (7년 이상)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8581502002",
-      "postedAt": "2026-09-15",
-      "employmentType": "Professional Contractor",
-      "role": "security",
-      "roleName": "보안",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "spark",
-        "hadoop"
       ],
       "isAi": false
     },
@@ -3161,25 +3129,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:coupang:8172668",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Staff IAM Engineer (IAM Architecture & Governance)",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8172668",
-      "postedAt": "2026-09-03",
-      "employmentType": "",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "seniority": "senior",
-      "remote": "hybrid",
-      "stacks": [
-        "python"
-      ],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:coupang:8171509",
       "company": "쿠팡",
       "companySlug": "coupang",
@@ -3349,32 +3298,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:krafton:8682261002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] ML Infrastructure Engineer (5년 이하)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8682261002",
-      "postedAt": "2026-08-17",
-      "employmentType": "Regular",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "llm",
-        "aws",
-        "gcp",
-        "azure",
-        "kubernetes",
-        "linux",
-        "prometheus",
-        "grafana"
-      ],
-      "isAi": true
-    },
-    {
       "id": "greenhouse:coupang:8130040",
       "company": "쿠팡",
       "companySlug": "coupang",
@@ -3419,26 +3342,6 @@
         "javascript"
       ],
       "isAi": false
-    },
-    {
-      "id": "greenhouse:coupang:8048155",
-      "company": "쿠팡",
-      "companySlug": "coupang",
-      "companyType": "korean",
-      "title": "Senior Staff Data Scientist",
-      "location": "Seoul, South Korea",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-      "postedAt": "2026-08-11",
-      "employmentType": "",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "senior",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "computer-vision"
-      ],
-      "isAi": true
     },
     {
       "id": "lever:palantir:d5f11334-3a73-4094-b7e0-d05b54e475b8",
@@ -3749,27 +3652,6 @@
         "terraform"
       ],
       "isAi": false
-    },
-    {
-      "id": "greenhouse:krafton:8632414002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8632414002",
-      "postedAt": "2026-07-14",
-      "employmentType": "Internship",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "llm",
-        "agent",
-        "nlp"
-      ],
-      "isAi": true
     },
     {
       "id": "greenhouse:coupang:8054705",
@@ -4085,23 +3967,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:krafton:8503567002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[Infra Div.] IT Engineer (경력 무관 / 계약직)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8503567002",
-      "postedAt": "2026-04-13",
-      "employmentType": "Contractor",
-      "role": "engineering",
-      "roleName": "소프트웨어 엔지니어링",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [],
-      "isAi": false
-    },
-    {
       "id": "greenhouse:daangn:7675338003",
       "company": "당근",
       "companySlug": "daangn",
@@ -4137,25 +4002,6 @@
       "remote": "onsite",
       "stacks": [],
       "isAi": false
-    },
-    {
-      "id": "greenhouse:krafton:8434572002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] Research Scientist - Foundation Models (2년 이상 / 계약직)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8434572002",
-      "postedAt": "2026-03-05",
-      "employmentType": "Contractor",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "llm"
-      ],
-      "isAi": true
     },
     {
       "id": "lever:channel-corp:04d1bd56-f75b-4dc1-ad61-c538274bdccf",
@@ -4200,45 +4046,6 @@
       "isAi": false
     },
     {
-      "id": "greenhouse:krafton:8401231002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8401231002",
-      "postedAt": "2026-02-02",
-      "employmentType": "Internship",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "intern",
-      "remote": "onsite",
-      "stacks": [
-        "llm"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "greenhouse:krafton:8360146002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] Research Engineer - Foundation Models (2년 이상 / 계약직)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8360146002",
-      "postedAt": "2026-01-06",
-      "employmentType": "Contractor",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "llm",
-        "agent"
-      ],
-      "isAi": true
-    },
-    {
       "id": "ashby:openai:04435c05-7a05-4802-894d-c173327fbac8",
       "company": "OpenAI",
       "companySlug": "openai",
@@ -4260,6 +4067,30 @@
       "isAi": true
     },
     {
+      "id": "greenhouse:daangn:7562298003",
+      "company": "당근",
+      "companySlug": "daangn",
+      "companyType": "korean",
+      "title": "Software Engineer, Data (인턴) - 데이터 가치화",
+      "location": "SEOUL",
+      "url": "https://about.daangn.com?gh_jid=7562298003",
+      "postedAt": "2025-12-15",
+      "employmentType": "인턴",
+      "role": "data",
+      "roleName": "데이터",
+      "seniority": "intern",
+      "remote": "onsite",
+      "stacks": [
+        "python",
+        "java",
+        "kotlin",
+        "scala",
+        "spark",
+        "airflow"
+      ],
+      "isAi": false
+    },
+    {
       "id": "lever:gauss-labs:dd91f0de-3de8-4f5f-90df-511592d6ddad",
       "company": "Gauss Labs",
       "companySlug": "gauss-labs",
@@ -4278,28 +4109,6 @@
         "aws",
         "gcp",
         "azure"
-      ],
-      "isAi": true
-    },
-    {
-      "id": "greenhouse:krafton:8339620002",
-      "company": "크래프톤",
-      "companySlug": "krafton",
-      "companyType": "korean",
-      "title": "[AI Research Div.] Postdoctoral Researcher - LLMs (계약직)",
-      "location": "Seoul",
-      "url": "https://job-boards.greenhouse.io/krafton/jobs/8339620002",
-      "postedAt": "2025-12-14",
-      "employmentType": "Contractor",
-      "role": "ml",
-      "roleName": "ML / AI",
-      "seniority": "unknown",
-      "remote": "onsite",
-      "stacks": [
-        "python",
-        "pytorch",
-        "llm",
-        "agent"
       ],
       "isAi": true
     },
