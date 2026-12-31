@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T01:46:23+00:00",
+  "generatedAt": "2026-12-31T01:30:36+00:00",
   "totals": {
     "allKoreaJobs": 676,
-    "techJobs": 228,
+    "techJobs": 226,
     "companies": 22,
     "aiJobs": 58,
     "remoteJobs": 58,
     "hybridJobs": 43,
-    "new7d": 2,
-    "new30d": 80,
+    "new7d": 1,
+    "new30d": 77,
     "stacks": 70
   },
   "stacks": [
@@ -19,9 +19,9 @@
       "blurb": "데이터·백엔드·AI 전반에서 가장 폭넓게 쓰이는 언어입니다.",
       "count": 98,
       "share": 43,
-      "new7d": 2,
-      "delta7d": -2,
-      "deltaPct": -50,
+      "new7d": 1,
+      "delta7d": -4,
+      "deltaPct": -80,
       "companies": [
         {
           "name": "쿠팡",
@@ -52,9 +52,9 @@
       "blurb": "국내 채용 공고에서 가장 많이 언급되는 클라우드 플랫폼입니다.",
       "count": 62,
       "share": 27,
-      "new7d": 2,
-      "delta7d": -2,
-      "deltaPct": -50,
+      "new7d": 1,
+      "delta7d": -3,
+      "deltaPct": -75,
       "companies": [
         {
           "name": "쿠팡",
@@ -83,7 +83,7 @@
       "name": "LLM",
       "category": "데이터/AI",
       "blurb": "생성형 AI 제품 개발 수요와 함께 언급이 빠르게 늘고 있습니다.",
-      "count": 52,
+      "count": 51,
       "share": 23,
       "new7d": 0,
       "delta7d": -2,
@@ -91,7 +91,7 @@
       "companies": [
         {
           "name": "쿠팡",
-          "count": 19
+          "count": 18
         },
         {
           "name": "당근",
@@ -117,10 +117,10 @@
       "category": "언어",
       "blurb": "대규모 백엔드와 금융·커머스 시스템에서 꾸준히 수요가 큰 언어입니다.",
       "count": 51,
-      "share": 22,
+      "share": 23,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -150,10 +150,10 @@
       "category": "인프라",
       "blurb": "컨테이너 오케스트레이션 표준으로, DevOps·플랫폼 직군의 필수 역량입니다.",
       "count": 42,
-      "share": 18,
+      "share": 19,
       "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "delta7d": 1,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -184,9 +184,9 @@
       "blurb": "데이터·ML 워크로드에서 자주 선택되는 클라우드입니다.",
       "count": 38,
       "share": 17,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "쿠팡",
@@ -218,7 +218,7 @@
       "count": 34,
       "share": 15,
       "new7d": 0,
-      "delta7d": -9,
+      "delta7d": -8,
       "deltaPct": -100,
       "companies": [
         {
@@ -284,8 +284,8 @@
       "count": 25,
       "share": 11,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -316,9 +316,9 @@
       "blurb": "대규모 분산 데이터 처리에 사용됩니다.",
       "count": 24,
       "share": 11,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "쿠팡",
@@ -349,9 +349,9 @@
       "blurb": "엔터프라이즈 환경에서 널리 쓰이는 클라우드 플랫폼입니다.",
       "count": 21,
       "share": 9,
-      "new7d": 2,
-      "delta7d": 1,
-      "deltaPct": 100,
+      "new7d": 1,
+      "delta7d": -1,
+      "deltaPct": -50,
       "companies": [
         {
           "name": "쿠팡",
@@ -382,9 +382,9 @@
       "blurb": "프론트엔드와 Node.js 백엔드에서 타입 안정성을 위해 널리 사용됩니다.",
       "count": 18,
       "share": 8,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "new7d": 0,
+      "delta7d": -2,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "쿠팡",
@@ -414,10 +414,10 @@
       "category": "언어",
       "blurb": "웹 프론트엔드의 기본 언어로, React·Vue 생태계의 기반입니다.",
       "count": 17,
-      "share": 7,
-      "new7d": 1,
-      "delta7d": 0,
-      "deltaPct": 0,
+      "share": 8,
+      "new7d": 0,
+      "delta7d": -2,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "OpenAI",
@@ -639,8 +639,8 @@
       "count": 11,
       "share": 5,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -730,8 +730,8 @@
       "count": 9,
       "share": 4,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -779,9 +779,9 @@
       "blurb": "모델 배포·모니터링·재학습을 운영하는 역량입니다.",
       "count": 8,
       "share": 4,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "Gauss Labs",
@@ -801,31 +801,6 @@
         },
         {
           "name": "당근",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "slug": "swift",
-      "name": "Swift",
-      "category": "언어",
-      "blurb": "iOS·macOS 앱 개발의 표준 언어입니다.",
-      "count": 8,
-      "share": 4,
-      "new7d": 0,
-      "delta7d": -4,
-      "deltaPct": -100,
-      "companies": [
-        {
-          "name": "BJAK",
-          "count": 4
-        },
-        {
-          "name": "쿠팡",
-          "count": 3
-        },
-        {
-          "name": "채널톡",
           "count": 1
         }
       ]
@@ -862,9 +837,9 @@
       "blurb": "대규모 데이터 처리와 분산 시스템에서 사용됩니다.",
       "count": 7,
       "share": 3,
-      "new7d": 1,
-      "delta7d": 1,
-      "deltaPct": null,
+      "new7d": 0,
+      "delta7d": -1,
+      "deltaPct": -100,
       "companies": [
         {
           "name": "Databricks",
@@ -880,6 +855,31 @@
         },
         {
           "name": "Snowflake",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "swift",
+      "name": "Swift",
+      "category": "언어",
+      "blurb": "iOS·macOS 앱 개발의 표준 언어입니다.",
+      "count": 7,
+      "share": 3,
+      "new7d": 0,
+      "delta7d": -4,
+      "deltaPct": -100,
+      "companies": [
+        {
+          "name": "BJAK",
+          "count": 4
+        },
+        {
+          "name": "쿠팡",
+          "count": 2
+        },
+        {
+          "name": "채널톡",
           "count": 1
         }
       ]
@@ -1075,8 +1075,8 @@
       "count": 5,
       "share": 2,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -1283,8 +1283,8 @@
       "count": 3,
       "share": 1,
       "new7d": 0,
-      "delta7d": -1,
-      "deltaPct": -100,
+      "delta7d": 0,
+      "deltaPct": null,
       "companies": [
         {
           "name": "쿠팡",
@@ -1427,6 +1427,23 @@
       ]
     },
     {
+      "slug": "computer-vision",
+      "name": "컴퓨터 비전",
+      "category": "데이터/AI",
+      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
+      "count": 2,
+      "share": 1,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "쿠팡",
+          "count": 2
+        }
+      ]
+    },
+    {
       "slug": "csharp",
       "name": "C#",
       "category": "언어",
@@ -1558,23 +1575,6 @@
       ]
     },
     {
-      "slug": "flutter",
-      "name": "Flutter",
-      "category": "모바일",
-      "blurb": "Dart 기반 크로스플랫폼 앱 프레임워크입니다.",
-      "count": 2,
-      "share": 1,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 2
-        }
-      ]
-    },
-    {
       "slug": "rabbitmq",
       "name": "RabbitMQ",
       "category": "데이터베이스",
@@ -1668,10 +1668,10 @@
       ]
     },
     {
-      "slug": "computer-vision",
-      "name": "컴퓨터 비전",
+      "slug": "vector-db",
+      "name": "벡터 DB",
       "category": "데이터/AI",
-      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
+      "blurb": "RAG와 시맨틱 검색을 위한 벡터 데이터베이스 수요입니다.",
       "count": 1,
       "share": 0,
       "new7d": 0,
@@ -1685,10 +1685,10 @@
       ]
     },
     {
-      "slug": "vector-db",
-      "name": "벡터 DB",
-      "category": "데이터/AI",
-      "blurb": "RAG와 시맨틱 검색을 위한 벡터 데이터베이스 수요입니다.",
+      "slug": "flutter",
+      "name": "Flutter",
+      "category": "모바일",
+      "blurb": "Dart 기반 크로스플랫폼 앱 프레임워크입니다.",
       "count": 1,
       "share": 0,
       "new7d": 0,
@@ -1827,15 +1827,15 @@
       "slug": "mobile",
       "name": "모바일",
       "blurb": "iOS·Android 앱을 개발하는 직군입니다.",
-      "count": 15,
-      "share": 7
+      "count": 14,
+      "share": 6
     },
     {
       "slug": "data",
       "name": "데이터",
       "blurb": "데이터 파이프라인과 분석 기반을 만드는 직군입니다.",
-      "count": 13,
-      "share": 6
+      "count": 12,
+      "share": 5
     },
     {
       "slug": "devops",
@@ -1877,13 +1877,13 @@
     {
       "key": "unknown",
       "name": "직함 미표기",
-      "count": 96,
+      "count": 95,
       "share": 42
     },
     {
       "key": "senior",
       "name": "시니어",
-      "count": 93,
+      "count": 92,
       "share": 41
     },
     {
@@ -1915,14 +1915,14 @@
     {
       "key": "onsite",
       "name": "현장",
-      "count": 127,
-      "share": 56
+      "count": 125,
+      "share": 55
     },
     {
       "key": "remote",
       "name": "원격",
       "count": 58,
-      "share": 25
+      "share": 26
     },
     {
       "key": "hybrid",
@@ -1939,7 +1939,7 @@
       "homepage": "https://www.coupang.com",
       "careers": "https://www.coupang.jobs",
       "description": "이커머스와 물류를 아우르는 국내 대표 플랫폼",
-      "jobCount": 81,
+      "jobCount": 79,
       "aiCount": 15,
       "remoteCount": 8,
       "posted7d": 1,
@@ -1968,7 +1968,7 @@
         {
           "slug": "llm",
           "name": "LLM",
-          "count": 19
+          "count": 18
         }
       ],
       "roles": [
@@ -2331,7 +2331,7 @@
       "jobCount": 6,
       "aiCount": 1,
       "remoteCount": 2,
-      "posted7d": 1,
+      "posted7d": 0,
       "latestPostedAt": "2026-12-24",
       "topStacks": [
         {
@@ -2976,11 +2976,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-12-01",
-      "jobs": 2,
-      "ai": 0
-    },
-    {
       "date": "2026-12-02",
       "jobs": 2,
       "ai": 1
@@ -3022,7 +3017,7 @@
     },
     {
       "date": "2026-12-10",
-      "jobs": 20,
+      "jobs": 19,
       "ai": 5
     },
     {
@@ -3122,6 +3117,11 @@
     },
     {
       "date": "2026-12-30",
+      "jobs": 0,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-31",
       "jobs": 0,
       "ai": 0
     }
@@ -3289,9 +3289,9 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "partial": false,
-      "jobs": 34,
+      "jobs": 33,
       "aiShare": 21,
-      "remoteShare": 65,
+      "remoteShare": 67,
       "topStacks": [
         {
           "slug": "python",

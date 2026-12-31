@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:46:23+00:00",
+  "generatedAt": "2026-12-31T01:30:36+00:00",
   "reports": [
     {
       "slug": "2026-w53",
@@ -296,11 +296,11 @@
       "end": "2026-12-13",
       "partial": false,
       "title": "2026년 12월 1주차 테크 채용 리포트",
-      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 34건이었습니다. 가장 많이 언급된 스택은 Python(11건), 가장 많은 직군은 소프트웨어 엔지니어링(18건)입니다.",
+      "summary": "2026년 12월 1주차(12/7~12/13) 국내 테크 기업의 신규 개발 공고는 33건이었습니다. 가장 많이 언급된 스택은 Python(11건), 가장 많은 직군은 소프트웨어 엔지니어링(18건)입니다.",
       "sections": [
         {
           "heading": "이번 주 숫자",
-          "body": "신규 개발 공고 34건, AI 관련 7건(21%), 원격·하이브리드 22건(65%)입니다."
+          "body": "신규 개발 공고 33건, AI 관련 7건(21%), 원격·하이브리드 22건(67%)입니다."
         },
         {
           "heading": "스택 Top 5",
@@ -312,7 +312,7 @@
         },
         {
           "heading": "기업별 신규 공고",
-          "body": "BJAK 17건, 쿠팡 9건, Snowflake 3건, GitLab 1건, Anthropic 1건"
+          "body": "BJAK 17건, 쿠팡 8건, Snowflake 3건, GitLab 1건, Anthropic 1건"
         },
         {
           "heading": "관찰",
@@ -320,10 +320,10 @@
         }
       ],
       "stats": {
-        "jobs": 34,
+        "jobs": 33,
         "aiJobs": 7,
         "aiShare": 21,
-        "remoteShare": 65,
+        "remoteShare": 67,
         "topStacks": [
           {
             "slug": "python",
@@ -377,7 +377,7 @@
           {
             "slug": "coupang",
             "name": "쿠팡",
-            "count": 9
+            "count": 8
           },
           {
             "slug": "snowflake",
