@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T01:30:36+00:00",
+  "generatedAt": "2027-01-01T01:48:08+00:00",
   "totals": {
-    "allKoreaJobs": 676,
+    "allKoreaJobs": 677,
     "techJobs": 226,
     "companies": 22,
     "aiJobs": 58,
     "remoteJobs": 58,
     "hybridJobs": 43,
     "new7d": 1,
-    "new30d": 77,
+    "new30d": 75,
     "stacks": 70
   },
   "stacks": [
@@ -53,8 +53,8 @@
       "count": 62,
       "share": 27,
       "new7d": 1,
-      "delta7d": -3,
-      "deltaPct": -75,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -83,7 +83,7 @@
       "name": "LLM",
       "category": "데이터/AI",
       "blurb": "생성형 AI 제품 개발 수요와 함께 언급이 빠르게 늘고 있습니다.",
-      "count": 51,
+      "count": 52,
       "share": 23,
       "new7d": 0,
       "delta7d": -2,
@@ -91,7 +91,7 @@
       "companies": [
         {
           "name": "쿠팡",
-          "count": 18
+          "count": 19
         },
         {
           "name": "당근",
@@ -185,8 +185,8 @@
       "count": 38,
       "share": 17,
       "new7d": 1,
-      "delta7d": -1,
-      "deltaPct": -50,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -350,8 +350,8 @@
       "count": 21,
       "share": 9,
       "new7d": 1,
-      "delta7d": -1,
-      "deltaPct": -50,
+      "delta7d": 0,
+      "deltaPct": 0,
       "companies": [
         {
           "name": "쿠팡",
@@ -1427,23 +1427,6 @@
       ]
     },
     {
-      "slug": "computer-vision",
-      "name": "컴퓨터 비전",
-      "category": "데이터/AI",
-      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
-      "count": 2,
-      "share": 1,
-      "new7d": 0,
-      "delta7d": 0,
-      "deltaPct": null,
-      "companies": [
-        {
-          "name": "쿠팡",
-          "count": 2
-        }
-      ]
-    },
-    {
       "slug": "csharp",
       "name": "C#",
       "category": "언어",
@@ -1663,6 +1646,23 @@
       "companies": [
         {
           "name": "BJAK",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "computer-vision",
+      "name": "컴퓨터 비전",
+      "category": "데이터/AI",
+      "blurb": "이미지·영상 인식 기반 제품에서 요구되는 역량입니다.",
+      "count": 1,
+      "share": 0,
+      "new7d": 0,
+      "delta7d": 0,
+      "deltaPct": null,
+      "companies": [
+        {
+          "name": "쿠팡",
           "count": 1
         }
       ]
@@ -1968,7 +1968,7 @@
         {
           "slug": "llm",
           "name": "LLM",
-          "count": 18
+          "count": 19
         }
       ],
       "roles": [
@@ -2976,11 +2976,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-12-02",
-      "jobs": 2,
-      "ai": 1
-    },
-    {
       "date": "2026-12-03",
       "jobs": 2,
       "ai": 2
@@ -3124,6 +3119,11 @@
       "date": "2026-12-31",
       "jobs": 0,
       "ai": 0
+    },
+    {
+      "date": "2027-01-01",
+      "jobs": 0,
+      "ai": 0
     }
   ],
   "weekly": [
@@ -3133,9 +3133,9 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "partial": false,
-      "jobs": 8,
-      "aiShare": 38,
-      "remoteShare": 38,
+      "jobs": 9,
+      "aiShare": 33,
+      "remoteShare": 33,
       "topStacks": [
         {
           "slug": "python",
@@ -3143,14 +3143,14 @@
           "count": 5
         },
         {
-          "slug": "kubernetes",
-          "name": "Kubernetes",
+          "slug": "java",
+          "name": "Java",
           "count": 4
         },
         {
-          "slug": "java",
-          "name": "Java",
-          "count": 3
+          "slug": "kubernetes",
+          "name": "Kubernetes",
+          "count": 4
         }
       ],
       "topRoles": [
@@ -3160,8 +3160,8 @@
           "count": 3
         },
         {
-          "slug": "security",
-          "name": "보안",
+          "slug": "backend",
+          "name": "백엔드",
           "count": 2
         }
       ]
