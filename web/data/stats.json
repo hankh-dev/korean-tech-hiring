@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:48:08+00:00",
+  "generatedAt": "2027-01-02T01:49:52+00:00",
   "totals": {
     "allKoreaJobs": 677,
     "techJobs": 226,
@@ -8,7 +8,7 @@
     "remoteJobs": 58,
     "hybridJobs": 43,
     "new7d": 1,
-    "new30d": 75,
+    "new30d": 73,
     "stacks": 70
   },
   "stacks": [
@@ -2976,11 +2976,6 @@
   ],
   "dailyNew": [
     {
-      "date": "2026-12-03",
-      "jobs": 2,
-      "ai": 2
-    },
-    {
       "date": "2026-12-04",
       "jobs": 1,
       "ai": 0
@@ -3122,6 +3117,11 @@
     },
     {
       "date": "2027-01-01",
+      "jobs": 0,
+      "ai": 0
+    },
+    {
+      "date": "2027-01-02",
       "jobs": 0,
       "ai": 0
     }
